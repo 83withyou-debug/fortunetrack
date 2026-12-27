@@ -396,7 +396,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <label><span class="fl">희망 시간</span><input class="fi" type="time" min="10:00" max="22:00" value="{{f.time}}" onChange="{{onTime}}"></label>
 </div>
 
-<label><span class="fl">상담받고 싶은 고민 <span>(선택)</span></span><textarea class="fi" placeholder="편하게 적어 주세요. 상담 준비에 참고할게요." value="{{f.memo}}" onChange="{{onMemo}}"></textarea></label>
+<label><span class="fl">상담받고 싶은 고민<em>*</em></span><textarea class="fi" placeholder="편하게 적어 주세요. 상담 준비에 참고할게요." value="{{f.memo}}" onChange="{{onMemo}}"></textarea></label>
 
 <div>
 <label class="chk"><input type="checkbox" checked="{{f.agree}}" onChange="{{onAgree}}"><span><strong>[필수]</strong> 상담 예약을 위한 개인정보(이름, 연락처) 수집·이용에 동의합니다.</span></label>
@@ -495,13 +495,14 @@ class Component extends DCLogic {
         if (!f.name.trim()) miss.push('이름');
         if (!f.phone.trim()) miss.push('연락처');
         if (!f.date) miss.push('희망 날짜');
-        if (miss.length) { this.setState({ error: miss.join(', ') + '을(를) 입력해 주세요.' }); return; }
+        if (!f.memo.trim()) miss.push('상담받고 싶은 고민');
+        if (miss.length) { this.setState({ error: miss.join(', ') + (/(이름|고민)$/.test(miss[miss.length - 1]) ? '을' : '를') + ' 입력해 주세요.' }); return; }
         if (new Date(f.date + 'T12:00:00').getDay() === 0) { this.setState({ error: '일요일은 휴무예요. 다른 날짜를 선택해 주세요.' }); return; }
         if (f.time && (f.time < '10:00' || f.time > '22:00')) { this.setState({ error: '상담 운영시간(오전 10:00 ~ 오후 10:00) 안에서 선택해 주세요.' }); return; }
         if (!f.agree || !f.policy) { this.setState({ error: '필수 동의 항목에 체크해 주세요.' }); return; }
         if (this.state.sending) return;
         const pl = plans[f.plan] || plans[0];
-        const payload = { kind: kindLabel, plan: pl.join(' '), counselor: '상관없음', name: f.name.trim(), phone: f.phone.trim(), date: f.date, time: f.time, memo: f.memo, agree: f.agree, policy: f.policy };
+        const payload = { kind: kindLabel, plan: pl.join(' '), counselor: '상관없음', name: f.name.trim(), phone: f.phone.trim(), date: f.date, time: f.time, memo: f.memo.trim(), agree: f.agree, policy: f.policy };
         // 디자인 시안 주소에서는 실제 접수처로 보내지 않아요.
         if (/^fortune-prescription-design/.test(location.hostname)) { this.setState({ done: true, error: '' }); return; }
         this.setState({ sending: true, error: '' });
