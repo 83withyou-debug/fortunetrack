@@ -60,11 +60,26 @@ body{margin:0;background:var(--hanji)}
 .phone{display:none}
 .course{padding:14px 18px;border:1.5px dashed #B08D5B;border-radius:6px;background:rgba(255,250,239,.75);font-size:15px;color:var(--sub)}
 .course b{font-weight:700;color:var(--ink)}
-.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:52px}
+.base{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);background:var(--paper);border-radius:4px;overflow:hidden;box-shadow:0 14px 26px rgba(58,33,20,.16);margin-top:52px}
+.base img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:60% 80%;display:block}
+.base>div{padding:36px clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:10px}
+.base h3{font-size:clamp(27px,3vw,36px)}.base .sub{color:var(--seal);font-weight:700}.base .pick{color:var(--sub);font-size:15px}
+.yb .or{text-align:center;font-size:clamp(23px,2.6vw,29px);margin:44px 0 24px}
+.packs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.yb .mh{text-align:center;margin-top:clamp(64px,7vw,96px);font-size:clamp(28px,3.6vw,42px)}
+.merit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;margin-top:36px}
+.merit .rx{display:flex;flex-direction:column;gap:20px}
+.merit .ttl .seal{width:58px;font-size:19px}
+.merit .lead{font-size:18px;font-weight:700}
+.merit ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.merit li+li{border-top:1px solid var(--line)}
+.merit li{display:block;padding:15px 0;font-size:16px;line-height:1.65;color:var(--sub)}
+.merit li b{display:block;font:400 21px/1.4 'Song Myung','Nanum Myeongjo',serif;color:var(--ink);margin-bottom:3px}
+.merit .fit{font-size:16px;background:#F1E5CB;padding:12px 16px;border-radius:4px;margin-top:auto}.merit .fit b{color:var(--seal);display:block}
 .pack{position:relative;background:var(--paper);padding:0 0 30px;border-radius:3px 3px 8px 8px;box-shadow:0 14px 26px rgba(58,33,20,.16);display:flex;flex-direction:column;gap:9px;text-align:center;align-items:center;overflow:hidden}
 .pack>:not(img,.seal){padding-inline:24px}
-.pack img{width:100%;height:auto;aspect-ratio:1/.92;object-fit:cover;object-position:50% 100%;display:block}
-.pack::after{content:"";position:absolute;left:0;right:0;top:0;padding-top:92%;border-bottom:3px solid var(--seal);pointer-events:none}
+.pack img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover;object-position:50% 100%;display:block}
+.pack::after{content:"";position:absolute;left:0;right:0;top:0;padding-top:68.75%;border-bottom:3px solid var(--seal);pointer-events:none}
 .pack .seal{width:66px;height:46px;margin-top:-32px;position:relative;z-index:1}
 .pack h3{font-size:27px}
 .pack .sub{color:var(--seal);font-weight:700}
@@ -80,9 +95,9 @@ body{margin:0;background:var(--hanji)}
 .rx .ttl{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:3px double var(--ink);padding-bottom:16px}
 .rx .ttl h3{font-size:27px}
 .rx ol{list-style:none;margin:0;padding:0}
-.rx li{display:flex;align-items:center;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line);font-size:19px}
-.rx li:last-child{border:0;padding-bottom:0}
-.rx li svg{flex:none}
+.rx ol li{display:flex;align-items:center;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line);font-size:19px}
+.rx ol li:last-child{border:0;padding-bottom:0}
+.rx ol li svg{flex:none}
 .note{padding:18px 20px;border:1.5px solid rgba(247,241,224,.4);border-radius:6px;margin-top:10px}
 .cards{display:flex;justify-content:center;height:236px;margin:48px 0 44px}
 .cards svg{width:146px;height:224px;flex:none;filter:drop-shadow(0 12px 14px rgba(0,0,0,.35))}
@@ -120,7 +135,7 @@ body{margin:0;background:var(--hanji)}
 .csl details{border-top:1px solid var(--line);margin-top:auto}
 .csl details h4{margin:8px 0 2px;font-size:15px;color:var(--seal)}
 .csl ul,.ans ul{margin:0;padding-left:18px}
-.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:44px}
+.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:44px auto 0}
 .pr{background:var(--paper);color:var(--ink);padding:28px 26px 14px;border-radius:4px;position:relative}
 .pr h3{font-size:28px;display:flex;align-items:center;gap:12px;padding-bottom:18px;border-bottom:3px double currentColor}
 .pr h3 small{display:block;font:400 14px/1.4 'Gowun Dodum',sans-serif;opacity:.8}
@@ -129,8 +144,6 @@ body{margin:0;background:var(--hanji)}
 .pr div i{flex:1;border-bottom:2px dotted #B99B6B;transform:translateY(-5px)}
 .pr div b{font:400 24px/1 'Song Myung','Nanum Myeongjo',serif;white-space:nowrap}
 .pr div small{font-size:15px;color:var(--sub)}
-.pr.sp{background:var(--seal);color:#FFF5E2}.pr.sp small{color:#FBDDC5}.pr.sp div i{border-color:#E8A590}.pr.sp div+div{border-color:rgba(255,240,215,.3)}
-.pr.sp .seal{background:#FFF5E2;color:var(--seal);box-shadow:inset 0 0 0 2px #FFF5E2,inset 0 0 0 3.5px var(--seal)}
 .terms{list-style:none;margin:28px 0 0;padding:0;color:#F0E2C8;font-size:15.5px;columns:2;column-gap:40px}
 .terms li{break-inside:avoid;padding:2px 0 2px 1.2em;text-indent:-1.2em}
 .faq{border-bottom:1px solid #C9B48C}
@@ -154,7 +167,7 @@ body{margin:0;background:var(--hanji)}
 .pill:hover{border-color:var(--seal)}
 .pill.on{background:var(--jade);border-color:var(--jade);color:#FFF9EA}
 .pill small{font-size:14px;opacity:.85;margin-left:4px}
-.fl{display:block;font-weight:700;margin-bottom:9px}.fl em{font-style:normal;color:var(--seal);margin-left:4px}
+.fl{display:block;font-weight:700;margin-bottom:9px}.fl small{font-weight:400;font-size:14px;color:var(--sub);margin-left:4px}.fl em{font-style:normal;color:var(--seal);margin-left:4px}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
 .fi{width:100%;min-height:52px;padding:11px 14px;border-radius:5px;border:1.5px solid #BFA577;background:#FFFDF7;color:var(--ink);font:400 16px/1.5 'Gowun Dodum',sans-serif;-webkit-appearance:none;appearance:none}
 .fi:focus{border-color:var(--seal);outline:3px solid rgba(174,47,39,.18)}
@@ -185,7 +198,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .hero .pic{position:absolute;inset:0}
 .hero .pic img{-webkit-mask-image:none;mask-image:none}
 .desk{display:none}.yb p.phone{display:block;border:0;border-radius:0;padding:20px max(5vw,20px);background:var(--paper)}
-.packs,.prices{grid-template-columns:minmax(0,1fr)}.packs{max-width:460px;margin-inline:auto}
+.packs,.prices,.base,.merit{grid-template-columns:minmax(0,1fr)}.base img{min-height:0;height:auto;aspect-ratio:16/12}
 .two,.vs,.info{grid-template-columns:minmax(0,1fr)}
 .dw{grid-template-columns:repeat(3,minmax(0,1fr))}
 .terms{columns:1}
@@ -212,11 +225,11 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <h1>혹시 나에 대해<br>얼마나 알고 있나요?</h1>
 <p>나의 성향부터 타로와 사주까지!<br>운세처방소에서 나만의 행운을 찾아봐요.</p>
 <a href="#apply" class="btn">상담 신청하기</a>
-<p class="course desk"><b>마이트랙 성향검사</b> 후 <b>나우트랙 타로</b> 또는 <b>플로우트랙 사주</b> 선택<br>모든 상담은 성향 분석부터 시작해요</p>
+<p class="course desk"><b>마음진맥 성향검사</b> 후 <b>타로 처방</b> 또는 <b>사주 처방</b> 선택<br>모든 상담은 성향 분석부터 시작해요</p>
 </div>
 <div class="pic"><img src="./assets/hero.webp" alt="햇살이 드는 한방 약방, 약장 앞 탁자에 놓인 약봉투와 타로 카드" width="1024" height="1536"></div>
 </section>
-<p class="course phone"><b>마이트랙 성향검사</b> 후 <b>나우트랙 타로</b> 또는 <b>플로우트랙 사주</b> 선택<br>모든 상담은 성향 분석부터 시작해요</p>
+<p class="course phone"><b>마음진맥 성향검사</b> 후 <b>타로 처방</b> 또는 <b>사주 처방</b> 선택<br>모든 상담은 성향 분석부터 시작해요</p>
 
 <!-- 소개 -->
 <section id="about" class="band" style="background:var(--paper)"><div class="in">
@@ -233,10 +246,11 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <p style="color:var(--ink)"><b>좋은 상담은 나를 이해하는 것에서부터 시작됩니다.</b></p>
 <p>사람마다 타고난 기질과 성격이 다르고, 같은 상황에서도 생각하고 반응하며 선택하는 방식은 모두 다릅니다. 따라서 먼저 성향검사를 통해 나의 성격과 심리적 특성, 사고방식과 행동 패턴을 이해합니다.</p>
 </div>
+<article class="base"><img src="./assets/pack-mytrack.webp" alt="꽃과 별, 약재가 담긴 약장 서랍" width="840" height="840"><div><p class="pick">먼저, 모든 상담의 바탕</p><h3>마음진맥 성향검사</h3><p class="sub">나를 이해하는 출발점</p><p>처방에 앞서 맥을 짚듯, 지금의 내 마음을 먼저 살펴봐요. 어떤 상담을 고르든 함께 진행돼요.</p><div class="tags"><span class="tag">성격</span><span class="tag">심리적 특성</span><span class="tag">사고방식</span><span class="tag">행동 패턴</span></div></div></article>
+<p class="t or">그다음, 둘 중 하나를 골라요</p>
 <div class="packs">
-<article class="pack"><img src="./assets/pack-mytrack.webp" alt="꽃과 별, 약재가 담긴 약장 서랍" width="840" height="840"><span class="seal" aria-hidden="true">성향</span><p class="pick">먼저, 출발점</p><h3>마이트랙 성향검사</h3><p class="sub">나를 이해하는 출발점</p><div class="tags" style="justify-content:center"><span class="tag">성격</span><span class="tag">심리적 특성</span><span class="tag">사고방식</span><span class="tag">행동 패턴</span></div></article>
-<article class="pack"><img src="./assets/pack-tarot.webp" alt="타로 카드가 담긴 약봉투와 말린 약재" width="840" height="840"><span class="seal" aria-hidden="true">타로</span><p class="pick">그다음, 선택 A</p><h3>나우트랙 타로 상담</h3><p class="sub">현재를 돌아보는 과정</p><p>지금 내가 마주한 고민과 감정, 관계와 선택의 방향을 살펴봐요.</p></article>
-<article class="pack"><img src="./assets/pack-saju.webp" alt="옛 책과 천문도" width="840" height="840"><span class="seal j" aria-hidden="true">사주</span><p class="pick">또는, 선택 B</p><h3>플로우트랙 사주 상담</h3><p class="sub">삶의 큰 흐름을 살펴보는 과정</p><p>타고난 기질과 인생의 흐름을 전통 명리학의 관점에서 알아봐요.</p></article>
+<article class="pack"><img src="./assets/pack-tarot.webp" alt="타로 카드가 담긴 약봉투와 말린 약재" width="840" height="840"><span class="seal" aria-hidden="true">타로</span><h3>타로 처방</h3><p class="sub">현재를 돌아보는 과정</p><p>지금 내가 마주한 고민과 감정, 관계와 선택의 방향을 살펴봐요.</p></article>
+<article class="pack"><img src="./assets/pack-saju.webp" alt="옛 책과 천문도" width="840" height="840"><span class="seal j" aria-hidden="true">사주</span><h3>사주 처방</h3><p class="sub">삶의 큰 흐름을 살펴보는 과정</p><p>타고난 기질과 인생의 흐름을 전통 명리학의 관점에서 알아봐요.</p></article>
 </div>
 <div class="vs"><p>운명을 듣는 데서 끝나는 상담</p><p class="t">나 자신을 이해하고 더 나은 선택을 할 수 있도록 돕는 상담</p></div>
 <p style="text-align:center;margin-top:24px;color:var(--sub)">그것이 성향검사 후 타로와 사주 상담을 진행하는 가장 큰 이유입니다.</p>
@@ -245,24 +259,29 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <!-- 성향 분석 -->
 <section id="analysis" class="band jade"><div class="in two">
 <div class="head">
-<p class="lab">첫 번째 단계, 마이트랙</p>
+<p class="lab">첫 번째 단계, 마음진맥</p>
 <h2>나는 어떤 유형의 사람일까?</h2>
 <p>내가 몰랐던 나의 모습까지!<br>특별한 성향 분석으로 나를 자세히 알아봐요.</p>
-<div class="note"><b>타로·사주 상담 전 꼭 거치는 첫 단계, 마이트랙 성향검사예요.</b><br>성향 분석 결과를 바탕으로 상담이 진행돼요.</div>
+<div class="note"><b>타로·사주 상담 전 꼭 거치는 첫 단계, 마음진맥 성향검사예요.</b><br>성향 분석 결과를 바탕으로 상담이 진행돼요.</div>
 </div>
-<div class="rx"><div class="ttl"><h3>마이트랙으로 알아보는 나</h3><span class="seal" aria-hidden="true">나</span></div><ol><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="17" cy="13" r="6"/><path d="M6 30q2-10 11-10t11 10"/></svg>성격과 성향</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 28S5 21 5 12.500A6 6 0 0 1 17 10a6 6 0 0 1 12 2.500C29 21 17 28 17 28z"/></svg>감정 패턴</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="5"/><circle cx="23" cy="13" r="5"/><path d="M4 28q1-8 8-8 4 0 5.500 3Q19 20 23 20q6 0 7 8"/></svg>인간관계 스타일</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 25h10M13 29h8M11 21a9 9 0 1 1 12 0z"/></svg>사고방식</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 4l4 8.500 9 1.200-6.600 6.300 1.700 9L17 24.500 8.900 29l1.700-9L4 13.700l9-1.200z"/></svg>나의 강점과 가능성</li></ol></div>
+<div class="rx"><div class="ttl"><h3>마음진맥으로 알아보는 나</h3><span class="seal" aria-hidden="true">나</span></div><ol><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="17" cy="13" r="6"/><path d="M6 30q2-10 11-10t11 10"/></svg>성격과 성향</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 28S5 21 5 12.500A6 6 0 0 1 17 10a6 6 0 0 1 12 2.500C29 21 17 28 17 28z"/></svg>감정 패턴</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="5"/><circle cx="23" cy="13" r="5"/><path d="M4 28q1-8 8-8 4 0 5.500 3Q19 20 23 20q6 0 7 8"/></svg>인간관계 스타일</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 25h10M13 29h8M11 21a9 9 0 1 1 12 0z"/></svg>사고방식</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 4l4 8.500 9 1.200-6.600 6.300 1.700 9L17 24.500 8.900 29l1.700-9L4 13.700l9-1.200z"/></svg>나의 강점과 가능성</li></ol></div>
 </div></section>
 
 <!-- 타로·사주 -->
 <section id="tarot" class="band wood"><div class="in">
 <div class="head c">
-<p class="lab">두 번째 단계, 나우트랙 타로 / 플로우트랙 사주</p>
+<p class="lab">두 번째 단계, 타로 처방 또는 사주 처방</p>
 <h2>그럼 나의 운은 어떨까?</h2>
 <p>나를 이해했다면 이제 나의 운의 흐름을 살펴볼 시간!<br>성향 분석을 바탕으로 타로와 사주를 통해 나에게 필요한 이야기를 함께 찾아봐요.</p>
 </div>
 <div class="cards"><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F0CE86" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F0CE86" stroke-width="1.6"/><circle cx="73" cy="106" r="33" fill="#F6CF6B"/><g stroke="#F6CF6B" stroke-width="5" stroke-linecap="round"><path d="M73 60V50" transform="rotate(0 73 106)"/><path d="M73 60V50" transform="rotate(30 73 106)"/><path d="M73 60V50" transform="rotate(60 73 106)"/><path d="M73 60V50" transform="rotate(90 73 106)"/><path d="M73 60V50" transform="rotate(120 73 106)"/><path d="M73 60V50" transform="rotate(150 73 106)"/><path d="M73 60V50" transform="rotate(180 73 106)"/><path d="M73 60V50" transform="rotate(210 73 106)"/><path d="M73 60V50" transform="rotate(240 73 106)"/><path d="M73 60V50" transform="rotate(270 73 106)"/><path d="M73 60V50" transform="rotate(300 73 106)"/><path d="M73 60V50" transform="rotate(330 73 106)"/></g><g fill="none" stroke="#2C4636" stroke-width="3.4" stroke-linecap="round"><path d="M58 102q5-5 10 0M78 102q5-5 10 0M64 115q9 8 18 0"/></g></svg><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F0CE86" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F0CE86" stroke-width="1.6"/><g transform="translate(69 108) scale(2.9)" fill="#F6CF6B"><path d="M5-14A14 14 0 1 0 13 8 11.5 11.5 0 0 1 5-14z"/></g><g transform="translate(92 92) scale(0.95)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(46 54) scale(0.5)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(104 152) scale(0.6)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(50 166) scale(0.45)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g></svg><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F6DFA8" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F6DFA8" stroke-width="1.6"/><circle cx="73.0" cy="75.0" r="17" fill="#5F8A5F" stroke="#F6DFA8" stroke-width="2"/><text x="73.0" y="81.5" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">목</text><circle cx="108.2" cy="100.6" r="17" fill="#C2453A" stroke="#F6DFA8" stroke-width="2"/><text x="108.2" y="107.1" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">화</text><circle cx="94.8" cy="141.9" r="17" fill="#C79A3E" stroke="#F6DFA8" stroke-width="2"/><text x="94.8" y="148.4" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">토</text><circle cx="51.3" cy="141.9" r="17" fill="#EFE6D2" stroke="#F6DFA8" stroke-width="2"/><text x="51.3" y="148.4" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#2E1D12">금</text><circle cx="37.8" cy="100.6" r="17" fill="#3B4F63" stroke="#F6DFA8" stroke-width="2"/><text x="37.8" y="107.1" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">수</text></svg></div>
-<ol class="steps"><li><div><b>마이트랙 성향검사</b><span>상담 전 필수 단계</span></div></li><li><div><b>상담 선택</b><span>나우트랙 타로 또는 플로우트랙 사주</span></div></li><li><div><b>선택한 상담 진행</b><span>분석 결과를 바탕으로</span></div></li></ol>
-<p class="t" style="text-align:center;font-size:23px;margin-top:44px">상담 분야</p>
+<ol class="steps"><li><div><b>마음진맥 성향검사</b><span>상담 전 필수 단계</span></div></li><li><div><b>상담 선택</b><span>타로 처방과 사주 처방 중 하나</span></div></li><li><div><b>선택한 상담 진행</b><span>분석 결과를 바탕으로</span></div></li></ol>
+<h2 class="mh">성향검사를 바탕으로 보면 무엇이 다를까요?</h2>
+<div class="merit">
+<article class="rx"><div class="ttl"><h3>성향을 알고 보는 타로</h3><span class="seal" aria-hidden="true">타로</span></div><p class="lead">같은 카드가 나와도 사람마다 필요한 조언은 달라요.</p><ul><li><b>질문이 또렷해져요</b>내가 무엇에 흔들리고 무엇을 중요하게 여기는지 먼저 알면, 막연한 고민을 구체적인 질문으로 바꿀 수 있어요.</li><li><b>카드가 내 이야기로 읽혀요</b>카드의 뜻을 내 성격과 감정 패턴에 비추어 풀기 때문에, 누구에게나 하는 해석에 머물지 않아요.</li><li><b>실천하기 쉬운 답을 찾아요</b>같은 고민이라도 나에게 맞는 방법은 따로 있어요. 내 성향에 맞는 다음 걸음을 함께 찾아요.</li></ul><p class="fit"><b>이럴 때 어울려요</b> 지금 마주한 고민, 관계, 선택이 있을 때</p><a href="#apply" class="btn" onClick="{{pickTarot}}">타로 처방 신청하기</a></article>
+<article class="rx"><div class="ttl"><h3>성향과 함께 푸는 사주</h3><span class="seal j" aria-hidden="true">사주</span></div><p class="lead">타고난 나와 지금의 나를 함께 보면 방향이 더 또렷해져요.</p><ul><li><b>두 가지 눈으로 나를 봐요</b>사주로 타고난 기질을, 성향검사로 지금의 성격을 살펴요. 닮은 점과 달라진 점을 견주어 볼 수 있어요.</li><li><b>살릴 점과 보완할 점이 보여요</b>타고난 기질이 지금 어떻게 드러나는지 확인하고, 강점을 어디에 쓰면 좋을지 이야기해요.</li><li><b>흐름을 내 계획으로 옮겨요</b>운의 흐름을 듣는 데서 끝나지 않고, 내 성향에 맞게 준비하는 방법까지 함께 생각해요.</li></ul><p class="fit"><b>이럴 때 어울려요</b> 진로, 일, 결혼처럼 긴 흐름을 보고 싶을 때</p><a href="#apply" class="btn" onClick="{{pickSaju}}">사주 처방 신청하기</a></article>
+</div>
+<p class="t" style="text-align:center;font-size:23px;margin-top:64px">상담 분야</p>
 <div class="dw"><span><i>연애운</i></span><span><i>금전운</i></span><span><i>직장운</i></span><span><i>사업운</i></span><span><i>인간관계</i></span><span><i>진로와 방향</i></span></div>
 <p style="text-align:center;margin-top:28px;color:#F0E2C8">타로·사주 상담은 성향 분석을 마친 분께 진행돼요.<br>아직이라면 성향 분석부터 시작해 주세요!</p>
 </div></section>
@@ -285,11 +304,10 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <section id="price" class="band wood"><div class="in">
 <div class="head c"><h2>상담 이용 요금 안내</h2></div>
 <div class="prices">
-<article class="pr "><h3><span class="seal">타</span><span>타로 상담<small>NOW TRACK</small></span></h3><div><small>20분</small>기본 상담<i></i><b>30,000원</b></div><div><small>30분</small>집중 상담<i></i><b>40,000원</b></div><div><small>60분</small>심층 상담<i></i><b>70,000원</b></div></article>
-<article class="pr "><h3><span class="seal">사</span><span>사주 상담<small>FLOW TRACK</small></span></h3><div><small>30분</small>기본 상담<i></i><b>50,000원</b></div><div><small>60분</small>종합 상담<i></i><b>80,000원</b></div><div><small>60분</small>궁합 상담<i></i><b>100,000원</b></div></article>
-<article class="pr sp"><h3><span class="seal">복</span><span>프리미엄 상담<small>SPECIAL</small></span></h3><div><small>60분</small>타로 + 사주<i></i><b>90,000원</b></div><div><small>90분</small>타로 + 사주<i></i><b>130,000원</b></div></article>
+<article class="pr "><h3><span class="seal">타</span><span>타로 처방<small>마음진맥 성향검사 포함</small></span></h3><div><small>20분</small>기본 상담<i></i><b>30,000원</b></div><div><small>30분</small>집중 상담<i></i><b>40,000원</b></div><div><small>60분</small>심층 상담<i></i><b>70,000원</b></div></article>
+<article class="pr "><h3><span class="seal">사</span><span>사주 처방<small>마음진맥 성향검사 포함</small></span></h3><div><small>30분</small>기본 상담<i></i><b>50,000원</b></div><div><small>60분</small>종합 상담<i></i><b>80,000원</b></div><div><small>60분</small>궁합 상담<i></i><b>100,000원</b></div></article>
 </div>
-<ul class="terms"><li>※ 마이트랙 성향검사는 모든 상담 요금에 포함되어 있습니다.</li><li>※ 모든 상담은 사전 예약제로 운영됩니다.</li><li>※ 대면 상담은 예약 확정 후 지정된 장소에서 진행됩니다.</li><li>※ 비대면(온라인·전화) 상담은 진행하지 않습니다.</li><li>※ 상담 시간 및 추가 상담은 별도 문의 바랍니다.</li></ul>
+<ul class="terms"><li>※ 마음진맥 성향검사는 모든 상담 요금에 포함되어 있습니다.</li><li>※ 모든 상담은 사전 예약제로 운영됩니다.</li><li>※ 대면 상담은 예약 확정 후 지정된 장소에서 진행됩니다.</li><li>※ 비대면(온라인·전화) 상담은 진행하지 않습니다.</li><li>※ 상담 시간 및 추가 상담은 별도 문의 바랍니다.</li></ul>
 </div></section>
 
 <section id="policy" class="band" style="background:var(--paper)"><div class="in mid">
@@ -308,18 +326,18 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <section id="reviews" class="band"><div class="in">
 <div class="rowh"><h2>먼저 다녀간 분들의 이야기</h2><div class="arrows"><button type="button" aria-label="이전 후기" onClick="{{prevReview}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="다음 후기" onClick="{{nextReview}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
 <div class="track" ref="{{setTrack}}">
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>나우트랙 타로</span></div><h3>진로 고민이 조금씩 정리됐어요</h3><div class="bd"><p>졸업을 앞두고 취업을 해야 할지 대학원에 진학해야 할지 고민이 많았어요. 처음에는 타로만 보는 줄 알았는데 성향검사를 먼저 진행해서 신기했습니다.</p><p>검사 결과를 보면서 제가 어떤 성향이고 어떤 일을 할 때 장점을 발휘하는지 알게 됐어요. 이후 타로 상담을 받으니 제 성향과 진로 고민을 연결해서 설명해 주셔서 훨씬 와닿았습니다.</p><p>막연하게 불안했던 미래를 조금 더 구체적으로 생각해 볼 수 있어서 좋았어요.</p></div><p class="who">22세 · 대학생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>나우트랙 타로</span></div><h3>연애 고민뿐 아니라 제 마음을 알게 됐어요</h3><div class="bd"><p>연애 문제로 친구들에게 고민 상담을 많이 했는데 답답한 마음이 해결되지 않아 방문했어요.</p><p>가장 좋았던 건 타로를 보기 전에 성향검사를 한다는 점이었어요. 제가 연애할 때 어떤 성향인지, 상대방에게 어떤 부분을 기대하는지 먼저 알아보니까 평소 제 행동도 이해가 되더라고요.</p><p>타로 상담까지 이어지니 단순히 상대방의 마음을 궁금해하는 것에서 벗어나 제가 어떤 관계를 원하는지 생각하게 됐어요.</p><p>생각보다 얻어가는 게 많았던 시간이었습니다!</p></div><p class="who">21세 · 대학생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>나우트랙 타로</span></div><h3>저도 몰랐던 제 성향을 발견했어요</h3><div class="bd"><p>평소에 결정을 잘 못 하는 편이라 진로부터 인간관계까지 고민이 정말 많았어요.</p><p>성향검사를 먼저 해보니 제가 어떤 상황에서 고민이 많아지고 결정을 미루는지 돌아볼 수 있었어요. 그다음 타로 상담을 진행하면서 현재 고민을 구체적으로 이야기할 수 있어서 좋았습니다.</p><p>다른 타로 상담과 달리 제 성향을 먼저 알고 상담해 주니까 설명도 더 잘 이해됐어요.</p><p>앞으로 중요한 선택을 할 때 제 성향과 장점을 잘 활용해 봐야겠다는 생각이 들었습니다.</p></div><p class="who">24세 · 대학생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>플로우트랙 사주</span></div><h3>제 타고난 기질을 이해하는 시간이었어요</h3><div class="bd"><p>친구 추천으로 사주를 보러 갔는데 성향검사부터 진행해서 처음에는 조금 의아했어요.</p><p>그런데 검사 결과를 통해 현재 제 성격과 행동 패턴을 먼저 알아보고 사주 풀이를 들으니까 타고난 기질과 현재 모습에 대해 비교하면서 생각해 볼 수 있더라고요.</p><p>특히 제가 가진 장점과 앞으로 보완하면 좋을 부분을 함께 이야기해 주셔서 좋았어요.</p><p>단순히 운세를 듣는 것보다 저 자신을 알아가는 느낌이라 만족스러웠습니다.</p></div><p class="who">23세 · 대학생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>플로우트랙 사주</span></div><h3>취업 준비 전에 제 강점부터 알게 됐어요</h3><div class="bd"><p>취업 준비를 시작하면서 제가 어떤 일을 잘할 수 있을지 고민이 많았어요. 사주를 보러 왔는데 성향검사까지 함께 진행해서 더 특별하게 느껴졌습니다.</p><p>검사로 제 성향과 강점을 먼저 확인하고 사주를 통해 타고난 기질과 삶의 흐름을 살펴보니까 앞으로 진로를 선택할 때 어떤 점을 고려하면 좋을지 생각할 수 있었어요.</p><p>막연하게 남들과 비교하면서 불안해하기보다 제 장점을 살리는 방향으로 준비해야겠다는 생각이 들었습니다.</p><p>대학생이나 취업 준비생에게 추천하고 싶어요!</p></div><p class="who">25세 · 취업 준비생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>플로우트랙 사주</span></div><h3>미래가 궁금해서 갔다가 나를 더 알게 됐어요</h3><div class="bd"><p>원래 사주에 관심이 많아서 방문했는데 운세처방소는 상담 방식이 조금 다르더라고요.</p><p>먼저 성향검사를 통해 제 성격과 생각하는 방식을 알아보고 사주 상담을 진행했어요.</p><p>사주에서 이야기하는 타고난 기질과 검사에서 나온 현재의 성향을 함께 살펴보니까 저를 여러 관점에서 이해할 수 있어서 좋았습니다.</p><p>미래에 대한 이야기도 좋았지만, 무엇보다 지금의 저를 이해하고 앞으로 어떤 방향으로 성장하면 좋을지 생각해 볼 수 있었던 점이 가장 기억에 남아요.</p></div><p class="who">22세 · 대학생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>나우트랙 타로</span></div><h3>막연했던 고민이 정리됐어요</h3><div class="bd"><p>처음에는 타로만 보는 곳인 줄 알았는데, 성향검사를 먼저 한다는 점이 신기했어요. 검사 결과를 통해 제가 어떤 성향이고 어떤 상황에서 고민이 많아지는지 알게 됐어요.</p><p>그다음 타로 상담을 진행하니 단순히 카드의 의미만 설명해 주는 게 아니라 제 성향과 현재 상황을 연결해서 이야기해 주셔서 훨씬 이해가 잘됐어요.</p><p>특히 제가 왜 같은 고민을 반복하는지 생각해 보는 계기가 됐습니다. 다른 곳과는 상담 방식이 확실히 다른 것 같아요.</p></div><p class="who">30대 직장인 · 여성</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>나우트랙 타로</span></div><h3>제 성격을 알고 타로를 보니 달랐어요</h3><div class="bd"><p>평소 타로를 몇 번 봤지만 이번 상담은 조금 특별했어요. 먼저 성향검사를 통해 제 성격과 생각하는 방식을 알아보고 상담을 시작하니까 카드 해석을 받아들이는 느낌부터 달랐어요.</p><p>특히 인간관계 문제로 고민이 많았는데, 제가 상대방의 말과 행동에 어떻게 반응하는지 짚어보면서 타로 상담을 진행해 주셨어요.</p><p>미래가 어떻게 될지만 듣는 것보다 제가 어떤 선택을 해야 할지 생각할 수 있어서 더 도움이 됐습니다. 다음에도 고민이 생기면 다시 방문하고 싶어요.</p></div><p class="who">20대 직장인 · 여성</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>나우트랙 타로</span></div><h3>단순한 점이 아니라 나를 알아가는 시간</h3><div class="bd"><p>요즘 진로 문제 때문에 생각이 많아서 방문했어요. 성향검사부터 진행하고 타로를 보는데, 제가 어떤 부분에 강점이 있고 어떤 상황에서 결정을 어려워하는지 먼저 알 수 있어서 좋았어요.</p><p>타로 결과도 제 성향과 연결해서 설명해 주시니 막연했던 고민이 조금씩 구체적으로 정리되더라고요.</p><p>무엇보다 무조건 잘될 거라는 이야기보다 현재 상황을 객관적으로 돌아보고 제가 할 수 있는 선택을 생각하게 해준 점이 좋았습니다. 상담을 받고 나니 마음이 한결 가벼워졌어요.</p></div><p class="who">30대 직장인 · 남성</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>플로우트랙 사주</span></div><h3>사주를 이렇게 입체적으로 볼 수 있네요</h3><div class="bd"><p>평소 사주에 관심이 많아서 여러 곳에서 상담을 받아봤는데 운세처방소는 진행 방식이 달라서 기억에 남아요.</p><p>사주를 보기 전에 성향검사를 통해 제 기질과 성격을 먼저 살펴보는데, 이후 사주 풀이를 들으면서 두 가지 내용을 비교해 볼 수 있다는 점이 좋았어요.</p><p>단순히 사주에 이런 운이 있다고 설명하는 것이 아니라 제가 실제로 어떤 성향을 가지고 있고, 그것을 어떻게 활용하면 좋을지 생각해 볼 수 있었어요.</p><p>나 자신을 더 깊이 이해하는 시간이었습니다.</p></div><p class="who">40대 직장인 · 여성</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>플로우트랙 사주</span></div><h3>제 강점과 부족한 부분을 알게 됐어요</h3><div class="bd"><p>요즘 이직과 앞으로의 진로 때문에 고민이 많았어요. 사주 상담을 받으러 갔는데 먼저 성향검사를 진행해서 조금 의외였어요.</p><p>그런데 검사 결과를 먼저 듣고 사주 풀이를 이어가니 제가 평소 어떤 방식으로 판단하고 행동하는지 이해하는 데 도움이 되더라고요.</p><p>특히 타고난 기질과 현재 제 성향을 함께 살펴보면서 앞으로 어떤 부분을 발전시키면 좋을지 생각할 수 있었어요.</p><p>운세만 듣고 끝나는 게 아니라 실제 제 삶에 적용할 수 있는 이야기를 들을 수 있어서 만족스러웠습니다.</p></div><p class="who">30대 직장인 · 남성</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>플로우트랙 사주</span></div><h3>과거와 현재, 앞으로의 방향을 생각하게 됐어요</h3><div class="bd"><p>사주 상담은 태어난 날짜와 시간으로만 풀이하는 줄 알았는데, 이곳은 성향검사부터 시작해서 조금 더 체계적으로 느껴졌어요.</p><p>먼저 제 성격과 심리적인 특성을 확인하고 사주를 통해 타고난 기질과 삶의 흐름을 살펴보니 저 자신을 여러 방향에서 이해할 수 있었어요.</p><p>특히 제가 가진 장점은 무엇인지, 앞으로 어떤 부분을 조심하고 보완하면 좋을지 정리할 수 있었던 게 가장 좋았습니다.</p><p>단순히 미래를 맞히는 상담이 아니라 앞으로의 삶을 주도적으로 준비하는 데 도움이 되는 시간이었어요.</p></div><p class="who">40대 자영업 · 여성</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>진로 고민이 조금씩 정리됐어요</h3><div class="bd"><p>졸업을 앞두고 취업을 해야 할지 대학원에 진학해야 할지 고민이 많았어요. 처음에는 타로만 보는 줄 알았는데 성향검사를 먼저 진행해서 신기했습니다.</p><p>검사 결과를 보면서 제가 어떤 성향이고 어떤 일을 할 때 장점을 발휘하는지 알게 됐어요. 이후 타로 상담을 받으니 제 성향과 진로 고민을 연결해서 설명해 주셔서 훨씬 와닿았습니다.</p><p>막연하게 불안했던 미래를 조금 더 구체적으로 생각해 볼 수 있어서 좋았어요.</p></div><p class="who">22세 · 대학생</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>연애 고민뿐 아니라 제 마음을 알게 됐어요</h3><div class="bd"><p>연애 문제로 친구들에게 고민 상담을 많이 했는데 답답한 마음이 해결되지 않아 방문했어요.</p><p>가장 좋았던 건 타로를 보기 전에 성향검사를 한다는 점이었어요. 제가 연애할 때 어떤 성향인지, 상대방에게 어떤 부분을 기대하는지 먼저 알아보니까 평소 제 행동도 이해가 되더라고요.</p><p>타로 상담까지 이어지니 단순히 상대방의 마음을 궁금해하는 것에서 벗어나 제가 어떤 관계를 원하는지 생각하게 됐어요.</p><p>생각보다 얻어가는 게 많았던 시간이었습니다!</p></div><p class="who">21세 · 대학생</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>저도 몰랐던 제 성향을 발견했어요</h3><div class="bd"><p>평소에 결정을 잘 못 하는 편이라 진로부터 인간관계까지 고민이 정말 많았어요.</p><p>성향검사를 먼저 해보니 제가 어떤 상황에서 고민이 많아지고 결정을 미루는지 돌아볼 수 있었어요. 그다음 타로 상담을 진행하면서 현재 고민을 구체적으로 이야기할 수 있어서 좋았습니다.</p><p>다른 타로 상담과 달리 제 성향을 먼저 알고 상담해 주니까 설명도 더 잘 이해됐어요.</p><p>앞으로 중요한 선택을 할 때 제 성향과 장점을 잘 활용해 봐야겠다는 생각이 들었습니다.</p></div><p class="who">24세 · 대학생</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>제 타고난 기질을 이해하는 시간이었어요</h3><div class="bd"><p>친구 추천으로 사주를 보러 갔는데 성향검사부터 진행해서 처음에는 조금 의아했어요.</p><p>그런데 검사 결과를 통해 현재 제 성격과 행동 패턴을 먼저 알아보고 사주 풀이를 들으니까 타고난 기질과 현재 모습에 대해 비교하면서 생각해 볼 수 있더라고요.</p><p>특히 제가 가진 장점과 앞으로 보완하면 좋을 부분을 함께 이야기해 주셔서 좋았어요.</p><p>단순히 운세를 듣는 것보다 저 자신을 알아가는 느낌이라 만족스러웠습니다.</p></div><p class="who">23세 · 대학생</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>취업 준비 전에 제 강점부터 알게 됐어요</h3><div class="bd"><p>취업 준비를 시작하면서 제가 어떤 일을 잘할 수 있을지 고민이 많았어요. 사주를 보러 왔는데 성향검사까지 함께 진행해서 더 특별하게 느껴졌습니다.</p><p>검사로 제 성향과 강점을 먼저 확인하고 사주를 통해 타고난 기질과 삶의 흐름을 살펴보니까 앞으로 진로를 선택할 때 어떤 점을 고려하면 좋을지 생각할 수 있었어요.</p><p>막연하게 남들과 비교하면서 불안해하기보다 제 장점을 살리는 방향으로 준비해야겠다는 생각이 들었습니다.</p><p>대학생이나 취업 준비생에게 추천하고 싶어요!</p></div><p class="who">25세 · 취업 준비생</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>미래가 궁금해서 갔다가 나를 더 알게 됐어요</h3><div class="bd"><p>원래 사주에 관심이 많아서 방문했는데 운세처방소는 상담 방식이 조금 다르더라고요.</p><p>먼저 성향검사를 통해 제 성격과 생각하는 방식을 알아보고 사주 상담을 진행했어요.</p><p>사주에서 이야기하는 타고난 기질과 검사에서 나온 현재의 성향을 함께 살펴보니까 저를 여러 관점에서 이해할 수 있어서 좋았습니다.</p><p>미래에 대한 이야기도 좋았지만, 무엇보다 지금의 저를 이해하고 앞으로 어떤 방향으로 성장하면 좋을지 생각해 볼 수 있었던 점이 가장 기억에 남아요.</p></div><p class="who">22세 · 대학생</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>막연했던 고민이 정리됐어요</h3><div class="bd"><p>처음에는 타로만 보는 곳인 줄 알았는데, 성향검사를 먼저 한다는 점이 신기했어요. 검사 결과를 통해 제가 어떤 성향이고 어떤 상황에서 고민이 많아지는지 알게 됐어요.</p><p>그다음 타로 상담을 진행하니 단순히 카드의 의미만 설명해 주는 게 아니라 제 성향과 현재 상황을 연결해서 이야기해 주셔서 훨씬 이해가 잘됐어요.</p><p>특히 제가 왜 같은 고민을 반복하는지 생각해 보는 계기가 됐습니다. 다른 곳과는 상담 방식이 확실히 다른 것 같아요.</p></div><p class="who">30대 직장인 · 여성</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>제 성격을 알고 타로를 보니 달랐어요</h3><div class="bd"><p>평소 타로를 몇 번 봤지만 이번 상담은 조금 특별했어요. 먼저 성향검사를 통해 제 성격과 생각하는 방식을 알아보고 상담을 시작하니까 카드 해석을 받아들이는 느낌부터 달랐어요.</p><p>특히 인간관계 문제로 고민이 많았는데, 제가 상대방의 말과 행동에 어떻게 반응하는지 짚어보면서 타로 상담을 진행해 주셨어요.</p><p>미래가 어떻게 될지만 듣는 것보다 제가 어떤 선택을 해야 할지 생각할 수 있어서 더 도움이 됐습니다. 다음에도 고민이 생기면 다시 방문하고 싶어요.</p></div><p class="who">20대 직장인 · 여성</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>단순한 점이 아니라 나를 알아가는 시간</h3><div class="bd"><p>요즘 진로 문제 때문에 생각이 많아서 방문했어요. 성향검사부터 진행하고 타로를 보는데, 제가 어떤 부분에 강점이 있고 어떤 상황에서 결정을 어려워하는지 먼저 알 수 있어서 좋았어요.</p><p>타로 결과도 제 성향과 연결해서 설명해 주시니 막연했던 고민이 조금씩 구체적으로 정리되더라고요.</p><p>무엇보다 무조건 잘될 거라는 이야기보다 현재 상황을 객관적으로 돌아보고 제가 할 수 있는 선택을 생각하게 해준 점이 좋았습니다. 상담을 받고 나니 마음이 한결 가벼워졌어요.</p></div><p class="who">30대 직장인 · 남성</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>사주를 이렇게 입체적으로 볼 수 있네요</h3><div class="bd"><p>평소 사주에 관심이 많아서 여러 곳에서 상담을 받아봤는데 운세처방소는 진행 방식이 달라서 기억에 남아요.</p><p>사주를 보기 전에 성향검사를 통해 제 기질과 성격을 먼저 살펴보는데, 이후 사주 풀이를 들으면서 두 가지 내용을 비교해 볼 수 있다는 점이 좋았어요.</p><p>단순히 사주에 이런 운이 있다고 설명하는 것이 아니라 제가 실제로 어떤 성향을 가지고 있고, 그것을 어떻게 활용하면 좋을지 생각해 볼 수 있었어요.</p><p>나 자신을 더 깊이 이해하는 시간이었습니다.</p></div><p class="who">40대 직장인 · 여성</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>제 강점과 부족한 부분을 알게 됐어요</h3><div class="bd"><p>요즘 이직과 앞으로의 진로 때문에 고민이 많았어요. 사주 상담을 받으러 갔는데 먼저 성향검사를 진행해서 조금 의외였어요.</p><p>그런데 검사 결과를 먼저 듣고 사주 풀이를 이어가니 제가 평소 어떤 방식으로 판단하고 행동하는지 이해하는 데 도움이 되더라고요.</p><p>특히 타고난 기질과 현재 제 성향을 함께 살펴보면서 앞으로 어떤 부분을 발전시키면 좋을지 생각할 수 있었어요.</p><p>운세만 듣고 끝나는 게 아니라 실제 제 삶에 적용할 수 있는 이야기를 들을 수 있어서 만족스러웠습니다.</p></div><p class="who">30대 직장인 · 남성</p></article>
+<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>과거와 현재, 앞으로의 방향을 생각하게 됐어요</h3><div class="bd"><p>사주 상담은 태어난 날짜와 시간으로만 풀이하는 줄 알았는데, 이곳은 성향검사부터 시작해서 조금 더 체계적으로 느껴졌어요.</p><p>먼저 제 성격과 심리적인 특성을 확인하고 사주를 통해 타고난 기질과 삶의 흐름을 살펴보니 저 자신을 여러 방향에서 이해할 수 있었어요.</p><p>특히 제가 가진 장점은 무엇인지, 앞으로 어떤 부분을 조심하고 보완하면 좋을지 정리할 수 있었던 게 가장 좋았습니다.</p><p>단순히 미래를 맞히는 상담이 아니라 앞으로의 삶을 주도적으로 준비하는 데 도움이 되는 시간이었어요.</p></div><p class="who">40대 자영업 · 여성</p></article>
 </div>
 <p class="hint">옆으로 넘겨서 후기 12개 모두 보기</p>
 </div></section>
@@ -329,10 +347,10 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <div class="head"><h2>궁금한 게 있나요?</h2><p>운세처방소에 대해 자주 물어보시는 이야기를 모았어요.</p></div>
 <div class="list">
 <details class="faq" open><summary>타로·사주 상담 전에 성향 분석을 꼭 받아야 하나요?</summary><div class="ans">네! 운세처방소의 모든 타로·사주 상담은 성향 분석 결과를 바탕으로 진행돼요. 나를 먼저 이해해야 나의 운의 흐름도 더 잘 보이니까요.</div></details>
-<details class="faq"><summary>마이트랙 성향검사에서는 무엇을 알아보나요?</summary><div class="ans">특별한 성향 분석 도구로 성격과 성향, 감정 패턴, 인간관계 스타일, 사고방식, 나의 강점과 가능성까지 자세히 살펴봐요. 이 결과가 타로·사주 상담의 바탕이 돼요.</div></details>
+<details class="faq"><summary>마음진맥 성향검사에서는 무엇을 알아보나요?</summary><div class="ans">특별한 성향 분석 도구로 성격과 성향, 감정 패턴, 인간관계 스타일, 사고방식, 나의 강점과 가능성까지 자세히 살펴봐요. 이 결과가 타로·사주 상담의 바탕이 돼요.</div></details>
 <details class="faq"><summary>어떤 고민을 상담할 수 있나요?</summary><div class="ans">연애운, 금전운, 직장운, 사업운, 인간관계, 진로와 방향까지! 성향 분석으로 이해한 나를 바탕으로 지금 나에게 필요한 이야기를 함께 찾아요.</div></details>
-<details class="faq"><summary>상담은 어떻게 신청하나요?</summary><div class="ans">홈페이지의 <a href="#apply">상담 신청하기</a>에서 신청서를 작성해 주세요. 확인 후 예약 확정 안내를 드리고, 마이트랙 성향검사부터 차례로 진행돼요.</div></details>
-<details class="faq"><summary>비용과 소요 시간은 어떻게 되나요?</summary><div class="ans">타로 상담은 20분 30,000원부터, 사주 상담은 30분 50,000원부터, 타로 + 사주 프리미엄 상담은 60분 90,000원부터예요. 자세한 내용은 <a href="#price">상담 이용 요금 안내</a>를 확인해 주세요. 모든 상담은 사전 예약제로 운영돼요.<br/>마이트랙 성향검사는 상담 요금에 포함돼 있어요.</div></details>
+<details class="faq"><summary>상담은 어떻게 신청하나요?</summary><div class="ans">홈페이지의 <a href="#apply">상담 신청하기</a>에서 신청서를 작성해 주세요. 확인 후 예약 확정 안내를 드리고, 마음진맥 성향검사부터 차례로 진행돼요.</div></details>
+<details class="faq"><summary>비용과 소요 시간은 어떻게 되나요?</summary><div class="ans">타로 처방은 20분 30,000원부터, 사주 처방은 30분 50,000원부터예요. 자세한 내용은 <a href="#price">상담 이용 요금 안내</a>를 확인해 주세요. 모든 상담은 사전 예약제로 운영돼요.<br/>마음진맥 성향검사는 상담 요금에 포함돼 있어요.</div></details>
 <details class="faq"><summary>상담은 온라인으로 하나요, 만나서 하나요?</summary><div class="ans">타로·사주 상담은 <strong>서울역 · 사당역 · 강남역 인근 공용 오피스</strong>에서 대면으로 진행돼요. 상세 위치는 상담사님과 날짜에 따라 달라서, 예약하신 분께 개별로 안내해 드려요.<br/>비대면(온라인·전화) 상담은 진행하지 않아요.<br/>운영시간은 평일·토요일 오전 10:00 ~ 오후 10:00이고, 일요일과 공휴일은 휴무예요.</div></details>
 <details class="faq"><summary>예약 변경·취소와 환불은 어떻게 하나요?</summary><div class="ans">상담 예약 변경·취소는 상담 예정일 하루 전까지 연락해 주세요. 하루 전까지 취소하시면 전액 환불해 드려요. 자세한 내용은 <a href="#policy">예약 변경 · 취소 · 환불 안내</a>를 확인해 주세요.</div></details>
 </div>
@@ -341,14 +359,14 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 
 <!-- 상담 신청 -->
 <section id="apply" class="band wood"><div class="in mid">
-<div class="head c"><h2>상담 신청하기</h2><p>신청서를 남겨 주시면 예약 확정을 위해 연락드려요.<br>마이트랙 성향검사는 모든 상담에 포함되어 있어요.</p></div>
-<ol class="steps" style="margin-top:30px;grid-template-columns:repeat(auto-fit,minmax(185px,1fr))"><li><b>신청서 작성</b></li><li><b>예약 확정 연락</b></li><li><b>마이트랙 성향검사</b></li><li><b>대면 상담 진행</b></li></ol>
+<div class="head c"><h2>상담 신청하기</h2><p>신청서를 남겨 주시면 예약 확정을 위해 연락드려요.<br>마음진맥 성향검사는 모든 상담에 포함되어 있어요.</p></div>
+<ol class="steps" style="margin-top:30px;grid-template-columns:repeat(auto-fit,minmax(185px,1fr))"><li><b>신청서 작성</b></li><li><b>예약 확정 연락</b></li><li><b>마음진맥 성향검사</b></li><li><b>대면 상담 진행</b></li></ol>
 <div class="form">
 <div class="ttl"><h3>상담 신청서</h3><img src="./assets/logo.webp" alt="" width="58" height="58"></div>
 <sc-if value="{{showForm}}" hint-placeholder-val="{{ true }}">
 <form onSubmit="{{submit}}">
 
-<div><span class="fl">상담 종류<em>*</em></span><div class="opts">
+<div><span class="fl">상담 종류<em>*</em> <small>둘 중 하나를 골라 주세요</small></span><div class="opts">
 <sc-for list="{{kinds}}" as="k" hint-placeholder-count="3">
 <button type="button" class="{{k.cls}}" onClick="{{k.pick}}">{{k.label}}</button>
 </sc-for>
@@ -413,21 +431,19 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 
 <a href="#apply" class="btn fab">타로·사주 상담 문의</a>
 
-<footer class="foot wood"><img src="./assets/logo.webp" alt="" width="76" height="76"><b>운세처방소</b>FORTUNE PRESCRIPTION STUDIO<br>나를 알면, 운이 보입니다.</footer>
+<footer class="foot wood"><img src="./assets/logo.webp" alt="" width="76" height="76"><b>운세처방소</b>FORTUNE PRESCRIPTION STUDIO<br>나를 알면, 운이 보입니다.<br><small>‘진맥’과 ‘처방’은 상담을 비유한 이름이며, 의료 행위가 아니에요.</small></footer>
 
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6400}}'>
 const PLANS = {
   tarot: [['20분 기본 상담', '30,000원'], ['30분 집중 상담', '40,000원'], ['60분 심층 상담', '70,000원']],
-  saju: [['30분 기본 상담', '50,000원'], ['60분 종합 상담', '80,000원'], ['60분 궁합 상담', '100,000원']],
-  special: [['타로 + 사주 60분', '90,000원'], ['타로 + 사주 90분', '130,000원']]
+  saju: [['30분 기본 상담', '50,000원'], ['60분 종합 상담', '80,000원'], ['60분 궁합 상담', '100,000원']]
 };
-const KINDS = [['tarot', 'NOW TRACK 타로'], ['saju', 'FLOW TRACK 사주'], ['special', 'SPECIAL 타로 + 사주']];
+const KINDS = [['tarot', '타로 처방'], ['saju', '사주 처방']];
 const COUNSELORS = {
-  tarot: ['상관없음', '소울 (타로)', '미래 (타로)', '서윤 (사주)', '현우 (사주)'],
-  saju: ['상관없음', '소울 (타로)', '미래 (타로)', '서윤 (사주)', '현우 (사주)'],
-  special: ['상관없음', '소울 (타로)', '미래 (타로)', '서윤 (사주)', '현우 (사주)']
+  tarot: ['상관없음', '소울 (타로)', '미래 (타로)'],
+  saju: ['상관없음', '서윤 (사주)', '현우 (사주)']
 };
 const FORM_URL = 'https://script.google.com/macros/s/AKfycbzplqGchgoUnX1hpDWPfUOmiXVucudft5iFVgkAafFxTWapcVZmkOFy-colttIxpMll/exec';
 const EMPTY = { kind: 'tarot', plan: 0, counselor: '상관없음', name: '', phone: '', date: '', time: '', memo: '', agree: false, policy: false };
@@ -462,6 +478,8 @@ class Component extends DCLogic {
       kinds: KINDS.map((k) => ({ label: k[1], cls: 'pill' + (f.kind === k[0] ? ' on' : ''), pick: () => set({ kind: k[0], plan: 0, counselor: '상관없음' }) })),
       plans: plans.map((pl, i) => ({ label: pl[0], price: pl[1], cls: 'pill' + (f.plan === i ? ' on' : ''), pick: () => set({ plan: i }) })),
       counselors: COUNSELORS[f.kind].map((c) => ({ label: c, cls: 'pill' + (f.counselor === c ? ' on' : ''), pick: () => set({ counselor: c }) })),
+      pickTarot: () => set({ kind: 'tarot', plan: 0, counselor: '상관없음' }),
+      pickSaju: () => set({ kind: 'saju', plan: 0, counselor: '상관없음' }),
       onName: val('name'),
       onPhone: val('phone'),
       onDate: val('date'),
