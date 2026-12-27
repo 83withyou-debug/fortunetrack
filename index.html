@@ -135,7 +135,7 @@ body{margin:0;background:var(--hanji)}
 .csl details{border-top:1px solid var(--line);margin-top:auto}
 .csl details h4{margin:8px 0 2px;font-size:15px;color:var(--seal)}
 .csl ul,.ans ul{margin:0;padding-left:18px}
-.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:44px auto 0}
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:44px auto 0}
 .pr{background:var(--paper);color:var(--ink);padding:28px 26px 14px;border-radius:4px;position:relative}
 .pr h3{font-size:28px;display:flex;align-items:center;gap:12px;padding-bottom:18px;border-bottom:3px double currentColor}
 .pr h3 small{display:block;font:400 14px/1.4 'Gowun Dodum',sans-serif;opacity:.8}
@@ -144,6 +144,8 @@ body{margin:0;background:var(--hanji)}
 .pr div i{flex:1;border-bottom:2px dotted #B99B6B;transform:translateY(-5px)}
 .pr div b{font:400 24px/1 'Song Myung','Nanum Myeongjo',serif;white-space:nowrap}
 .pr div small{font-size:15px;color:var(--sub)}
+.pr.sp{background:var(--seal);color:#FFF5E2}.pr.sp small{color:#FBDDC5}.pr.sp div i{border-color:#E8A590}.pr.sp div+div{border-color:rgba(255,240,215,.3)}
+.pr.sp .seal{background:#FFF5E2;color:var(--seal);box-shadow:inset 0 0 0 2px #FFF5E2,inset 0 0 0 3.5px var(--seal)}
 .terms{list-style:none;margin:28px 0 0;padding:0;color:#F0E2C8;font-size:15.5px;columns:2;column-gap:40px}
 .terms li{break-inside:avoid;padding:2px 0 2px 1.2em;text-indent:-1.2em}
 .faq{border-bottom:1px solid #C9B48C}
@@ -252,6 +254,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <article class="pack"><img src="./assets/pack-tarot.webp" alt="타로 카드가 담긴 약봉투와 말린 약재" width="840" height="840"><span class="seal" aria-hidden="true">타로</span><h3>타로 처방</h3><p class="sub">현재를 돌아보는 과정</p><p>지금 내가 마주한 고민과 감정, 관계와 선택의 방향을 살펴봐요.</p></article>
 <article class="pack"><img src="./assets/pack-saju.webp" alt="옛 책과 천문도" width="840" height="840"><span class="seal j" aria-hidden="true">사주</span><h3>사주 처방</h3><p class="sub">삶의 큰 흐름을 살펴보는 과정</p><p>타고난 기질과 인생의 흐름을 전통 명리학의 관점에서 알아봐요.</p></article>
 </div>
+<p style="text-align:center;margin-top:26px">둘 다 궁금하다면 <a href="#price"><b>프리미엄 상담</b></a>으로 타로와 사주를 함께 볼 수 있어요.</p>
 <div class="vs"><p>운명을 듣는 데서 끝나는 상담</p><p class="t">나 자신을 이해하고 더 나은 선택을 할 수 있도록 돕는 상담</p></div>
 <p style="text-align:center;margin-top:24px;color:var(--sub)">그것이 성향검사 후 타로와 사주 상담을 진행하는 가장 큰 이유입니다.</p>
 </div></section>
@@ -306,6 +309,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <div class="prices">
 <article class="pr "><h3><span class="seal">타</span><span>타로 처방<small>마음진맥 성향검사 포함</small></span></h3><div><small>20분</small>기본 상담<i></i><b>30,000원</b></div><div><small>30분</small>집중 상담<i></i><b>40,000원</b></div><div><small>60분</small>심층 상담<i></i><b>70,000원</b></div></article>
 <article class="pr "><h3><span class="seal">사</span><span>사주 처방<small>마음진맥 성향검사 포함</small></span></h3><div><small>30분</small>기본 상담<i></i><b>50,000원</b></div><div><small>60분</small>종합 상담<i></i><b>80,000원</b></div><div><small>60분</small>궁합 상담<i></i><b>100,000원</b></div></article>
+<article class="pr sp"><h3><span class="seal">복</span><span>프리미엄 상담<small>타로와 사주를 함께, 마음진맥 성향검사 포함</small></span></h3><div><small>60분</small>타로 + 사주<i></i><b>90,000원</b></div><div><small>90분</small>타로 + 사주<i></i><b>130,000원</b></div></article>
 </div>
 <ul class="terms"><li>※ 마음진맥 성향검사는 모든 상담 요금에 포함되어 있습니다.</li><li>※ 모든 상담은 사전 예약제로 운영됩니다.</li><li>※ 대면 상담은 예약 확정 후 지정된 장소에서 진행됩니다.</li><li>※ 비대면(온라인·전화) 상담은 진행하지 않습니다.</li><li>※ 상담 시간 및 추가 상담은 별도 문의 바랍니다.</li></ul>
 </div></section>
@@ -350,7 +354,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <details class="faq"><summary>마음진맥 성향검사에서는 무엇을 알아보나요?</summary><div class="ans">특별한 성향 분석 도구로 성격과 성향, 감정 패턴, 인간관계 스타일, 사고방식, 나의 강점과 가능성까지 자세히 살펴봐요. 이 결과가 타로·사주 상담의 바탕이 돼요.</div></details>
 <details class="faq"><summary>어떤 고민을 상담할 수 있나요?</summary><div class="ans">연애운, 금전운, 직장운, 사업운, 인간관계, 진로와 방향까지! 성향 분석으로 이해한 나를 바탕으로 지금 나에게 필요한 이야기를 함께 찾아요.</div></details>
 <details class="faq"><summary>상담은 어떻게 신청하나요?</summary><div class="ans">홈페이지의 <a href="#apply">상담 신청하기</a>에서 신청서를 작성해 주세요. 확인 후 예약 확정 안내를 드리고, 마음진맥 성향검사부터 차례로 진행돼요.</div></details>
-<details class="faq"><summary>비용과 소요 시간은 어떻게 되나요?</summary><div class="ans">타로 처방은 20분 30,000원부터, 사주 처방은 30분 50,000원부터예요. 자세한 내용은 <a href="#price">상담 이용 요금 안내</a>를 확인해 주세요. 모든 상담은 사전 예약제로 운영돼요.<br/>마음진맥 성향검사는 상담 요금에 포함돼 있어요.</div></details>
+<details class="faq"><summary>비용과 소요 시간은 어떻게 되나요?</summary><div class="ans">타로 처방은 20분 30,000원부터, 사주 처방은 30분 50,000원부터, 타로 + 사주 프리미엄 상담은 60분 90,000원부터예요. 자세한 내용은 <a href="#price">상담 이용 요금 안내</a>를 확인해 주세요. 모든 상담은 사전 예약제로 운영돼요.<br/>마음진맥 성향검사는 상담 요금에 포함돼 있어요.</div></details>
 <details class="faq"><summary>상담은 온라인으로 하나요, 만나서 하나요?</summary><div class="ans">타로·사주 상담은 <strong>서울역 · 사당역 · 강남역 인근 공용 오피스</strong>에서 대면으로 진행돼요. 상세 위치는 상담사님과 날짜에 따라 달라서, 예약하신 분께 개별로 안내해 드려요.<br/>비대면(온라인·전화) 상담은 진행하지 않아요.<br/>운영시간은 평일·토요일 오전 10:00 ~ 오후 10:00이고, 일요일과 공휴일은 휴무예요.</div></details>
 <details class="faq"><summary>예약 변경·취소와 환불은 어떻게 하나요?</summary><div class="ans">상담 예약 변경·취소는 상담 예정일 하루 전까지 연락해 주세요. 하루 전까지 취소하시면 전액 환불해 드려요. 자세한 내용은 <a href="#policy">예약 변경 · 취소 · 환불 안내</a>를 확인해 주세요.</div></details>
 </div>
@@ -366,7 +370,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <sc-if value="{{showForm}}" hint-placeholder-val="{{ true }}">
 <form onSubmit="{{submit}}">
 
-<div><span class="fl">상담 종류<em>*</em> <small>둘 중 하나를 골라 주세요</small></span><div class="opts">
+<div><span class="fl">상담 종류<em>*</em> <small>둘 다 보고 싶다면 프리미엄을 골라 주세요</small></span><div class="opts">
 <sc-for list="{{kinds}}" as="k" hint-placeholder-count="3">
 <button type="button" class="{{k.cls}}" onClick="{{k.pick}}">{{k.label}}</button>
 </sc-for>
@@ -438,12 +442,14 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6400}}'>
 const PLANS = {
   tarot: [['20분 기본 상담', '30,000원'], ['30분 집중 상담', '40,000원'], ['60분 심층 상담', '70,000원']],
-  saju: [['30분 기본 상담', '50,000원'], ['60분 종합 상담', '80,000원'], ['60분 궁합 상담', '100,000원']]
+  saju: [['30분 기본 상담', '50,000원'], ['60분 종합 상담', '80,000원'], ['60분 궁합 상담', '100,000원']],
+  special: [['타로 + 사주 60분', '90,000원'], ['타로 + 사주 90분', '130,000원']]
 };
-const KINDS = [['tarot', '타로 처방'], ['saju', '사주 처방']];
+const KINDS = [['tarot', '타로 처방'], ['saju', '사주 처방'], ['special', '프리미엄 (타로 + 사주)']];
 const COUNSELORS = {
   tarot: ['상관없음', '소울 (타로)', '미래 (타로)'],
-  saju: ['상관없음', '서윤 (사주)', '현우 (사주)']
+  saju: ['상관없음', '서윤 (사주)', '현우 (사주)'],
+  special: ['상관없음', '소울 (타로)', '미래 (타로)', '서윤 (사주)', '현우 (사주)']
 };
 const FORM_URL = 'https://script.google.com/macros/s/AKfycbzplqGchgoUnX1hpDWPfUOmiXVucudft5iFVgkAafFxTWapcVZmkOFy-colttIxpMll/exec';
 const EMPTY = { kind: 'tarot', plan: 0, counselor: '상관없음', name: '', phone: '', date: '', time: '', memo: '', agree: false, policy: false };
