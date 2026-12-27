@@ -145,10 +145,6 @@ body{margin:0;background:var(--hanji)}
 .rev .bd{display:flex;flex-direction:column;gap:9px;font-size:15.5px;line-height:1.75;color:var(--sub);flex:1}
 .rev .who{border-top:1px solid var(--line);padding-top:12px;font-size:14.5px;color:var(--sub)}
 .hint{text-align:center;font-size:15px;color:var(--sub)}
-.prd{flex-basis:clamp(230px,23.4%,290px)}
-.prd img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:4px 4px 0 0;background:#fff}
-.prd div{padding:16px 18px 20px}
-.prd h3{font-size:22px}.prd p{font-size:14px;line-height:1.45;color:var(--sub);margin-top:5px}
 .form{background:var(--paper);color:var(--ink);padding:clamp(24px,4.4vw,52px);border-radius:4px;margin-top:26px;box-shadow:0 24px 44px rgba(0,0,0,.3);position:relative}
 .form .ttl{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--ink);padding-bottom:16px;margin-bottom:28px}
 .form .ttl h3{font-size:29px}
@@ -205,7 +201,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 
 <header class="top hanji"><nav aria-label="메인 메뉴">
 <a href="#top" class="logo"><img src="./assets/logo.webp" alt="" width="54" height="54"><span><b>운세처방소</b><small>FORTUNE PRESCRIPTION STUDIO</small></span></a>
-<div class="links"><a href="#about">소개</a><a href="#analysis">성향 분석</a><a href="#tarot">타로·사주</a><a href="#price">요금</a><a href="#shop">행운 소품</a><a href="#qna">자주 묻는 질문</a></div>
+<div class="links"><a href="#about">소개</a><a href="#analysis">성향 분석</a><a href="#tarot">타로·사주</a><a href="#price">요금</a><a href="#qna">자주 묻는 질문</a></div>
 <a href="#apply" class="btn">상담 신청</a>
 </nav></header>
 
@@ -328,25 +324,8 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <p class="hint">옆으로 넘겨서 후기 12개 모두 보기</p>
 </div></section>
 
-<!-- 행운 소품 -->
-<section id="shop" class="band jade"><div class="in">
-<div class="rowh"><div class="head">
-<h2>행운도 귀엽게 챙기자!</h2>
-<p>좋은 기운은 가까이, 나쁜 기운은 멀리! 나를 위한 작은 행운을 만나보세요.<br>모든 소품은 <b>운세처방소 네이버 스마트스토어</b>에서 구매할 수 있어요.</p>
-<div><a href="https://smartstore.naver.com/shop-official" target="_blank" rel="noopener" class="btn alt">스마트스토어에서 구매하기</a></div></div>
-<div class="arrows"><button type="button" aria-label="이전 상품" onClick="{{prevProduct}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="다음 상품" onClick="{{nextProduct}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
-<div class="track" ref="{{setPTrack}}">
-<article class="rv-card prd"><img src="./assets/fd977c3e42110b25fd2b23f1b743a0cc.webp" alt="Stone Doggy keyring" loading="lazy"><div><h3>원석 댕댕 키링</h3><p>Stone Doggy keyring</p></div></article>
-<article class="rv-card prd"><img src="./assets/5328b76c585e7993d4f09b84ac02c9c1.webp" alt="Stone Doggy ring" loading="lazy"><div><h3>원석 댕댕 반지</h3><p>Stone Doggy ring</p></div></article>
-<article class="rv-card prd"><img src="./assets/4f59f61bf021c8218b0f0c0f15c2e519.webp" alt="LUCKY PEBBLE – GEMSTONE CROCHET KEYRING" loading="lazy"><div><h3>포춘쿠키 키링</h3><p>LUCKY PEBBLE – GEMSTONE CROCHET KEYRING</p></div></article>
-<article class="rv-card prd"><img src="./assets/954eaf890737aff1131d0eb85c1b8258.webp" alt="12 ZODIAC FRIENDS KEYRING" style="object-fit:contain" loading="lazy"><div><h3>12띠 친구들 키링</h3><p>12 ZODIAC FRIENDS KEYRING</p></div></article>
-<article class="rv-card prd"><img src="./assets/880622eda68bc357f8660dc2fb511df4.webp" alt="LUCKY LITTLE KNOT BRACELET" loading="lazy"><div><h3>소원 매듭 팔찌</h3><p>LUCKY LITTLE KNOT BRACELET</p></div></article>
-<article class="rv-card prd"><img src="./assets/b6f90addd070eb93325a210ef0617d38.webp" alt="MY PET STONE – LITTLE GEM FRIENDS" loading="lazy"><div><h3>나의 반려원석</h3><p>MY PET STONE – LITTLE GEM FRIENDS</p></div></article>
-</div>
-</div></section>
-
 <!-- 자주 묻는 질문 -->
-<section id="qna" class="band"><div class="in mid">
+<section id="qna" class="band" style="background:var(--paper)"><div class="in mid">
 <div class="head"><h2>궁금한 게 있나요?</h2><p>운세처방소에 대해 자주 물어보시는 이야기를 모았어요.</p></div>
 <div class="list">
 <details class="faq" open><summary>타로·사주 상담 전에 성향 분석을 꼭 받아야 하나요?</summary><div class="ans">네! 운세처방소의 모든 타로·사주 상담은 성향 분석 결과를 바탕으로 진행돼요. 나를 먼저 이해해야 나의 운의 흐름도 더 잘 보이니까요.</div></details>
@@ -355,7 +334,6 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <details class="faq"><summary>상담은 어떻게 신청하나요?</summary><div class="ans">홈페이지의 <a href="#apply">상담 신청하기</a>에서 신청서를 작성해 주세요. 확인 후 예약 확정 안내를 드리고, 마이트랙 성향검사부터 차례로 진행돼요.</div></details>
 <details class="faq"><summary>비용과 소요 시간은 어떻게 되나요?</summary><div class="ans">타로 상담은 20분 30,000원부터, 사주 상담은 30분 50,000원부터, 타로 + 사주 프리미엄 상담은 60분 90,000원부터예요. 자세한 내용은 <a href="#price">상담 이용 요금 안내</a>를 확인해 주세요. 모든 상담은 사전 예약제로 운영돼요.<br/>마이트랙 성향검사는 상담 요금에 포함돼 있어요.</div></details>
 <details class="faq"><summary>상담은 온라인으로 하나요, 만나서 하나요?</summary><div class="ans">타로·사주 상담은 <strong>서울역 · 사당역 · 강남역 인근 공용 오피스</strong>에서 대면으로 진행돼요. 상세 위치는 상담사님과 날짜에 따라 달라서, 예약하신 분께 개별로 안내해 드려요.<br/>비대면(온라인·전화) 상담은 진행하지 않아요.<br/>운영시간은 평일·토요일 오전 10:00 ~ 오후 10:00이고, 일요일과 공휴일은 휴무예요.</div></details>
-<details class="faq"><summary>행운 소품은 어디서 구매할 수 있나요?</summary><div class="ans">운세처방소의 행운 소품은 모두 <strong>운세처방소 네이버 스마트스토어</strong>에서 구매할 수 있어요.</div></details>
 <details class="faq"><summary>예약 변경·취소와 환불은 어떻게 하나요?</summary><div class="ans">상담 예약 변경·취소는 상담 예정일 하루 전까지 연락해 주세요. 하루 전까지 취소하시면 전액 환불해 드려요. 자세한 내용은 <a href="#policy">예약 변경 · 취소 · 환불 안내</a>를 확인해 주세요.</div></details>
 </div>
 <p style="margin-top:22px;color:var(--sub)">더 궁금한 점이 있다면 언제든 <a href="#contact"><b>문의해 주세요</b></a></p>
@@ -474,9 +452,6 @@ class Component extends DCLogic {
     return {
       setTrack: (el) => { this.track = el; },
       setCTrack: (el) => { this.ctrack = el; },
-      setPTrack: (el) => { this.ptrack = el; },
-      prevProduct: step(-1, 'ptrack'),
-      nextProduct: step(1, 'ptrack'),
       prevReview: step(-1),
       nextReview: step(1),
       prevCounselor: step(-1, 'ctrack'),
