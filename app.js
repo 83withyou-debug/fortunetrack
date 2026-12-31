@@ -29,7 +29,7 @@ var SCRIPT_URL = '';
     if (!d.date) return show('희망 날짜를 골라 주세요.', 'date');
     if (d.date < '2027-01-01' || d.date > '2027-02-28') return show('희망 날짜는 2027년 1월과 2월 중에서 골라 주세요.', 'date');
     if (!d.region) return show('거주 지역을 골라 주세요.', 'region-1');
-    if (d.region === '그 외') return show('이번 이벤트는 서울·경기에 사는 분만 신청할 수 있어요.', 'region-1');
+    if (d.region === '그 외') return show('이번 이벤트는 서울·경기 거주자만 신청할 수 있어요.', 'region-1');
     if (!d.place) return show('희망 장소를 골라 주세요.', 'place-1');
     if (!d.worry) return show('상담받고 싶은 고민을 입력해 주세요.', 'worry');
     if (!document.getElementById('agree').checked) return show('개인정보 수집·이용에 동의해 주세요.', 'agree');
