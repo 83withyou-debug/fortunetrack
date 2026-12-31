@@ -2,512 +2,174 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<title>운세처방소 | FORTUNE PRESCRIPTION STUDIO</title>
+<title>2027 새해맞이 무료 타로·사주 이벤트 | 운세처방소</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="나를 알면, 운이 보입니다. 성향검사부터 타로·사주 대면 상담까지, 운세처방소">
+<meta name="robots" content="noindex">
+<meta name="description" content="2027년 1~2월, 선착순 27명께 타로 또는 사주 상담을 무료로 해 드려요.">
+<meta name="theme-color" content="#F3EAD7">
 <link rel="icon" href="./assets/icon.png">
 <link rel="apple-touch-icon" href="./assets/icon.png">
-<script src="./support.js"></script>
-</head>
-<body>
-<x-dc>
-<helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&amp;family=Song+Myung&amp;display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--hanji:#F3EAD7;--paper:#FFFAEF;--wood:#6A3F24;--deep:#3A2114;--jade:#3F5E49;--seal:#AE2F27;--brass:#D3A84F;--ink:#2E1D12;--sub:#65503E;--line:#D9C7A6}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--hanji)}
-.yb,.yb *{box-sizing:border-box;min-width:0}
-.yb{color:var(--ink);font:400 17px/1.7 'Gowun Dodum','Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
-.yb h1,.yb h2,.yb h3,.t{font-family:'Song Myung','Nanum Myeongjo','AppleMyungjo',serif;font-weight:400;line-height:1.25;margin:0;text-wrap:balance}
-.yb p{margin:0;text-wrap:pretty}
-.yb h2{font-size:clamp(31px,4.4vw,50px)}
-.yb a{color:inherit}
-.yb :focus-visible{outline:3px solid var(--seal);outline-offset:3px}
-.band{padding:clamp(64px,8vw,112px) max(5vw,20px)}
-.in{max-width:1200px;margin:0 auto}
-.mid{max-width:900px}
+:root{color-scheme:light;--hanji:#F3EAD7;--paper:#FFFAEF;--jade:#3F5E49;--seal:#AE2F27;--ink:#2E1D12;--sub:#65503E;--line:#D9C7A6;--edge:#A98656;--serif:'Song Myung','Nanum Myeongjo','AppleMyungjo',serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:400 17px/1.7 'Gowun Dodum','Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:break-word}
 .hanji{background-color:var(--hanji);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' fill='none' stroke-linecap='round'%3E%3Cg stroke='%23B99B6B' stroke-opacity='.2'%3E%3Cpath d='M20 60q40-22 88 4M210 30q22 40 74 26M340 120q-34 28-20 66M60 200q52 16 70-20M180 250q44-12 60 26M30 330q36-30 80-6M280 330q30 34 86 12M150 390q20-26 58-14M390 260q-18 22-4 50'/%3E%3C/g%3E%3Cg stroke='%23FFFFFF' stroke-opacity='.55' stroke-width='1.6'%3E%3Cpath d='M130 110q30 30 76 10M300 210q38-10 60 20M70 270q20 24 60 14M230 150q14-30 50-30M200 340q26-14 40 10M10 140q20 14 16 40'/%3E%3C/g%3E%3C/svg%3E")}
-.wood{background-color:var(--wood);background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.09) 0 2px,transparent 2px 23px,rgba(255,220,170,.05) 23px 26px,transparent 26px 61px);color:#FBEFD9}
-.jade{background:var(--jade);color:#F7F1E0}
-.yb p.lab{font-size:16px;color:var(--seal);font-weight:700}
-.yb .wood p.lab,.yb .jade p.lab{color:#F0CE86}
-.head{display:flex;flex-direction:column;gap:14px}
-.head p{max-width:680px;color:var(--sub);font-size:18px}
-.wood .head p,.jade .head p{color:#F0E2C8}
-.c{align-items:center;text-align:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 28px;border-radius:6px;border:0;background:var(--seal);color:#FFF8EA !important;font:400 19px/1.2 'Song Myung','Nanum Myeongjo',serif;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 #7C1D18;transition:transform .15s,box-shadow .15s}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.25;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+h2{font-size:clamp(28px,3vw,36px)}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--seal);outline-offset:3px}
+.draft{position:relative;z-index:5;background:var(--ink);color:#FFF5E2;text-align:center;font-size:15px;line-height:1.5;padding:9px 20px}
+.tbd{display:inline-block;border:1.5px dashed var(--seal);border-radius:4px;background:#FBEBDD;color:#8A1F18;padding:1px 9px;font-size:15px}
+.page{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero{position:sticky;top:0;height:100vh;min-height:620px;display:flex;flex-direction:column;align-items:flex-start;gap:18px;padding:34px clamp(24px,4vw,64px);background:#F1DFC1 url(./assets/hero.webp) 50% 15%/cover no-repeat}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;margin-bottom:clamp(8px,3vh,36px)}
+.logo b{display:block;font:400 23px/1.1 var(--serif)}
+.logo small{display:block;font-size:11px;line-height:1.4;color:var(--sub)}
+h1{font-size:clamp(36px,4.3vw,62px);line-height:1.18}
+.hero p{font-size:19px;color:#4F3B2B}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:6px;border:0;background:var(--seal);color:#FFF8EA;font:400 20px/1.2 var(--serif);text-decoration:none;cursor:pointer;box-shadow:0 4px 0 #7C1D18;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(2px);box-shadow:0 2px 0 #7C1D18}
-.btn.alt{background:var(--paper);color:var(--ink) !important;box-shadow:0 4px 0 #C9B48C}
-.btn[disabled]{opacity:.6}
-.seal{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;border-radius:7px;background:var(--seal);color:#FFF6E4;font:400 21px/1 'Song Myung','Nanum Myeongjo',serif;box-shadow:inset 0 0 0 2px var(--seal),inset 0 0 0 3.5px rgba(255,246,228,.75)}
-.top{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);box-shadow:0 6px 18px rgba(58,33,20,.08)}
-.top nav{max-width:1320px;margin:0 auto;padding:10px max(3vw,16px);display:flex;align-items:center;justify-content:space-between;gap:14px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
-.logo b{display:block;font:400 23px/1.1 'Song Myung','Nanum Myeongjo',serif}
-.logo small{display:block;font-size:9.5px;line-height:1.3;color:var(--sub)}
-.links{display:flex}
-.links a{padding:10px 12px;text-decoration:none;white-space:nowrap;font-size:16px}
-.links a:hover{color:var(--seal);text-decoration:underline;text-underline-offset:6px}
-.top .btn{min-height:44px;padding:0 18px;font-size:17px;white-space:nowrap}
-.hero{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1fr);min-height:min(760px,calc(100vh - 66px))}
-.hero .txt{align-self:center;justify-self:end;width:100%;max-width:640px;padding:56px clamp(24px,4vw,64px) 56px max(5vw,20px);display:flex;flex-direction:column;align-items:flex-start;gap:20px}
-.hero h1{font-size:clamp(min(38px,9.8vw),4.3vw,64px);line-height:1.16}
-.hero .txt>p{font-size:19px;color:var(--sub)}
-.hero{position:relative}.hero .pic{position:relative}
-.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 20%);mask-image:linear-gradient(90deg,transparent,#000 20%)}
-.phone{display:none}
-.course{padding:14px 18px;border:1.5px dashed #B08D5B;border-radius:6px;background:rgba(255,250,239,.75);font-size:15px;color:var(--sub)}
-.course b{font-weight:700;color:var(--ink)}
-.base{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);background:var(--paper);border-radius:4px;overflow:hidden;box-shadow:0 14px 26px rgba(58,33,20,.16);margin-top:52px}
-.base img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:60% 80%;display:block}
-.base>div{padding:36px clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:10px}
-.base h3{font-size:clamp(27px,3vw,36px)}.base .sub{color:var(--seal);font-weight:700}.base .pick{color:var(--sub);font-size:15px}
-.yb .or{text-align:center;font-size:clamp(23px,2.6vw,29px);margin:44px 0 24px}
-.packs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
-.yb .mh{text-align:center;margin-top:clamp(64px,7vw,96px);font-size:clamp(28px,3.6vw,42px)}
-.merit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;margin-top:36px}
-.merit .rx{display:flex;flex-direction:column;gap:20px}
-.merit .ttl .seal{width:58px;font-size:19px}
-.merit .lead{font-size:18px;font-weight:700}
-.merit ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.merit li+li{border-top:1px solid var(--line)}
-.merit li{display:block;padding:15px 0;font-size:16px;line-height:1.65;color:var(--sub)}
-.merit li b{display:block;font:400 21px/1.4 'Song Myung','Nanum Myeongjo',serif;color:var(--ink);margin-bottom:3px}
-.merit .fit{font-size:16px;background:#F1E5CB;padding:12px 16px;border-radius:4px;margin-top:auto}.merit .fit b{color:var(--seal);display:block}
-.pack{position:relative;background:var(--paper);padding:0 0 30px;border-radius:3px 3px 8px 8px;box-shadow:0 14px 26px rgba(58,33,20,.16);display:flex;flex-direction:column;gap:9px;text-align:center;align-items:center;overflow:hidden}
-.pack>:not(img,.seal){padding-inline:24px}
-.pack img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover;object-position:50% 100%;display:block}
-.pack::after{content:"";position:absolute;left:0;right:0;top:0;padding-top:68.75%;border-bottom:3px solid var(--seal);pointer-events:none}
-.pack .seal{width:66px;height:46px;margin-top:-32px;position:relative;z-index:1}
-.pack h3{font-size:27px}
-.pack .sub{color:var(--seal);font-weight:700}
-.pack .pick{font-size:14px;color:var(--sub)}
-.tags{display:flex;flex-wrap:wrap;gap:7px}
-.tag{padding:3px 11px;border:1px solid #CDB88F;border-radius:4px;font-size:14px;background:#FBF2DF;color:var(--ink)}
-.vs{display:grid;grid-template-columns:1fr 1.35fr;gap:0;margin-top:52px;border-radius:8px;overflow:hidden}
-.vs p{padding:24px 28px;font-size:18px;display:flex;align-items:center;gap:14px}
-.vs p:first-child{background:#E4D5B6;color:var(--sub)}
-.vs p:last-child{background:var(--jade);color:#FFF9EA}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,88px);align-items:center}
-.rx{background:var(--paper);color:var(--ink);padding:30px clamp(20px,3vw,38px) 34px;border-radius:3px;box-shadow:14px 14px 0 rgba(0,0,0,.18);position:relative}
-.rx .ttl{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:3px double var(--ink);padding-bottom:16px}
-.rx .ttl h3{font-size:27px}
-.rx ol{list-style:none;margin:0;padding:0}
-.rx ol li{display:flex;align-items:center;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line);font-size:19px}
-.rx ol li:last-child{border:0;padding-bottom:0}
-.rx ol li svg{flex:none}
-.note{padding:18px 20px;border:1.5px solid rgba(247,241,224,.4);border-radius:6px;margin-top:10px}
-.cards{display:flex;justify-content:center;height:236px;margin:48px 0 44px}
-.cards svg{width:146px;height:224px;flex:none;filter:drop-shadow(0 12px 14px rgba(0,0,0,.35))}
-.cards svg:nth-child(1){transform:rotate(-10deg) translateY(14px);margin-right:-14px}
-.cards svg:nth-child(2){z-index:1}
-.cards svg:nth-child(3){transform:rotate(10deg) translateY(14px);margin-left:-14px}
-.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
-.steps li{counter-increment:s;display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:5px;background:#82522F;box-shadow:inset 0 0 0 2px #4A2A18,inset 0 0 0 4px rgba(255,220,170,.16);color:#FFF3DE}
-.steps li::before{content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F3D58F,#B5832F);color:#3A2114;display:flex;align-items:center;justify-content:center;font:400 19px/1 'Song Myung',serif}
-.steps b{display:block;font:400 20px/1.3 'Song Myung','Nanum Myeongjo',serif}
-.steps span{font-size:14px;color:#F3DFBD}
-.dw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:16px;padding:10px;background:var(--deep);border-radius:6px}
-.dw span{display:flex;flex-direction:column;align-items:center;gap:12px;padding:14px 4px 12px;background:linear-gradient(#93603A,#7A4B2B);box-shadow:inset 0 0 0 2px #54301B,inset 0 2px 0 3px rgba(255,225,180,.18);border-radius:3px}
-.dw span i{font-style:normal;background:var(--paper);color:var(--ink);padding:3px 12px;font:400 18px/1.4 'Song Myung','Nanum Myeongjo',serif}
-.dw span::after{content:"";width:18px;height:18px;border-radius:50%;border:3px solid var(--brass);border-top-color:#8d6622}
-.rvs{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,3.4vw,48px);margin-top:44px}
-.cab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px;background:var(--deep);border-radius:6px;box-shadow:0 14px 26px rgba(58,33,20,.2)}
-.cab button{position:relative;min-height:124px;padding:16px 8px 40px;border:0;border-radius:3px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:linear-gradient(#93603A,#7A4B2B);box-shadow:inset 0 0 0 2px #54301B,inset 0 2px 0 3px rgba(255,225,180,.18);color:#F8E6C8;font:400 14px/1.3 'Gowun Dodum',sans-serif;transition:background .15s}
-.cab button b{background:var(--paper);color:var(--ink);padding:4px 13px;font:400 clamp(17px,1.7vw,21px)/1.4 'Song Myung','Nanum Myeongjo',serif;white-space:nowrap}
-.cab button::after{content:"";position:absolute;bottom:13px;left:50%;margin-left:-10px;width:20px;height:20px;box-sizing:border-box;border-radius:50%;border:3px solid var(--brass);border-top-color:#8d6622}
-.cab button:hover{background:linear-gradient(#A06B42,#875431)}
-.cab button.on{background:#4A2816;box-shadow:inset 0 9px 14px rgba(0,0,0,.5),inset 0 0 0 2px var(--brass)}
-.cab button.on b{background:var(--seal);color:#FFF6E4}
-.slip{display:flex;flex-direction:column;gap:20px;min-height:526px;box-shadow:0 14px 26px rgba(58,33,20,.16)}
-.slip .ttl .t{font-size:21px}.slip .ttl .seal{width:auto;height:36px;padding:0 13px;font-size:17px;white-space:nowrap}
-.slip .seal.j{background:var(--jade);box-shadow:inset 0 0 0 2px var(--jade),inset 0 0 0 3.5px rgba(255,246,228,.75)}
-.slip h3{font-size:clamp(25px,2.6vw,33px);line-height:1.35}
-.slip .bd{font-size:17.5px;line-height:1.85}
-.slip .ft{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--sub)}
-.slip .ft button{min-height:46px;padding:0 18px;border:1.5px solid #A98656;border-radius:6px;background:none;color:var(--ink);font:400 17px/1 'Song Myung','Nanum Myeongjo',serif;cursor:pointer}
-.slip .ft button:hover{background:#EADBBB}
-@media(max-width:860px){.rvs{grid-template-columns:minmax(0,1fr);margin-top:32px}.cab button{min-height:104px;padding:12px 6px 36px}.slip{min-height:0}}
-.pack .seal.j{background:var(--jade);box-shadow:inset 0 0 0 2px var(--jade),inset 0 0 0 3.5px rgba(255,246,228,.75)}
-.yb summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:48px}
-.yb summary::-webkit-details-marker{display:none}
-.yb summary::after{content:"+";flex:none;font:400 27px/1 'Gowun Dodum',sans-serif;color:var(--seal)}
-.yb details[open]>summary::after{content:"\2212"}
-.ans ul{margin:0;padding-left:18px}
-.more{display:flex;align-items:center;gap:clamp(18px,3vw,40px);background:var(--jade);color:#F7F1E0;border-radius:4px;padding:clamp(24px,3vw,36px) clamp(22px,4vw,52px);margin-top:clamp(28px,3vw,40px)}
-.more .n{flex:none;font:400 26px/1 'Song Myung','Nanum Myeongjo',serif;color:#F0CE86}.more .n b{font-weight:400;font-size:clamp(58px,7vw,92px)}
-.more .t{font-size:clamp(21px,2.4vw,29px);line-height:1.4;margin-bottom:6px}
-@media(max-width:560px){.more{flex-direction:column;align-items:flex-start;gap:12px}}
-.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:44px auto 0}
-.pr{background:var(--paper);color:var(--ink);padding:28px 26px 14px;border-radius:4px;position:relative}
-.pr h3{font-size:28px;display:flex;align-items:center;gap:12px;padding-bottom:18px;border-bottom:3px double currentColor}
-.pr h3 small{display:block;font:400 14px/1.4 'Gowun Dodum',sans-serif;opacity:.8}
-.pr div{display:flex;align-items:baseline;gap:8px;padding:16px 0;font-size:18px}
-.pr div+div{border-top:1px solid rgba(120,90,50,.25)}
-.pr div i{flex:1;border-bottom:2px dotted #B99B6B;transform:translateY(-5px)}
-.pr div b{font:400 24px/1 'Song Myung','Nanum Myeongjo',serif;white-space:nowrap}
-.pr div small{font-size:15px;color:var(--sub)}
-.pr.sp{background:var(--seal);color:#FFF5E2}.pr.sp small{color:#FBDDC5}.pr.sp div i{border-color:#E8A590}.pr.sp div+div{border-color:rgba(255,240,215,.3)}
-.pr.sp .seal{background:#FFF5E2;color:var(--seal);box-shadow:inset 0 0 0 2px #FFF5E2,inset 0 0 0 3.5px var(--seal)}
-.terms{list-style:none;margin:28px 0 0;padding:0;color:#F0E2C8;font-size:15.5px;columns:2;column-gap:40px}
-.terms li{break-inside:avoid;padding:2px 0 2px 1.2em;text-indent:-1.2em}
-.faq{border-bottom:1px solid #C9B48C}
-.faq summary{min-height:68px;padding:12px 4px;font:400 21px/1.4 'Song Myung','Nanum Myeongjo',serif}
-.faq .ans{padding:0 4px 24px;color:var(--sub)}
-.faq .ans li{margin-bottom:5px}
-.list{margin-top:32px;border-top:3px double var(--ink)}
-.form{background:var(--paper);color:var(--ink);padding:clamp(24px,4.4vw,52px);border-radius:4px;margin-top:26px;box-shadow:0 24px 44px rgba(0,0,0,.3);position:relative}
-.form .ttl{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--ink);padding-bottom:16px;margin-bottom:28px}
-.form .ttl h3{font-size:29px}
-.form form{display:flex;flex-direction:column;gap:28px}
-.opts{display:flex;flex-wrap:wrap;gap:9px}
-.pill{min-height:48px;padding:8px 17px;border-radius:5px;border:1.5px solid #BFA577;background:#FFFDF7;color:var(--ink);font:400 16px/1.3 'Gowun Dodum',sans-serif;cursor:pointer}
-.pill:hover{border-color:var(--seal)}
-.pill.on{background:var(--jade);border-color:var(--jade);color:#FFF9EA}
-.pill small{font-size:14px;opacity:.85;margin-left:4px}
-.fl{display:block;font-weight:700;margin-bottom:9px}.fl small{font-weight:400;font-size:14px;color:var(--sub);margin-left:4px}.fl em{font-style:normal;color:var(--seal);margin-left:4px}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.fi{width:100%;min-height:52px;padding:11px 14px;border-radius:5px;border:1.5px solid #BFA577;background:#FFFDF7;color:var(--ink);font:400 16px/1.5 'Gowun Dodum',sans-serif;-webkit-appearance:none;appearance:none}
-.fi:focus{border-color:var(--seal);outline:3px solid rgba(174,47,39,.18)}
-textarea.fi{min-height:120px;resize:vertical;display:block}
-.chk{display:flex;gap:11px;align-items:flex-start;font-size:16px;line-height:1.55;cursor:pointer}
-.chk+.chk{margin-top:12px}
+.btn[disabled]{opacity:.6;cursor:wait}
+main{padding:clamp(48px,7vh,80px) clamp(20px,4.4vw,72px) 72px;display:flex;flex-direction:column;gap:72px}
+main section>h2+*{margin-top:22px}
+.facts{border-top:3px double var(--ink);margin-bottom:0}
+.facts div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px 2px;border-bottom:1px solid var(--line)}
+.facts dt{font-family:var(--serif);font-size:19px;line-height:1.5}
+.facts dd{margin:0}
+.flow{list-style:none;margin-bottom:0;padding:0;counter-reset:s}
+.flow li{counter-increment:s;position:relative;padding:0 0 26px 58px}
+.flow li:last-child{padding-bottom:0}
+.flow li::before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--jade);color:#FFF9EA;display:flex;align-items:center;justify-content:center;font:400 19px/1 var(--serif)}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:18px;top:44px;bottom:6px;border-left:2px dotted var(--edge)}
+.flow b{display:block;font:400 21px/1.5 var(--serif);padding-top:3px}
+.flow span{color:var(--sub);font-size:16px}
+.rx{background:var(--paper);border-radius:4px;box-shadow:0 14px 30px rgba(58,33,20,.18);padding:clamp(24px,3.2vw,44px) clamp(20px,3vw,44px);scroll-margin-top:20px}
+.ttl{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:3px double var(--ink);padding-bottom:16px}
+form{display:flex;flex-direction:column;gap:26px;margin-top:26px}
+fieldset{border:0;margin:0;padding:0}
+.fl{display:block;font-weight:700;padding:0;margin-bottom:9px}
+.fl em{font-style:normal;color:var(--seal);margin-left:4px}
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kind{position:relative;display:block;cursor:pointer;border:2px solid var(--line);border-radius:6px;overflow:hidden;background:#FFFDF7;text-align:center;padding-bottom:14px}
+.kind input{position:absolute;opacity:0;width:1px;height:1px}
+.kind img{display:block;width:100%;height:auto;aspect-ratio:16/11;object-fit:cover;object-position:50% 100%}
+.kind b{display:block;font:400 22px/1.3 var(--serif);margin-top:12px}
+.kind span{display:block;font-size:15px;line-height:1.45;color:var(--sub);padding:4px 10px 0}
+.kind:has(:checked){border-color:var(--seal);box-shadow:0 0 0 2px var(--seal)}
+.kind:has(:checked)::after{content:"선택";position:absolute;top:10px;right:10px;padding:7px 9px;border-radius:5px;background:var(--seal);color:#FFF6E4;font:400 16px/1 var(--serif)}
+.kind:has(:focus-visible){outline:3px solid var(--seal);outline-offset:4px}
+.spots{display:flex;flex-wrap:wrap;gap:9px}
+.spots label{position:relative;cursor:pointer}
+.spots input{position:absolute;opacity:0;width:1px;height:1px}
+.spots span{display:flex;align-items:center;min-height:48px;padding:8px 20px;border:1.5px solid var(--edge);border-radius:5px;background:#FFFDF7}
+.spots :checked+span{background:var(--jade);border-color:var(--jade);color:#FFF9EA}
+.spots :focus-visible+span{outline:3px solid var(--seal);outline-offset:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px 18px}
+.fi{width:100%;min-height:52px;padding:11px 14px;border-radius:5px;border:1.5px solid var(--edge);background:#FFFDF7;color:var(--ink);font:400 16px/1.5 'Gowun Dodum',sans-serif;-webkit-appearance:none;appearance:none;display:block}
+.fi::placeholder{color:#7B6653}
+.fi:focus{border-color:var(--seal);outline:3px solid rgba(174,47,39,.2);outline-offset:0}
+.fi[aria-invalid]{border-color:var(--seal)}
+textarea.fi{min-height:120px;resize:vertical}
+.chk{display:flex;gap:11px;align-items:flex-start;line-height:1.55;cursor:pointer;min-height:44px;padding-top:8px}
 .chk input{width:22px;height:22px;flex:none;accent-color:var(--seal);margin:2px 0 0}
+.priv{font-size:15px;color:var(--sub);padding-left:33px}
 .err{padding:12px 16px;border-radius:5px;background:#F9E1DA;color:#8A1F18}
-.send{display:flex;flex-direction:column;align-items:center;gap:16px}
-.send .btn{min-width:min(280px,100%);min-height:60px;font-size:22px}
-.send p{font-size:14.5px;line-height:1.65;color:var(--sub);text-align:center}
-.done{display:flex;flex-direction:column;gap:18px}
-.done dl{margin:0;display:grid;grid-template-columns:88px 1fr;gap:10px 14px}.done dt{font-weight:700;color:var(--seal)}.done dd{margin:0}
-.link-btn{align-self:flex-start;background:none;border:0;padding:0;min-height:44px;font:inherit;text-decoration:underline;color:var(--seal);cursor:pointer}
-.info{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);margin-top:44px;border-top:3px double var(--ink);padding-top:30px}
-.info h3{font-size:24px;margin-bottom:10px}
-.info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 18px}.info dd{margin:0;font-weight:700}
-.foot{padding:36px 20px 116px;text-align:center;font-size:15px;color:#F0E2C8}
-.foot img{display:block;margin:0 auto 12px;padding:9px;border-radius:50%;background:var(--paper)}
-.foot b{display:block;font:400 25px/1.3 'Song Myung',serif;color:#FFF5E2}
-.fab{position:fixed;right:24px;bottom:24px;z-index:60;box-shadow:0 4px 0 #7C1D18,0 0 0 3px #FFF6E4,0 14px 26px rgba(58,33,20,.4)}
-@media(max-width:1080px){.links{display:none}}
-@media(max-width:860px){
-.hero{grid-template-columns:minmax(0,1fr);min-height:0}
-.hero{min-height:max(690px,min(150vw,1000px))}
-.hero .txt{align-self:start;justify-self:start;max-width:none;padding:38px max(5vw,20px);position:relative;z-index:1;gap:14px}
-.hero .txt>p{color:#4F3B2B}
-.hero .pic{position:absolute;inset:0}
-.hero .pic img{-webkit-mask-image:none;mask-image:none}
-.desk{display:none}.yb p.phone{display:block;border:0;border-radius:0;padding:20px max(5vw,20px);background:var(--paper)}
-.packs,.prices,.base,.merit{grid-template-columns:minmax(0,1fr)}.base img{min-height:0;height:auto;aspect-ratio:16/12}
-.two,.vs,.info{grid-template-columns:minmax(0,1fr)}
-.dw{grid-template-columns:repeat(3,minmax(0,1fr))}
-.terms{columns:1}
-.rx{margin-right:12px}
+form .btn{min-height:60px;font-size:22px;width:100%}
+.done{margin-top:26px;outline:0}.done h3{font-size:27px;margin-bottom:10px}
+.notes{margin-bottom:0;padding-left:20px;color:var(--sub)}
+.notes li{padding:3px 0}
+footer{border-top:1px solid var(--edge);padding-top:28px;font-size:15px;color:var(--sub);display:flex;flex-direction:column;gap:6px}
+footer a{color:var(--ink);display:inline-flex;align-items:center;min-height:44px;margin-right:20px;text-underline-offset:5px}
+@media(max-width:900px){
+.page{grid-template-columns:minmax(0,1fr)}
+.hero{position:static;height:auto;background-position:50% 100%;min-height:max(660px,min(150vw,1000px));padding:22px 20px;gap:14px}
+.logo{margin-bottom:14px}
+h1{font-size:clamp(32px,9.8vw,58px)}
+main{padding:52px 20px 56px;gap:60px;max-width:680px;width:100%;margin:0 auto}
 }
-@media(max-width:760px){.fab{left:16px;right:16px;bottom:16px}.logo b{font-size:20px}.logo small{font-size:9px}.logo img{width:46px;height:46px}}
-@media(max-width:480px){.cards svg{width:118px;height:181px}.cards{height:200px}.top .btn{padding:0 14px}.dw span i{font-size:16px;padding:3px 7px}}
-@media(max-width:860px){.slip{margin:0}}
-@media(max-width:350px){.logo small{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
-</helmet>
-<div class="yb hanji">
+</head>
+<body class="hanji">
+<p class="draft">시안입니다. 신청해도 아직 접수되지 않아요.</p>
+<div class="page">
+<header class="hero">
+<a class="logo" href="https://fortune-prescription.vercel.app"><img src="./assets/logo.webp" alt="" width="54" height="54"><span><b>운세처방소</b><small>FORTUNE PRESCRIPTION STUDIO</small></span></a>
+<h1>2027년 새해 운<br>무료로 처방해 드려요</h1>
+<p>새해맞이 타로·사주 이벤트<br>1~2월, 2027년이라서 선착순 27명</p>
+<a href="#apply" class="btn">무료 상담 신청하기</a>
+</header>
 
-<header class="top hanji"><nav aria-label="메인 메뉴">
-<a href="#top" class="logo"><img src="./assets/logo.webp" alt="" width="54" height="54"><span><b>운세처방소</b><small>FORTUNE PRESCRIPTION STUDIO</small></span></a>
-<div class="links"><a href="#about">소개</a><a href="#analysis">성향 분석</a><a href="#tarot">타로·사주</a><a href="#price">요금</a><a href="#qna">자주 묻는 질문</a></div>
-<a href="#apply" class="btn">상담 신청</a>
-</nav></header>
-
-<!-- 첫 화면 -->
-<section id="top" class="hero">
-<div class="txt">
-<p class="lab">나를 알면, 운이 보입니다</p>
-<h1>혹시 나에 대해<br>얼마나 알고 있나요?</h1>
-<p>나의 성향부터 타로와 사주까지!<br>운세처방소에서 나만의 행운을 찾아봐요.</p>
-<a href="#apply" class="btn">상담 신청하기</a>
-<p class="course desk"><b>마음진맥 성향검사</b> 후 <b>타로 처방</b> 또는 <b>사주 처방</b> 선택<br>모든 상담은 성향 분석부터 시작해요</p>
-</div>
-<div class="pic"><img src="./assets/hero.webp" alt="햇살이 드는 한방 약방, 약장 앞 탁자에 놓인 약봉투와 타로 카드" width="1024" height="1536"></div>
+<main>
+<section>
+<h2>이벤트 안내</h2>
+<dl class="facts">
+<div><dt>혜택</dt><dd>타로 상담 또는 사주 상담 무료<br>마음진맥 성향검사 포함</dd></div>
+<div><dt>기간</dt><dd>2027년 1월 ~ 2월</dd></div>
+<div><dt>모집 인원</dt><dd>선착순 27명</dd></div>
+<div><dt>진행 방식</dt><dd>직접 만나는 오프라인 상담<br>서울역 · 사당역 · 강남역 중 선택</dd></div>
+</dl>
 </section>
-<p class="course phone"><b>마음진맥 성향검사</b> 후 <b>타로 처방</b> 또는 <b>사주 처방</b> 선택<br>모든 상담은 성향 분석부터 시작해요</p>
 
-<!-- 소개 -->
-<section id="about" class="band" style="background:var(--paper)"><div class="in">
-<div class="head c">
-<h2>운을 보기 전에, 먼저 나를 알아봐요!</h2>
-<p>사람마다 성격도, 생각하는 방식도, 사랑하는 방식도 모두 다르니까!</p>
-<p>운세처방소는 특별한 성향 분석 도구를 통해 나를 먼저 깊이 이해하고, 그 이해를 바탕으로 나의 운의 흐름을 함께 찾아가요.</p>
-</div></div></section>
+<section>
+<h2>이렇게 진행돼요</h2>
+<ol class="flow">
+<li><b>신청서 작성</b><span>타로와 사주 중 하나를 골라 주세요.</span></li>
+<li><b>개별 연락</b><span>남겨 주신 연락처로 일정을 안내해 드려요.</span></li>
+<li><b>마음진맥 성향검사</b><span>상담에 앞서 나의 성격과 감정 패턴을 살펴봐요.</span></li>
+<li><b>타로 처방 또는 사주 처방</b><span>성향검사 결과를 바탕으로 고민을 함께 풀어요.</span></li>
+</ol>
+</section>
 
-<section id="why" class="band"><div class="in">
-<div class="head c">
-<p class="lab">운세처방소의 상담 방식</p>
-<h2>왜 성향검사를 먼저 진행할까요?</h2>
-<p style="color:var(--ink)"><b>좋은 상담은 나를 이해하는 것에서부터 시작됩니다.</b></p>
-<p>사람마다 타고난 기질과 성격이 다르고, 같은 상황에서도 생각하고 반응하며 선택하는 방식은 모두 다릅니다. 따라서 먼저 성향검사를 통해 나의 성격과 심리적 특성, 사고방식과 행동 패턴을 이해합니다.</p>
+<section id="apply" class="rx">
+<div class="ttl"><h2>이벤트 신청서</h2><img src="./assets/logo.webp" alt="" width="56" height="56"></div>
+<form id="form" novalidate>
+<fieldset><legend class="fl">받고 싶은 처방<em>*</em></legend><div class="kinds">
+<label class="kind"><input type="radio" name="type" id="type-tarot" value="타로"><img src="./assets/pack-tarot.webp" alt="" width="840" height="840"><b>타로 처방</b><span>지금 마주한 고민과 선택</span></label>
+<label class="kind"><input type="radio" name="type" value="사주"><img src="./assets/pack-saju.webp" alt="" width="840" height="840"><b>사주 처방</b><span>타고난 기질과 긴 흐름</span></label>
+</div></fieldset>
+<div class="two">
+<label><span class="fl">이름<em>*</em></span><input class="fi" id="name" type="text" autocomplete="name"></label>
+<label><span class="fl">연락처<em>*</em></span><input class="fi" id="phone" type="tel" placeholder="010-0000-0000" autocomplete="tel"></label>
+<label><span class="fl">희망 날짜<em>*</em></span><input class="fi" id="date" type="date" min="2027-01-01" max="2027-02-28"></label>
 </div>
-<article class="base"><img src="./assets/pack-mytrack.webp" alt="꽃과 별, 약재가 담긴 약장 서랍" width="840" height="840"><div><p class="pick">먼저, 모든 상담의 바탕</p><h3>마음진맥 성향검사</h3><p class="sub">나를 이해하는 출발점</p><p>처방에 앞서 맥을 짚듯, 지금의 내 마음을 먼저 살펴봐요. 어떤 상담을 고르든 함께 진행돼요.</p><div class="tags"><span class="tag">성격</span><span class="tag">심리적 특성</span><span class="tag">사고방식</span><span class="tag">행동 패턴</span></div></div></article>
-<p class="t or">그다음, 둘 중 하나를 골라요</p>
-<div class="packs">
-<article class="pack"><img src="./assets/pack-tarot.webp" alt="타로 카드가 담긴 약봉투와 말린 약재" width="840" height="840"><span class="seal" aria-hidden="true">타로</span><h3>타로 처방</h3><p class="sub">현재를 돌아보는 과정</p><p>지금 내가 마주한 고민과 감정, 관계와 선택의 방향을 살펴봐요.</p></article>
-<article class="pack"><img src="./assets/pack-saju.webp" alt="옛 책과 천문도" width="840" height="840"><span class="seal j" aria-hidden="true">사주</span><h3>사주 처방</h3><p class="sub">삶의 큰 흐름을 살펴보는 과정</p><p>타고난 기질과 인생의 흐름을 전통 명리학의 관점에서 알아봐요.</p></article>
-</div>
-<p style="text-align:center;margin-top:26px">둘 다 궁금하다면 <a href="#price"><b>프리미엄 상담</b></a>으로 타로와 사주를 함께 볼 수 있어요.</p>
-<div class="vs"><p>운명을 듣는 데서 끝나는 상담</p><p class="t">나 자신을 이해하고 더 나은 선택을 할 수 있도록 돕는 상담</p></div>
-<p style="text-align:center;margin-top:24px;color:var(--sub)">그것이 성향검사 후 타로와 사주 상담을 진행하는 가장 큰 이유입니다.</p>
-</div></section>
-
-<!-- 성향 분석 -->
-<section id="analysis" class="band jade"><div class="in two">
-<div class="head">
-<p class="lab">첫 번째 단계, 마음진맥</p>
-<h2>나는 어떤 유형의 사람일까?</h2>
-<p>내가 몰랐던 나의 모습까지!<br>특별한 성향 분석으로 나를 자세히 알아봐요.</p>
-<div class="note"><b>타로·사주 상담 전 꼭 거치는 첫 단계, 마음진맥 성향검사예요.</b><br>성향 분석 결과를 바탕으로 상담이 진행돼요.</div>
-</div>
-<div class="rx"><div class="ttl"><h3>마음진맥으로 알아보는 나</h3><span class="seal" aria-hidden="true">나</span></div><ol><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="17" cy="13" r="6"/><path d="M6 30q2-10 11-10t11 10"/></svg>성격과 성향</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 28S5 21 5 12.500A6 6 0 0 1 17 10a6 6 0 0 1 12 2.500C29 21 17 28 17 28z"/></svg>감정 패턴</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="5"/><circle cx="23" cy="13" r="5"/><path d="M4 28q1-8 8-8 4 0 5.500 3Q19 20 23 20q6 0 7 8"/></svg>인간관계 스타일</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 25h10M13 29h8M11 21a9 9 0 1 1 12 0z"/></svg>사고방식</li><li><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#3F5E49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 4l4 8.500 9 1.200-6.600 6.300 1.700 9L17 24.500 8.900 29l1.700-9L4 13.700l9-1.200z"/></svg>나의 강점과 가능성</li></ol></div>
-</div></section>
-
-<!-- 타로·사주 -->
-<section id="tarot" class="band wood"><div class="in">
-<div class="head c">
-<p class="lab">두 번째 단계, 타로 처방 또는 사주 처방</p>
-<h2>그럼 나의 운은 어떨까?</h2>
-<p>나를 이해했다면 이제 나의 운의 흐름을 살펴볼 시간!<br>성향 분석을 바탕으로 타로와 사주를 통해 나에게 필요한 이야기를 함께 찾아봐요.</p>
-</div>
-<div class="cards"><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F0CE86" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F0CE86" stroke-width="1.6"/><circle cx="73" cy="106" r="33" fill="#F6CF6B"/><g stroke="#F6CF6B" stroke-width="5" stroke-linecap="round"><path d="M73 60V50" transform="rotate(0 73 106)"/><path d="M73 60V50" transform="rotate(30 73 106)"/><path d="M73 60V50" transform="rotate(60 73 106)"/><path d="M73 60V50" transform="rotate(90 73 106)"/><path d="M73 60V50" transform="rotate(120 73 106)"/><path d="M73 60V50" transform="rotate(150 73 106)"/><path d="M73 60V50" transform="rotate(180 73 106)"/><path d="M73 60V50" transform="rotate(210 73 106)"/><path d="M73 60V50" transform="rotate(240 73 106)"/><path d="M73 60V50" transform="rotate(270 73 106)"/><path d="M73 60V50" transform="rotate(300 73 106)"/><path d="M73 60V50" transform="rotate(330 73 106)"/></g><g fill="none" stroke="#2C4636" stroke-width="3.4" stroke-linecap="round"><path d="M58 102q5-5 10 0M78 102q5-5 10 0M64 115q9 8 18 0"/></g></svg><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F0CE86" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F0CE86" stroke-width="1.6"/><g transform="translate(69 108) scale(2.9)" fill="#F6CF6B"><path d="M5-14A14 14 0 1 0 13 8 11.5 11.5 0 0 1 5-14z"/></g><g transform="translate(92 92) scale(0.95)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(46 54) scale(0.5)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(104 152) scale(0.6)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(50 166) scale(0.45)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g></svg><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F6DFA8" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F6DFA8" stroke-width="1.6"/><circle cx="73.0" cy="75.0" r="17" fill="#5F8A5F" stroke="#F6DFA8" stroke-width="2"/><text x="73.0" y="81.5" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">목</text><circle cx="108.2" cy="100.6" r="17" fill="#C2453A" stroke="#F6DFA8" stroke-width="2"/><text x="108.2" y="107.1" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">화</text><circle cx="94.8" cy="141.9" r="17" fill="#C79A3E" stroke="#F6DFA8" stroke-width="2"/><text x="94.8" y="148.4" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">토</text><circle cx="51.3" cy="141.9" r="17" fill="#EFE6D2" stroke="#F6DFA8" stroke-width="2"/><text x="51.3" y="148.4" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#2E1D12">금</text><circle cx="37.8" cy="100.6" r="17" fill="#3B4F63" stroke="#F6DFA8" stroke-width="2"/><text x="37.8" y="107.1" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">수</text></svg></div>
-<ol class="steps"><li><div><b>마음진맥 성향검사</b><span>상담 전 필수 단계</span></div></li><li><div><b>상담 선택</b><span>타로 처방과 사주 처방 중 하나</span></div></li><li><div><b>선택한 상담 진행</b><span>분석 결과를 바탕으로</span></div></li></ol>
-<h2 class="mh">성향검사를 바탕으로 보면 무엇이 다를까요?</h2>
-<div class="merit">
-<article class="rx"><div class="ttl"><h3>성향을 알고 보는 타로</h3><span class="seal" aria-hidden="true">타로</span></div><p class="lead">같은 카드가 나와도 사람마다 필요한 조언은 달라요.</p><ul><li><b>질문이 또렷해져요</b>내가 무엇에 흔들리고 무엇을 중요하게 여기는지 먼저 알면, 막연한 고민을 구체적인 질문으로 바꿀 수 있어요.</li><li><b>카드가 내 이야기로 읽혀요</b>카드의 뜻을 내 성격과 감정 패턴에 비추어 풀기 때문에, 누구에게나 하는 해석에 머물지 않아요.</li><li><b>실천하기 쉬운 답을 찾아요</b>같은 고민이라도 나에게 맞는 방법은 따로 있어요. 내 성향에 맞는 다음 걸음을 함께 찾아요.</li></ul><p class="fit"><b>이럴 때 어울려요</b> 지금 마주한 고민, 관계, 선택이 있을 때</p><a href="#apply" class="btn" onClick="{{pickTarot}}">타로 처방 신청하기</a></article>
-<article class="rx"><div class="ttl"><h3>성향과 함께 푸는 사주</h3><span class="seal j" aria-hidden="true">사주</span></div><p class="lead">타고난 나와 지금의 나를 함께 보면 방향이 더 또렷해져요.</p><ul><li><b>두 가지 눈으로 나를 봐요</b>사주로 타고난 기질을, 성향검사로 지금의 성격을 살펴요. 닮은 점과 달라진 점을 견주어 볼 수 있어요.</li><li><b>살릴 점과 보완할 점이 보여요</b>타고난 기질이 지금 어떻게 드러나는지 확인하고, 강점을 어디에 쓰면 좋을지 이야기해요.</li><li><b>흐름을 내 계획으로 옮겨요</b>운의 흐름을 듣는 데서 끝나지 않고, 내 성향에 맞게 준비하는 방법까지 함께 생각해요.</li></ul><p class="fit"><b>이럴 때 어울려요</b> 진로, 일, 결혼처럼 긴 흐름을 보고 싶을 때</p><a href="#apply" class="btn" onClick="{{pickSaju}}">사주 처방 신청하기</a></article>
-</div>
-<p class="t" style="text-align:center;font-size:23px;margin-top:64px">상담 분야</p>
-<div class="dw"><span><i>연애운</i></span><span><i>금전운</i></span><span><i>직장운</i></span><span><i>사업운</i></span><span><i>인간관계</i></span><span><i>진로와 방향</i></span></div>
-<p style="text-align:center;margin-top:28px;color:#F0E2C8">타로·사주 상담은 성향 분석을 마친 분께 진행돼요.<br>아직이라면 성향 분석부터 시작해 주세요!</p>
-</div></section>
-
-<!-- 상담사 -->
-<section id="counselors" class="band"><div class="in">
-<div class="head">
-<h2>나의 이야기를 함께 찾아줄 상담사</h2>
-<p>성향 분석 결과를 바탕으로, 운세처방소 상담사가 타로와 사주로 나에게 필요한 이야기를 전해요.</p></div>
-<div class="more"><p class="n"><b>20</b>명 이상</p><p class="t">전문 타로·사주 상담사가 운세처방소와 함께하고 있어요.</p></div>
-</div></section>
-
-<!-- 요금 -->
-<section id="price" class="band wood"><div class="in">
-<div class="head c"><h2>상담 이용 요금 안내</h2></div>
-<div class="prices">
-<article class="pr "><h3><span class="seal">타</span><span>타로 처방<small>마음진맥 성향검사 포함</small></span></h3><div><small>20분</small>기본 상담<i></i><b>30,000원</b></div><div><small>30분</small>집중 상담<i></i><b>40,000원</b></div><div><small>60분</small>심층 상담<i></i><b>70,000원</b></div></article>
-<article class="pr "><h3><span class="seal">사</span><span>사주 처방<small>마음진맥 성향검사 포함</small></span></h3><div><small>30분</small>기본 상담<i></i><b>50,000원</b></div><div><small>60분</small>종합 상담<i></i><b>80,000원</b></div><div><small>60분</small>궁합 상담<i></i><b>100,000원</b></div></article>
-<article class="pr sp"><h3><span class="seal">복</span><span>프리미엄 상담<small>타로와 사주를 함께, 마음진맥 성향검사 포함</small></span></h3><div><small>60분</small>타로 + 사주<i></i><b>90,000원</b></div><div><small>90분</small>타로 + 사주<i></i><b>130,000원</b></div></article>
-</div>
-<ul class="terms"><li>※ 마음진맥 성향검사는 모든 상담 요금에 포함되어 있습니다.</li><li>※ 모든 상담은 사전 예약제로 운영됩니다.</li><li>※ 대면 상담은 예약 확정 후 지정된 장소에서 진행됩니다.</li><li>※ 비대면(온라인·전화) 상담은 진행하지 않습니다.</li><li>※ 상담 시간 및 추가 상담은 별도 문의 바랍니다.</li></ul>
-</div></section>
-
-<section id="policy" class="band" style="background:var(--paper)"><div class="in mid">
-<div class="head"><h2>예약 변경 · 취소 · 환불 안내</h2><p>원활한 상담 진행을 위해 예약 및 취소 규정을 안내드립니다.</p></div>
-<div class="list">
-<details class="faq"><summary>예약 안내</summary><div class="ans"><ul><li>모든 상담은 사전 예약제로 운영됩니다.</li><li>예약 시 상담 날짜와 시간을 정확히 확인해 주세요.</li><li>별도의 예약금은 없으며, 예약 확정 안내를 받으시면 예약이 완료됩니다.</li><li>예약 시간보다 5~10분 일찍 도착해 주시면 감사하겠습니다.</li></ul></div></details>
-<details class="faq"><summary>예약 변경</summary><div class="ans"><ul><li>예약 변경은 상담 예정일 하루 전까지 요청해 주세요.</li><li>당일 변경은 상담 일정에 따라 어려울 수 있습니다.</li><li>변경을 원하실 경우 전화 또는 메시지로 연락해 주세요.</li><li>반복적인 예약 변경은 제한될 수 있습니다.</li></ul></div></details>
-<details class="faq"><summary>예약 취소</summary><div class="ans"><ul><li>상담 취소는 가능한 한 빠르게 연락해 주세요.</li><li>상담 예정일 하루 전까지 취소하시면 전액 환불해 드립니다.</li><li>상담 당일 취소 또는 사전 연락 없는 미방문은 환불이 제한될 수 있습니다.</li></ul></div></details>
-<details class="faq"><summary>환불 안내</summary><div class="ans"><ul><li>상담 시작 전 취소 시에는 취소 시점과 예약 조건에 따라 환불해 드립니다.</li><li>상담이 시작된 이후에는 이미 제공된 상담 시간 및 서비스에 해당하는 금액을 제외하고 환불 여부를 안내해 드립니다.</li><li>환불은 결제 수단 및 처리 절차에 따라 영업일 기준 3~7일 정도 소요될 수 있습니다.</li><li>별도 프로모션 및 할인 상품은 상품별 환불 조건이 적용될 수 있습니다.</li></ul></div></details>
-<details class="faq"><summary>상담 지각 및 노쇼 안내</summary><div class="ans"><ul><li>예약 시간에 늦으실 경우 실제 상담 가능 시간이 줄어들 수 있습니다.</li><li>사전 연락 없이 방문하지 않으신 경우 노쇼로 처리될 수 있으며, 환불이 제한될 수 있습니다.</li></ul></div></details>
-</div>
-<p style="margin-top:22px;color:var(--sub)">고객님의 소중한 시간을 위해 예약 시간을 꼭 지켜주시기 바랍니다. 감사합니다.</p>
-</div></section>
-
-<!-- 후기 -->
-<section id="reviews" class="band"><div class="in">
-<div class="head"><h2>먼저 다녀간 분들의 이야기</h2><p>나와 닮은 고민의 서랍을 열어 보세요.</p></div>
-<div class="rvs">
-<div class="cab" role="group" aria-label="고민별 후기 고르기">
-<sc-for list="{{reviews}}" as="r"><button type="button" class="{{r.cls}}" aria-pressed="{{r.on}}" onClick="{{r.open}}"><b>{{r.label}}</b><span>{{r.kind}}</span></button></sc-for>
-</div>
-<article class="rx slip" aria-live="polite">
-<div class="ttl"><p class="t">{{rv.topic}}</p><span class="{{rv.sealCls}}">{{rv.service}}</span></div>
-<h3>{{rv.title}}</h3>
-<p class="bd">{{rv.body}}</p>
-<div class="ft"><p>{{rv.who}}</p><button type="button" onClick="{{nextReview}}">다음 이야기</button></div>
-</article>
-</div>
-</div></section>
-
-<!-- 자주 묻는 질문 -->
-<section id="qna" class="band" style="background:var(--paper)"><div class="in mid">
-<div class="head"><h2>궁금한 게 있나요?</h2><p>운세처방소에 대해 자주 물어보시는 이야기를 모았어요.</p></div>
-<div class="list">
-<details class="faq" open><summary>타로·사주 상담 전에 성향 분석을 꼭 받아야 하나요?</summary><div class="ans">네! 운세처방소의 모든 타로·사주 상담은 성향 분석 결과를 바탕으로 진행돼요. 나를 먼저 이해해야 나의 운의 흐름도 더 잘 보이니까요.</div></details>
-<details class="faq"><summary>마음진맥 성향검사에서는 무엇을 알아보나요?</summary><div class="ans">특별한 성향 분석 도구로 성격과 성향, 감정 패턴, 인간관계 스타일, 사고방식, 나의 강점과 가능성까지 자세히 살펴봐요. 이 결과가 타로·사주 상담의 바탕이 돼요.</div></details>
-<details class="faq"><summary>어떤 고민을 상담할 수 있나요?</summary><div class="ans">연애운, 금전운, 직장운, 사업운, 인간관계, 진로와 방향까지! 성향 분석으로 이해한 나를 바탕으로 지금 나에게 필요한 이야기를 함께 찾아요.</div></details>
-<details class="faq"><summary>상담은 어떻게 신청하나요?</summary><div class="ans">홈페이지의 <a href="#apply">상담 신청하기</a>에서 신청서를 작성해 주세요. 확인 후 예약 확정 안내를 드리고, 마음진맥 성향검사부터 차례로 진행돼요.</div></details>
-<details class="faq"><summary>비용과 소요 시간은 어떻게 되나요?</summary><div class="ans">타로 처방은 20분 30,000원부터, 사주 처방은 30분 50,000원부터, 타로 + 사주 프리미엄 상담은 60분 90,000원부터예요. 자세한 내용은 <a href="#price">상담 이용 요금 안내</a>를 확인해 주세요. 모든 상담은 사전 예약제로 운영돼요.<br/>마음진맥 성향검사는 상담 요금에 포함돼 있어요.</div></details>
-<details class="faq"><summary>상담은 온라인으로 하나요, 만나서 하나요?</summary><div class="ans">타로·사주 상담은 <strong>서울역 · 사당역 · 강남역 인근 공용 오피스</strong>에서 대면으로 진행돼요. 상세 위치는 상담사님과 날짜에 따라 달라서, 예약하신 분께 개별로 안내해 드려요.<br/>비대면(온라인·전화) 상담은 진행하지 않아요.<br/>운영시간은 평일·토요일 오전 10:00 ~ 오후 10:00이고, 일요일과 공휴일은 휴무예요.</div></details>
-<details class="faq"><summary>예약 변경·취소와 환불은 어떻게 하나요?</summary><div class="ans">상담 예약 변경·취소는 상담 예정일 하루 전까지 연락해 주세요. 하루 전까지 취소하시면 전액 환불해 드려요. 자세한 내용은 <a href="#policy">예약 변경 · 취소 · 환불 안내</a>를 확인해 주세요.</div></details>
-</div>
-<p style="margin-top:22px;color:var(--sub)">더 궁금한 점이 있다면 언제든 <a href="#contact"><b>문의해 주세요</b></a></p>
-</div></section>
-
-<!-- 상담 신청 -->
-<section id="apply" class="band wood"><div class="in mid">
-<div class="head c"><h2>상담 신청하기</h2><p>신청서를 남겨 주시면 예약 확정을 위해 연락드려요.<br>마음진맥 성향검사는 모든 상담에 포함되어 있어요.</p></div>
-<ol class="steps" style="margin-top:30px;grid-template-columns:repeat(auto-fit,minmax(185px,1fr))"><li><b>신청서 작성</b></li><li><b>예약 확정 연락</b></li><li><b>마음진맥 성향검사</b></li><li><b>대면 상담 진행</b></li></ol>
-<div class="form">
-<div class="ttl"><h3>상담 신청서</h3><img src="./assets/logo.webp" alt="" width="58" height="58"></div>
-<sc-if value="{{showForm}}" hint-placeholder-val="{{ true }}">
-<form onSubmit="{{submit}}">
-
-<div><span class="fl">상담 종류<em>*</em> <small>둘 다 보고 싶다면 프리미엄을 골라 주세요</small></span><div class="opts">
-<sc-for list="{{kinds}}" as="k" hint-placeholder-count="3">
-<button type="button" class="{{k.cls}}" onClick="{{k.pick}}">{{k.label}}</button>
-</sc-for>
-</div>
-</div>
-
-<div><span class="fl">상담 시간 · 요금<em>*</em></span><div class="opts">
-<sc-for list="{{plans}}" as="pl" hint-placeholder-count="3">
-<button type="button" class="{{pl.cls}}" onClick="{{pl.pick}}">{{pl.label}} <small>{{pl.price}}</small></button>
-</sc-for>
-</div>
-</div>
-
-<div class="grid2">
-<label><span class="fl">이름<em>*</em></span><input class="fi" type="text" placeholder="이름을 입력해 주세요" value="{{f.name}}" onChange="{{onName}}"></label>
-<label><span class="fl">연락처<em>*</em></span><input class="fi" type="tel" placeholder="010-0000-0000" value="{{f.phone}}" onChange="{{onPhone}}"></label>
-<label><span class="fl">희망 날짜<em>*</em></span><input class="fi" type="date" value="{{f.date}}" onChange="{{onDate}}"></label>
-<label><span class="fl">희망 시간</span><input class="fi" type="time" min="10:00" max="22:00" value="{{f.time}}" onChange="{{onTime}}"></label>
-</div>
-
-<label><span class="fl">상담받고 싶은 고민<em>*</em></span><textarea class="fi" placeholder="편하게 적어 주세요. 상담 준비에 참고할게요." value="{{f.memo}}" onChange="{{onMemo}}"></textarea></label>
-
+<fieldset><legend class="fl">희망 장소<em>*</em></legend><div class="spots">
+<label><input type="radio" name="place" id="place-1" value="서울역"><span>서울역</span></label>
+<label><input type="radio" name="place" value="사당역"><span>사당역</span></label>
+<label><input type="radio" name="place" value="강남역"><span>강남역</span></label>
+</div></fieldset>
+<label><span class="fl">상담받고 싶은 고민<em>*</em></span><textarea class="fi" id="worry" placeholder="편하게 적어 주세요."></textarea></label>
 <div>
-<label class="chk"><input type="checkbox" checked="{{f.agree}}" onChange="{{onAgree}}"><span><strong>[필수]</strong> 상담 예약을 위한 개인정보(이름, 연락처) 수집·이용에 동의합니다.</span></label>
-<label class="chk"><input type="checkbox" checked="{{f.policy}}" onChange="{{onPolicy}}"><span><strong>[필수]</strong> <a href="#policy">예약 변경 · 취소 · 환불 안내</a>를 확인했습니다.</span></label>
+<label class="chk"><input type="checkbox" id="agree"><span><b>[필수]</b> 개인정보 수집·이용에 동의합니다.</span></label>
+<p class="priv">수집 항목: 이름, 연락처, 희망 날짜, 희망 장소, 고민 내용<br>이용 목적: 이벤트 참여자 확인, 연락, 상담 준비<br>보유 기간: <span class="tbd">이벤트 종료 후 보관 기간</span></p>
 </div>
-
-<sc-if value="{{hasError}}" hint-placeholder-val="{{ false }}">
-<p role="alert" class="err">{{error}}</p>
-</sc-if>
-
-<div class="send">
-<button type="submit" class="btn" disabled="{{sending}}">{{submitLabel}}</button>
-<p>대면 상담 · 서울역 · 사당역 · 강남역 공용 오피스 (상세 위치는 예약자에 한해 개별 공지)<br>운영시간 · 평일·토요일 오전 10:00 ~ 오후 10:00 (일요일·공휴일 휴무)</p>
-</div>
+<p id="msg" class="err" role="alert" hidden></p>
+<button type="submit" id="submit" class="btn">무료 상담 신청하기</button>
 </form>
-</sc-if>
-<sc-if value="{{showDone}}" hint-placeholder-val="{{ false }}">
-<div class="done" role="status"><h3 style="font-size:28px">상담 신청이 접수됐어요!</h3><p>확인 후 남겨 주신 연락처로 예약 확정 안내를 드릴게요.</p>
-<dl><dt>상담</dt><dd>{{sum.kind}} · {{sum.plan}}</dd><dt>희망 일정</dt><dd>{{sum.when}}</dd><dt>신청자</dt><dd>{{sum.who}}</dd></dl>
-<button type="button" class="link-btn" onClick="{{reset}}">새로 작성하기</button></div>
-</sc-if>
-</div></div></section>
+<div id="done" class="done" tabindex="-1" hidden><h3>신청이 접수됐어요!</h3><p>확인 후 남겨 주신 연락처로 안내해 드릴게요.</p></div>
+</section>
 
-<!-- 문의 -->
-<section id="contact" class="band"><div class="in mid">
-<div class="head c"><h2>우리, 행운을 시작해 볼까요?</h2>
-<p>나를 이해하고, 나의 가능성을 발견하고, 일상 속 작은 행운까지.<br>운세처방소와 함께 오늘보다 더 반짝이는 내일을 만들어 봐요.</p>
-<a href="https://www.instagram.com/fortuneofficialpro/" target="_blank" rel="noopener" class="btn alt" style="margin-top:8px">인스타그램 방문하기</a>
-<p style="font-size:16px">문의 채널 · 인스타그램 <b>@fortuneofficialpro</b></p></div>
-<div class="info">
-<div><h3>타로·사주 상담 장소</h3><p><b>서울역 · 사당역 · 강남역 공용 오피스</b></p><p style="font-size:16px;color:var(--sub)">상세 위치는 상담사님과 날짜에 따라 다르기 때문에 예약자에 한해 개별 공지해 드려요.</p></div>
-<div><h3>상담 운영시간</h3><dl><dt>평일</dt><dd>오전 10:00 ~ 오후 10:00</dd><dt>토요일</dt><dd>오전 10:00 ~ 오후 10:00</dd><dt>일요일·공휴일</dt><dd style="color:var(--seal)">휴무</dd></dl></div>
-</div></div></section>
+<section>
+<h2>꼭 확인해 주세요</h2>
+<ul class="notes">
+<li>상담은 오프라인으로만 진행돼요.</li>
+<li>마음진맥 성향검사는 상담 전에 꼭 거치는 단계예요.</li>
+<li>선착순 27명이 모두 차면 2월 전에도 마감돼요.</li>
+<li>날짜와 상세 위치는 연락드릴 때 함께 확정해요.</li>
+</ul>
+</section>
 
-<a href="#apply" class="btn fab">타로·사주 상담 문의</a>
-
-<footer class="foot wood"><img src="./assets/logo.webp" alt="" width="76" height="76"><b>운세처방소</b>FORTUNE PRESCRIPTION STUDIO<br>나를 알면, 운이 보입니다.<br><small>‘진맥’과 ‘처방’은 상담을 비유한 이름이며, 의료 행위가 아니에요.</small></footer>
-
+<footer>
+<div><a href="https://fortune-prescription.vercel.app">운세처방소 홈페이지</a><a href="https://www.instagram.com/fortuneofficialpro/">인스타그램 @fortuneofficialpro</a></div>
+<p>‘진맥’과 ‘처방’은 상담을 비유한 이름이며, 의료 행위가 아니에요.</p>
+</footer>
+</main>
 </div>
-</x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6400}}'>
-const PLANS = {
-  tarot: [['20분 기본 상담', '30,000원'], ['30분 집중 상담', '40,000원'], ['60분 심층 상담', '70,000원']],
-  saju: [['30분 기본 상담', '50,000원'], ['60분 종합 상담', '80,000원'], ['60분 궁합 상담', '100,000원']],
-  special: [['타로 + 사주 60분', '90,000원'], ['타로 + 사주 90분', '130,000원']]
-};
-const KINDS = [['tarot', '타로 처방'], ['saju', '사주 처방'], ['special', '프리미엄 (타로 + 사주)']];
-const FORM_URL = 'https://script.google.com/macros/s/AKfycbzplqGchgoUnX1hpDWPfUOmiXVucudft5iFVgkAafFxTWapcVZmkOFy-colttIxpMll/exec';
-const EMPTY = { kind: 'tarot', plan: 0, name: '', phone: '', date: '', time: '', memo: '', agree: false, policy: false };
-const REVIEWS = [
-  {"label": "연애", "kind": "타로", "service": "타로 처방", "topic": "연애 고민", "who": "23세 대학생", "title": "연애 때문에 복잡했던 마음이 정리됐어요!", "body": "요즘 썸 타는 사람이 있어서 상대방 마음도 궁금하고 앞으로 어떻게 해야 할지 고민이 많았어요. 먼저 성향검사를 하고 타로 상담을 진행했는데, 제 연애 스타일이나 평소 행동 패턴까지 같이 설명해 주셔서 신기했어요. 단순히 상대방 마음만 보는 게 아니라 제가 어떤 연애를 원하는지도 생각해 볼 수 있었어요. 친구한테도 추천하고 싶어요!"},
-  {"label": "취업·진로", "kind": "타로", "service": "타로 처방", "topic": "취업 및 진로 고민", "who": "25세 취업 준비생", "title": "취업 준비로 답답했던 마음에 도움이 됐어요.", "body": "취업 준비를 하면서 내가 잘하고 있는 건지 자신감도 많이 떨어졌었어요. 성향검사로 제 장점과 성격을 먼저 알아보고 타로 상담을 받으니까 훨씬 집중해서 들을 수 있었어요. 특히 제가 어떤 부분에 강점이 있는지 생각해 볼 수 있어서 좋았어요. 막연했던 미래에 대해 조금은 자신감을 얻고 갑니다!"},
-  {"label": "인간관계", "kind": "타로", "service": "타로 처방", "topic": "인간관계 고민", "who": "22세 대학생", "title": "평소 몰랐던 제 성향을 알게 됐어요.", "body": "친구 관계 때문에 스트레스를 받고 있어서 상담을 신청했어요. 처음에는 타로만 보는 줄 알았는데 성향검사를 먼저 한다고 해서 신기했어요. 검사 결과를 보면서 제가 사람들과 관계를 맺을 때 어떤 스타일인지 알게 됐고, 타로에서도 제 상황에 맞춰 이야기해 주셔서 공감되는 부분이 많았어요. 제 자신을 돌아보는 좋은 시간이었습니다."},
-  {"label": "연애·결혼", "kind": "사주", "service": "사주 처방", "topic": "연애와 결혼 고민", "who": "26세 직장인", "title": "사주와 성향검사를 함께 하니 더 재미있었어요!", "body": "평소 사주에 관심이 많아서 여러 번 봤었는데 이번 상담은 조금 색다르게 느껴졌어요. 먼저 성향검사를 하고 사주 풀이를 들으니까 제가 평소 어떤 성격인지, 타고난 기질과는 어떤 차이가 있는지 비교해 볼 수 있었어요. 연애나 앞으로의 인생 방향에 대해서도 생각해 볼 수 있어서 유익했어요. 다음에는 타로도 함께 받아보고 싶어요."},
-  {"label": "직장·금전", "kind": "사주", "service": "사주 처방", "topic": "직장 및 금전 고민", "who": "28세 사회초년생", "title": "앞으로의 방향을 고민해 보는 계기가 됐어요.", "body": "회사 생활을 시작한 지 얼마 안 됐는데 이직을 해야 할지 지금 회사에서 더 경험을 쌓아야 할지 고민이 많았어요. 사주 상담 전에 성향검사를 진행해서 제 성격과 강점을 먼저 알아볼 수 있었던 점이 좋았어요. 사주 풀이도 현재 고민과 연결해서 설명해 주셔서 이해하기 편했어요. 무조건 미래를 맞히는 느낌보다 앞으로 어떻게 준비하면 좋을지 생각하게 된 상담이었어요."},
-  {"label": "종합", "kind": "타로 + 사주", "service": "프리미엄 상담", "topic": "종합 고민", "who": "24세 대학생", "title": "타로와 사주를 한 번에 볼 수 있어서 좋았어요!", "body": "요즘 연애부터 진로까지 고민이 많아서 타로와 사주를 함께 신청했어요. 마음진맥 성향검사로 제 성격과 생각하는 방식을 먼저 알아보고 타로와 사주 상담을 이어서 진행했어요. 타로로는 현재 고민을 살펴보고 사주로는 전반적인 흐름을 알아볼 수 있어서 알찬 시간이었어요. 무엇보다 저 자신에 대해 더 깊이 생각해 볼 수 있었던 점이 가장 좋았습니다. 다음에도 고민이 생기면 다시 방문하고 싶어요!"},
-];
-
-class Component extends DCLogic {
-  constructor(props) {
-    super(props);
-    this.state = { rv: 0, f: Object.assign({}, EMPTY), done: false, error: '', sending: false };
-  }
-  renderVals() {
-    const f = this.state.f;
-    const set = (patch) => this.setState({ f: Object.assign({}, this.state.f, patch), error: '' });
-    const val = (key) => (e) => set({ [key]: e.target.value });
-    const rv = REVIEWS[this.state.rv];
-    const plans = PLANS[f.kind];
-    const kindLabel = (KINDS.find((k) => k[0] === f.kind) || KINDS[0])[1];
-    return {
-      reviews: REVIEWS.map((r, i) => ({ label: r.label, kind: r.kind, on: i === this.state.rv ? 'true' : 'false', cls: i === this.state.rv ? 'on' : '', open: () => this.setState({ rv: i }) })),
-      rv: Object.assign({ sealCls: 'seal' + (rv.kind === '사주' ? ' j' : '') }, rv),
-      nextReview: () => this.setState({ rv: (this.state.rv + 1) % REVIEWS.length }),
-      showForm: !this.state.done,
-      showDone: this.state.done,
-      f: f,
-      kinds: KINDS.map((k) => ({ label: k[1], cls: 'pill' + (f.kind === k[0] ? ' on' : ''), pick: () => set({ kind: k[0], plan: 0 }) })),
-      plans: plans.map((pl, i) => ({ label: pl[0], price: pl[1], cls: 'pill' + (f.plan === i ? ' on' : ''), pick: () => set({ plan: i }) })),
-      pickTarot: () => set({ kind: 'tarot', plan: 0 }),
-      pickSaju: () => set({ kind: 'saju', plan: 0 }),
-      onName: val('name'),
-      onPhone: val('phone'),
-      onDate: val('date'),
-      onTime: val('time'),
-      onMemo: val('memo'),
-      onAgree: (e) => set({ agree: e.target.checked }),
-      onPolicy: (e) => set({ policy: e.target.checked }),
-      sending: this.state.sending,
-      submitLabel: this.state.sending ? '보내는 중…' : '상담 신청하기',
-      hasError: !!this.state.error,
-      error: this.state.error,
-      submit: (e) => {
-        if (e && e.preventDefault) e.preventDefault();
-        const miss = [];
-        if (!f.name.trim()) miss.push('이름');
-        if (!f.phone.trim()) miss.push('연락처');
-        if (!f.date) miss.push('희망 날짜');
-        if (!f.memo.trim()) miss.push('상담받고 싶은 고민');
-        if (miss.length) { this.setState({ error: miss.join(', ') + (/(이름|고민)$/.test(miss[miss.length - 1]) ? '을' : '를') + ' 입력해 주세요.' }); return; }
-        if (new Date(f.date + 'T12:00:00').getDay() === 0) { this.setState({ error: '일요일은 휴무예요. 다른 날짜를 선택해 주세요.' }); return; }
-        if (f.time && (f.time < '10:00' || f.time > '22:00')) { this.setState({ error: '상담 운영시간(오전 10:00 ~ 오후 10:00) 안에서 선택해 주세요.' }); return; }
-        if (!f.agree || !f.policy) { this.setState({ error: '필수 동의 항목에 체크해 주세요.' }); return; }
-        if (this.state.sending) return;
-        const pl = plans[f.plan] || plans[0];
-        const payload = { kind: kindLabel, plan: pl.join(' '), counselor: '상관없음', name: f.name.trim(), phone: f.phone.trim(), date: f.date, time: f.time, memo: f.memo.trim(), agree: f.agree, policy: f.policy };
-        // 디자인 시안 주소에서는 실제 접수처로 보내지 않아요.
-        if (/^fortune-prescription-design/.test(location.hostname)) { this.setState({ done: true, error: '' }); return; }
-        this.setState({ sending: true, error: '' });
-        fetch(FORM_URL, { method: 'POST', body: JSON.stringify(payload) })
-          .then((r) => r.json())
-          .then((res) => {
-            if (res && res.ok) this.setState({ done: true, sending: false, error: '' });
-            else throw new Error('save failed');
-          })
-          .catch(() => this.setState({ sending: false, error: '신청서를 보내지 못했어요. 잠시 후 다시 시도해 주세요.' }));
-      },
-      reset: () => this.setState({ f: Object.assign({}, EMPTY), done: false, error: '', sending: false }),
-      sum: {
-        kind: kindLabel,
-        plan: (plans[f.plan] || plans[0]).join(' '),
-        when: f.date + (f.time ? ' ' + f.time : ''),
-        who: f.name + ' · ' + f.phone
-      }
-    };
-  }
-}
-</script>
+<script src="./app.js"></script>
 </body>
 </html>
