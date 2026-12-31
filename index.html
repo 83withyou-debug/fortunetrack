@@ -13,17 +13,19 @@
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&amp;family=Song+Myung&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&amp;family=Song+Myung&amp;family=Yeon+Sung&amp;display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'FP Sign';src:url(./assets/sign.woff2) format('woff2');font-display:swap}
 :root{color-scheme:light;--hanji:#F3EAD7;--paper:#FFFAEF;--wood:#6A3F24;--deep:#3A2114;--jade:#3F5E49;--seal:#AE2F27;--brass:#D3A84F;--ink:#2E1D12;--sub:#65503E;--line:#D9C7A6}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--hanji)}
 .yb,.yb *{box-sizing:border-box;min-width:0}
 .yb{color:var(--ink);font:400 17px/1.7 'Gowun Dodum','Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
-.yb h1,.yb h2,.yb h3,.t{font-family:'Song Myung','Nanum Myeongjo','AppleMyungjo',serif;font-weight:400;line-height:1.25;margin:0;text-wrap:balance}
+.yb h1,.yb h2,.yb h3,.t{font-family:'Yeon Sung','Song Myung','Nanum Myeongjo',serif;font-weight:400;line-height:1.25;margin:0;text-wrap:balance}
 .yb p{margin:0;text-wrap:pretty}
-.yb h2{font-size:clamp(31px,4.4vw,50px)}
+.yb h2{font-size:clamp(32px,4.8vw,56px)}
 .yb a{color:inherit}
+.yb .vs .t{font-size:21px;line-height:1.45}
 .yb :focus-visible{outline:3px solid var(--seal);outline-offset:3px}
 .band{padding:clamp(64px,8vw,112px) max(5vw,20px)}
 .in{max-width:1200px;margin:0 auto}
@@ -37,15 +39,15 @@ body{margin:0;background:var(--hanji)}
 .head p{max-width:680px;color:var(--sub);font-size:18px}
 .wood .head p,.jade .head p{color:#F0E2C8}
 .c{align-items:center;text-align:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 28px;border-radius:6px;border:0;background:var(--seal);color:#FFF8EA !important;font:400 19px/1.2 'Song Myung','Nanum Myeongjo',serif;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 #7C1D18;transition:transform .15s,box-shadow .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:4px 28px 0;border-radius:6px;border:0;background:var(--seal);color:#FFF8EA !important;font:400 19px/1.2 'FP Sign','Yeon Sung','Song Myung','Nanum Myeongjo',serif;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 #7C1D18;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(2px);box-shadow:0 2px 0 #7C1D18}
 .btn.alt{background:var(--paper);color:var(--ink) !important;box-shadow:0 4px 0 #C9B48C}
 .btn[disabled]{opacity:.6}
-.seal{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;border-radius:7px;background:var(--seal);color:#FFF6E4;font:400 21px/1 'Song Myung','Nanum Myeongjo',serif;box-shadow:inset 0 0 0 2px var(--seal),inset 0 0 0 3.5px rgba(255,246,228,.75)}
+.seal{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;border-radius:7px;background:var(--seal);color:#FFF6E4;font:400 21px/1 'FP Sign','Yeon Sung','Song Myung','Nanum Myeongjo',serif;box-shadow:inset 0 0 0 2px var(--seal),inset 0 0 0 3.5px rgba(255,246,228,.75)}
 .top{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);box-shadow:0 6px 18px rgba(58,33,20,.08)}
 .top nav{max-width:1320px;margin:0 auto;padding:10px max(3vw,16px);display:flex;align-items:center;justify-content:space-between;gap:14px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
-.logo b{display:block;font:400 23px/1.1 'Song Myung','Nanum Myeongjo',serif}
+.logo b{display:block;font:400 25px/1.1 'Yeon Sung','Song Myung','Nanum Myeongjo',serif}
 .logo small{display:block;font-size:9.5px;line-height:1.3;color:var(--sub)}
 .links{display:flex}
 .links a{padding:10px 12px;text-decoration:none;white-space:nowrap;font-size:16px}
@@ -74,7 +76,7 @@ body{margin:0;background:var(--hanji)}
 .merit ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .merit li+li{border-top:1px solid var(--line)}
 .merit li{display:block;padding:15px 0;font-size:16px;line-height:1.65;color:var(--sub)}
-.merit li b{display:block;font:400 21px/1.4 'Song Myung','Nanum Myeongjo',serif;color:var(--ink);margin-bottom:3px}
+.merit li b{display:block;font:400 23px/1.4 'Yeon Sung','Song Myung','Nanum Myeongjo',serif;color:var(--ink);margin-bottom:3px}
 .merit .fit{font-size:16px;background:#F1E5CB;padding:12px 16px;border-radius:4px;margin-top:auto}.merit .fit b{color:var(--seal);display:block}
 .pack{position:relative;background:var(--paper);padding:0 0 30px;border-radius:3px 3px 8px 8px;box-shadow:0 14px 26px rgba(58,33,20,.16);display:flex;flex-direction:column;gap:9px;text-align:center;align-items:center;overflow:hidden}
 .pack>:not(img,.seal){padding-inline:24px}
@@ -106,17 +108,17 @@ body{margin:0;background:var(--hanji)}
 .cards svg:nth-child(3){transform:rotate(10deg) translateY(14px);margin-left:-14px}
 .steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
 .steps li{counter-increment:s;display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:5px;background:#82522F;box-shadow:inset 0 0 0 2px #4A2A18,inset 0 0 0 4px rgba(255,220,170,.16);color:#FFF3DE}
-.steps li::before{content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F3D58F,#B5832F);color:#3A2114;display:flex;align-items:center;justify-content:center;font:400 19px/1 'Song Myung',serif}
-.steps b{display:block;font:400 20px/1.3 'Song Myung','Nanum Myeongjo',serif}
+.steps li::before{content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F3D58F,#B5832F);color:#3A2114;display:flex;align-items:center;justify-content:center;font:400 19px/1 'FP Sign','Yeon Sung','Song Myung','Nanum Myeongjo',serif}
+.steps b{display:block;font:400 22px/1.3 'Yeon Sung','Song Myung','Nanum Myeongjo',serif}
 .steps span{font-size:14px;color:#F3DFBD}
 .dw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:16px;padding:10px;background:var(--deep);border-radius:6px}
 .dw span{display:flex;flex-direction:column;align-items:center;gap:12px;padding:14px 4px 12px;background:linear-gradient(#93603A,#7A4B2B);box-shadow:inset 0 0 0 2px #54301B,inset 0 2px 0 3px rgba(255,225,180,.18);border-radius:3px}
-.dw span i{font-style:normal;background:var(--paper);color:var(--ink);padding:3px 12px;font:400 18px/1.4 'Song Myung','Nanum Myeongjo',serif}
+.dw span i{font-style:normal;background:var(--paper);color:var(--ink);padding:3px 12px;font:400 18px/1.4 'FP Sign','Yeon Sung','Song Myung','Nanum Myeongjo',serif}
 .dw span::after{content:"";width:18px;height:18px;border-radius:50%;border:3px solid var(--brass);border-top-color:#8d6622}
 .rvs{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,3.4vw,48px);margin-top:44px}
 .cab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px;background:var(--deep);border-radius:6px;box-shadow:0 14px 26px rgba(58,33,20,.2)}
 .cab button{position:relative;min-height:124px;padding:16px 8px 40px;border:0;border-radius:3px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:linear-gradient(#93603A,#7A4B2B);box-shadow:inset 0 0 0 2px #54301B,inset 0 2px 0 3px rgba(255,225,180,.18);color:#F8E6C8;font:400 14px/1.3 'Gowun Dodum',sans-serif;transition:background .15s}
-.cab button b{background:var(--paper);color:var(--ink);padding:4px 13px;font:400 clamp(17px,1.7vw,21px)/1.4 'Song Myung','Nanum Myeongjo',serif;white-space:nowrap}
+.cab button b{background:var(--paper);color:var(--ink);padding:4px 13px;font:400 clamp(17px,1.7vw,21px)/1.4 'FP Sign','Yeon Sung','Song Myung','Nanum Myeongjo',serif;white-space:nowrap}
 .cab button::after{content:"";position:absolute;bottom:13px;left:50%;margin-left:-10px;width:20px;height:20px;box-sizing:border-box;border-radius:50%;border:3px solid var(--brass);border-top-color:#8d6622}
 .cab button:hover{background:linear-gradient(#A06B42,#875431)}
 .cab button.on{background:#4A2816;box-shadow:inset 0 9px 14px rgba(0,0,0,.5),inset 0 0 0 2px var(--brass)}
@@ -127,7 +129,7 @@ body{margin:0;background:var(--hanji)}
 .slip h3{font-size:clamp(25px,2.6vw,33px);line-height:1.35}
 .slip .bd{font-size:17.5px;line-height:1.85}
 .slip .ft{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--sub)}
-.slip .ft button{min-height:46px;padding:0 18px;border:1.5px solid #A98656;border-radius:6px;background:none;color:var(--ink);font:400 17px/1 'Song Myung','Nanum Myeongjo',serif;cursor:pointer}
+.slip .ft button{min-height:46px;padding:0 18px;border:1.5px solid #A98656;border-radius:6px;background:none;color:var(--ink);font:400 19px/1 'Yeon Sung','Song Myung','Nanum Myeongjo',serif;cursor:pointer}
 .slip .ft button:hover{background:#EADBBB}
 @media(max-width:860px){.rvs{grid-template-columns:minmax(0,1fr);margin-top:32px}.cab button{min-height:104px;padding:12px 6px 36px}.slip{min-height:0}}
 .pack .seal.j{background:var(--jade);box-shadow:inset 0 0 0 2px var(--jade),inset 0 0 0 3.5px rgba(255,246,228,.75)}
@@ -137,7 +139,7 @@ body{margin:0;background:var(--hanji)}
 .yb details[open]>summary::after{content:"\2212"}
 .ans ul{margin:0;padding-left:18px}
 .more{display:flex;align-items:center;gap:clamp(18px,3vw,40px);background:var(--jade);color:#F7F1E0;border-radius:4px;padding:clamp(24px,3vw,36px) clamp(22px,4vw,52px);margin-top:clamp(28px,3vw,40px)}
-.more .n{flex:none;font:400 26px/1 'Song Myung','Nanum Myeongjo',serif;color:#F0CE86}.more .n b{font-weight:400;font-size:clamp(58px,7vw,92px)}
+.more .n{flex:none;font:400 26px/1 'FP Sign','Yeon Sung','Song Myung','Nanum Myeongjo',serif;color:#F0CE86}.more .n b{font-weight:400;font-size:clamp(58px,7vw,92px)}
 .more .t{font-size:clamp(21px,2.4vw,29px);line-height:1.4;margin-bottom:6px}
 @media(max-width:560px){.more{flex-direction:column;align-items:flex-start;gap:12px}}
 .prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:44px auto 0}
@@ -147,14 +149,14 @@ body{margin:0;background:var(--hanji)}
 .pr div{display:flex;align-items:baseline;gap:8px;padding:16px 0;font-size:18px}
 .pr div+div{border-top:1px solid rgba(120,90,50,.25)}
 .pr div i{flex:1;border-bottom:2px dotted #B99B6B;transform:translateY(-5px)}
-.pr div b{font:400 24px/1 'Song Myung','Nanum Myeongjo',serif;white-space:nowrap}
+.pr div b{font:400 24px/1 'FP Sign','Yeon Sung','Song Myung','Nanum Myeongjo',serif;white-space:nowrap}
 .pr div small{font-size:15px;color:var(--sub)}
 .pr.sp{background:var(--seal);color:#FFF5E2}.pr.sp small{color:#FBDDC5}.pr.sp div i{border-color:#E8A590}.pr.sp div+div{border-color:rgba(255,240,215,.3)}
 .pr.sp .seal{background:#FFF5E2;color:var(--seal);box-shadow:inset 0 0 0 2px #FFF5E2,inset 0 0 0 3.5px var(--seal)}
 .terms{list-style:none;margin:28px 0 0;padding:0;color:#F0E2C8;font-size:15.5px;columns:2;column-gap:40px}
 .terms li{break-inside:avoid;padding:2px 0 2px 1.2em;text-indent:-1.2em}
 .faq{border-bottom:1px solid #C9B48C}
-.faq summary{min-height:68px;padding:12px 4px;font:400 21px/1.4 'Song Myung','Nanum Myeongjo',serif}
+.faq summary{min-height:68px;padding:12px 4px;font:400 23px/1.4 'Yeon Sung','Song Myung','Nanum Myeongjo',serif}
 .faq .ans{padding:0 4px 24px;color:var(--sub)}
 .faq .ans li{margin-bottom:5px}
 .list{margin-top:32px;border-top:3px double var(--ink)}
@@ -187,7 +189,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 18px}.info dd{margin:0;font-weight:700}
 .foot{padding:36px 20px 116px;text-align:center;font-size:15px;color:#F0E2C8}
 .foot img{display:block;margin:0 auto 12px;padding:9px;border-radius:50%;background:var(--paper)}
-.foot b{display:block;font:400 25px/1.3 'Song Myung',serif;color:#FFF5E2}
+.foot b{display:block;font:400 27px/1.3 'Yeon Sung','Song Myung','Nanum Myeongjo',serif;color:#FFF5E2}
 .fab{position:fixed;right:24px;bottom:24px;z-index:60;box-shadow:0 4px 0 #7C1D18,0 0 0 3px #FFF6E4,0 14px 26px rgba(58,33,20,.4)}
 @media(max-width:1080px){.links{display:none}}
 @media(max-width:860px){
@@ -213,12 +215,12 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .host{position:relative;width:100%}
 .vid{position:relative;aspect-ratio:9/16;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent,#000 5%,#000 88%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
 .vid video{position:absolute;top:0;left:50%;height:100%;width:auto;aspect-ratio:9/16;transform:translateX(-50%);object-fit:cover;z-index:0}.vid video.on{z-index:1}
-.wake{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:10px;white-space:nowrap;min-height:64px;padding:0 26px 0 20px;border:0;border-radius:32px;background:var(--seal);color:#FFF6E4;font:400 21px/1 'Song Myung','Nanum Myeongjo',serif;cursor:pointer;box-shadow:0 0 0 3px #FFF6E4,0 12px 26px rgba(0,0,0,.5)}
+.wake{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:10px;white-space:nowrap;min-height:64px;padding:4px 26px 0 20px;border:0;border-radius:32px;background:var(--seal);color:#FFF6E4;font:400 21px/1 'FP Sign','Yeon Sung','Song Myung','Nanum Myeongjo',serif;cursor:pointer;box-shadow:0 0 0 3px #FFF6E4,0 12px 26px rgba(0,0,0,.5)}
 .snd{position:absolute;z-index:2;right:12px;top:12px;min-height:44px;padding:0 15px;border:0;border-radius:22px;background:rgba(35,19,11,.82);color:#FFF6E4;font:400 15px/1 'Gowun Dodum',sans-serif;cursor:pointer}
 .snd.gone{display:none}
 .fab.off{opacity:0;visibility:hidden}
 .snd.big{background:var(--seal);font-size:16.5px;padding:0 18px;box-shadow:0 0 0 2px #FFF6E4,0 6px 14px rgba(0,0,0,.4)}
-.host .say{position:relative;z-index:1;background:var(--paper);color:var(--ink);padding:18px 22px;border-radius:6px;border-top:5px solid var(--seal);font:400 clamp(20px,1.9vw,24px)/1.45 'Song Myung','Nanum Myeongjo',serif;text-align:center;text-wrap:balance;margin:-52px 0 0;box-shadow:0 10px 20px rgba(35,19,11,.35)}
+.host .say{position:relative;z-index:1;background:var(--paper);color:var(--ink);padding:18px 22px;border-radius:6px;border-top:5px solid var(--seal);font:400 clamp(20px,1.9vw,24px)/1.45 'Yeon Sung','Song Myung','Nanum Myeongjo',serif;text-align:center;text-wrap:balance;margin:-52px 0 0;box-shadow:0 10px 20px rgba(35,19,11,.35)}
 .ask{display:flex;flex-direction:column;gap:20px;min-height:450px;justify-content:center;align-items:flex-start}
 .ask .ttl{width:100%}.ask .ttl .t{font-size:20px}.ask .ttl{margin-bottom:auto}.ask .opts{margin-bottom:auto}
 .ask h3{font-size:clamp(25px,2.7vw,34px);line-height:1.35}
@@ -238,7 +240,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .res{display:flex;flex-direction:column;gap:22px}
 .yb .res .ttl h2{font-size:28px}.res .seal{width:auto;padding:0 12px;height:38px;font-size:18px}
 .res .nm h3{font-size:clamp(36px,4.6vw,56px);color:var(--seal);margin:2px 0 6px}.res .nm p:first-child{color:var(--sub);font-size:16px}.res .nm p:last-child{font-size:18px}
-.res h4{font:400 21px/1.3 'Song Myung','Nanum Myeongjo',serif;margin:0 0 8px}
+.res h4{font:400 23px/1.3 'Yeon Sung','Song Myung','Nanum Myeongjo',serif;margin:0 0 8px}
 .res ul{margin:0;padding-left:18px;font-size:16.5px}.res li+li{margin-top:7px}
 .res dl{margin:0}.res .herbs>div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed #C9B48C;font-size:16.5px}.res dd{margin:0;color:var(--seal);font-weight:700;white-space:nowrap}
 .res .use{background:#F1E5CB;border-radius:4px;padding:16px 20px}.res .use b{display:block;color:var(--seal)}
@@ -246,7 +248,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .res .nm h3{word-break:keep-all}
 .pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;text-align:center}.pillars.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .pillars p{font-size:14.5px;color:var(--sub);margin-bottom:6px}
-.pillars b{display:block;padding:10px 4px 9px;color:#FFF9EA;font:400 clamp(32px,4vw,44px)/1.1 'Song Myung','Nanum Myeongjo',serif}
+.pillars b{display:block;padding:10px 4px 9px;color:#FFF9EA;font:400 clamp(32px,4vw,44px)/1.1 'Yeon Sung','Song Myung','Nanum Myeongjo',serif}
 .pillars b:nth-of-type(1){border-radius:4px 4px 0 0}.pillars b:nth-of-type(2){border-radius:0 0 4px 4px;border-top:2px solid var(--paper)}
 .pillars small{display:block;font:400 14px/1.4 'Gowun Dodum',sans-serif}
 .e0{background:#3F5E49}.e1{background:#AE2F27}.e2{background:#8F6420}.e3{background:#6B6A66}.e4{background:#2B3F56}
@@ -255,8 +257,8 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .yb .res h4{font-size:24px;margin:0}.ill h4 b{color:var(--seal);font-weight:400}
 .five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:8px;background:var(--deep);border-radius:5px;text-align:center}
 .five>div{padding:12px 2px;border-radius:3px;color:#FFF9EA;box-shadow:inset 0 2px 0 rgba(255,255,255,.18)}.five .empty{background:#23130B;color:#D9C2A0;box-shadow:inset 0 6px 10px rgba(0,0,0,.6)}
-.res .five b{display:block;font:400 22px/1.3 'Song Myung','Nanum Myeongjo',serif}.five>div>span{font-size:14px;white-space:nowrap}
-.res .nag{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px}.res .nag dt{font:400 20px/1.5 'Song Myung','Nanum Myeongjo',serif;color:var(--seal)}.res .nag dd{color:var(--ink);font-weight:400;white-space:normal;font-size:17px;line-height:1.7}
+.res .five b{display:block;font:400 24px/1.3 'Yeon Sung','Song Myung','Nanum Myeongjo',serif}.five>div>span{font-size:14px;white-space:nowrap}
+.res .nag{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px}.res .nag dt{font:400 22px/1.5 'Yeon Sung','Song Myung','Nanum Myeongjo',serif;color:var(--seal)}.res .nag dd{color:var(--ink);font-weight:400;white-space:normal;font-size:17px;line-height:1.7}
 .res .go{border-top:3px double var(--ink);padding-top:24px}.res .go h4,.res .go ul{flex-basis:100%}
 .res .go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}.res .go p{flex-basis:100%;font-size:18px}.res .link-btn{align-self:auto}
 @media(min-width:861px){#pulse .pulse{align-items:start}.host{position:sticky;top:104px;width:min(100%,calc((100vh - 220px)*.5625));justify-self:center;padding-bottom:clamp(64px,8vw,112px)}}
@@ -404,7 +406,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <h2>그럼 나의 운은 어떨까?</h2>
 <p>나를 이해했다면 이제 나의 운의 흐름을 살펴볼 시간!<br>성향 분석을 바탕으로 타로와 사주를 통해 나에게 필요한 이야기를 함께 찾아봐요.</p>
 </div>
-<div class="cards"><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F0CE86" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F0CE86" stroke-width="1.6"/><circle cx="73" cy="106" r="33" fill="#F6CF6B"/><g stroke="#F6CF6B" stroke-width="5" stroke-linecap="round"><path d="M73 60V50" transform="rotate(0 73 106)"/><path d="M73 60V50" transform="rotate(30 73 106)"/><path d="M73 60V50" transform="rotate(60 73 106)"/><path d="M73 60V50" transform="rotate(90 73 106)"/><path d="M73 60V50" transform="rotate(120 73 106)"/><path d="M73 60V50" transform="rotate(150 73 106)"/><path d="M73 60V50" transform="rotate(180 73 106)"/><path d="M73 60V50" transform="rotate(210 73 106)"/><path d="M73 60V50" transform="rotate(240 73 106)"/><path d="M73 60V50" transform="rotate(270 73 106)"/><path d="M73 60V50" transform="rotate(300 73 106)"/><path d="M73 60V50" transform="rotate(330 73 106)"/></g><g fill="none" stroke="#2C4636" stroke-width="3.4" stroke-linecap="round"><path d="M58 102q5-5 10 0M78 102q5-5 10 0M64 115q9 8 18 0"/></g></svg><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F0CE86" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F0CE86" stroke-width="1.6"/><g transform="translate(69 108) scale(2.9)" fill="#F6CF6B"><path d="M5-14A14 14 0 1 0 13 8 11.5 11.5 0 0 1 5-14z"/></g><g transform="translate(92 92) scale(0.95)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(46 54) scale(0.5)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(104 152) scale(0.6)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(50 166) scale(0.45)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g></svg><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F6DFA8" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F6DFA8" stroke-width="1.6"/><circle cx="73.0" cy="75.0" r="17" fill="#5F8A5F" stroke="#F6DFA8" stroke-width="2"/><text x="73.0" y="81.5" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">목</text><circle cx="108.2" cy="100.6" r="17" fill="#C2453A" stroke="#F6DFA8" stroke-width="2"/><text x="108.2" y="107.1" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">화</text><circle cx="94.8" cy="141.9" r="17" fill="#C79A3E" stroke="#F6DFA8" stroke-width="2"/><text x="94.8" y="148.4" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">토</text><circle cx="51.3" cy="141.9" r="17" fill="#EFE6D2" stroke="#F6DFA8" stroke-width="2"/><text x="51.3" y="148.4" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#2E1D12">금</text><circle cx="37.8" cy="100.6" r="17" fill="#3B4F63" stroke="#F6DFA8" stroke-width="2"/><text x="37.8" y="107.1" text-anchor="middle" font-size="18" font-family="Song Myung,serif" fill="#FFF6E2">수</text></svg></div>
+<div class="cards"><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F0CE86" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F0CE86" stroke-width="1.6"/><circle cx="73" cy="106" r="33" fill="#F6CF6B"/><g stroke="#F6CF6B" stroke-width="5" stroke-linecap="round"><path d="M73 60V50" transform="rotate(0 73 106)"/><path d="M73 60V50" transform="rotate(30 73 106)"/><path d="M73 60V50" transform="rotate(60 73 106)"/><path d="M73 60V50" transform="rotate(90 73 106)"/><path d="M73 60V50" transform="rotate(120 73 106)"/><path d="M73 60V50" transform="rotate(150 73 106)"/><path d="M73 60V50" transform="rotate(180 73 106)"/><path d="M73 60V50" transform="rotate(210 73 106)"/><path d="M73 60V50" transform="rotate(240 73 106)"/><path d="M73 60V50" transform="rotate(270 73 106)"/><path d="M73 60V50" transform="rotate(300 73 106)"/><path d="M73 60V50" transform="rotate(330 73 106)"/></g><g fill="none" stroke="#2C4636" stroke-width="3.4" stroke-linecap="round"><path d="M58 102q5-5 10 0M78 102q5-5 10 0M64 115q9 8 18 0"/></g></svg><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F0CE86" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F0CE86" stroke-width="1.6"/><g transform="translate(69 108) scale(2.9)" fill="#F6CF6B"><path d="M5-14A14 14 0 1 0 13 8 11.5 11.5 0 0 1 5-14z"/></g><g transform="translate(92 92) scale(0.95)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(46 54) scale(0.5)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(104 152) scale(0.6)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g><g transform="translate(50 166) scale(0.45)" fill="#FFE7A6"><path d="M0-12 3-3.6 12-3.6 4.8 1.8 7.4 10.4 0 5.2-7.4 10.4-4.8 1.8-12-3.6-3-3.6z"/></g></svg><svg viewBox="0 0 146 224" aria-hidden="true"><rect width="146" height="224" rx="9" fill="#FFF6E2"/><rect x="9" y="9" width="128" height="206" rx="5" fill="#2C4636"/><rect x="16" y="16" width="114" height="192" rx="3" fill="none" stroke="#F6DFA8" stroke-width="1.6"/><path d="M16 40q24 0 24-24M130 40q-24 0-24-24M16 184q24 0 24 24M130 184q-24 0-24 24" fill="none" stroke="#F6DFA8" stroke-width="1.6"/><circle cx="73.0" cy="75.0" r="17" fill="#5F8A5F" stroke="#F6DFA8" stroke-width="2"/><text x="73.0" y="81.5" text-anchor="middle" font-size="18" font-family="Yeon Sung,serif" fill="#FFF6E2">목</text><circle cx="108.2" cy="100.6" r="17" fill="#C2453A" stroke="#F6DFA8" stroke-width="2"/><text x="108.2" y="107.1" text-anchor="middle" font-size="18" font-family="Yeon Sung,serif" fill="#FFF6E2">화</text><circle cx="94.8" cy="141.9" r="17" fill="#C79A3E" stroke="#F6DFA8" stroke-width="2"/><text x="94.8" y="148.4" text-anchor="middle" font-size="18" font-family="Yeon Sung,serif" fill="#FFF6E2">토</text><circle cx="51.3" cy="141.9" r="17" fill="#EFE6D2" stroke="#F6DFA8" stroke-width="2"/><text x="51.3" y="148.4" text-anchor="middle" font-size="18" font-family="Yeon Sung,serif" fill="#2E1D12">금</text><circle cx="37.8" cy="100.6" r="17" fill="#3B4F63" stroke="#F6DFA8" stroke-width="2"/><text x="37.8" y="107.1" text-anchor="middle" font-size="18" font-family="Yeon Sung,serif" fill="#FFF6E2">수</text></svg></div>
 <ol class="steps"><li><div><b>마음진맥 성향검사</b><span>상담 전 필수 단계</span></div></li><li><div><b>상담 선택</b><span>타로 처방과 사주 처방 중 하나</span></div></li><li><div><b>선택한 상담 진행</b><span>분석 결과를 바탕으로</span></div></li></ol>
 <h2 class="mh">성향검사를 바탕으로 보면 무엇이 다를까요?</h2>
 <div class="merit">
