@@ -113,13 +113,23 @@ body{margin:0;background:var(--hanji)}
 .dw span{display:flex;flex-direction:column;align-items:center;gap:12px;padding:14px 4px 12px;background:linear-gradient(#93603A,#7A4B2B);box-shadow:inset 0 0 0 2px #54301B,inset 0 2px 0 3px rgba(255,225,180,.18);border-radius:3px}
 .dw span i{font-style:normal;background:var(--paper);color:var(--ink);padding:3px 12px;font:400 18px/1.4 'Song Myung','Nanum Myeongjo',serif}
 .dw span::after{content:"";width:18px;height:18px;border-radius:50%;border:3px solid var(--brass);border-top-color:#8d6622}
-.rowh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px}
-.arrows{display:flex;gap:10px}
-.arrows button{width:50px;height:50px;border-radius:6px;border:1.5px solid #A98656;background:var(--paper);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
-.arrows button:hover{background:#EADBBB}
-.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;padding:26px 2px 30px;scrollbar-width:none}
-.track::-webkit-scrollbar{display:none}
-.rv-card{flex:0 0 clamp(276px,31.6%,370px);scroll-snap-align:start;background:var(--paper);color:var(--ink);border-radius:4px;box-shadow:0 8px 18px rgba(58,33,20,.13);display:flex;flex-direction:column}
+.rvs{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,3.4vw,48px);margin-top:44px}
+.cab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px;background:var(--deep);border-radius:6px;box-shadow:0 14px 26px rgba(58,33,20,.2)}
+.cab button{position:relative;min-height:124px;padding:16px 8px 40px;border:0;border-radius:3px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:linear-gradient(#93603A,#7A4B2B);box-shadow:inset 0 0 0 2px #54301B,inset 0 2px 0 3px rgba(255,225,180,.18);color:#F8E6C8;font:400 14px/1.3 'Gowun Dodum',sans-serif;transition:background .15s}
+.cab button b{background:var(--paper);color:var(--ink);padding:4px 13px;font:400 clamp(17px,1.7vw,21px)/1.4 'Song Myung','Nanum Myeongjo',serif;white-space:nowrap}
+.cab button::after{content:"";position:absolute;bottom:13px;left:50%;margin-left:-10px;width:20px;height:20px;box-sizing:border-box;border-radius:50%;border:3px solid var(--brass);border-top-color:#8d6622}
+.cab button:hover{background:linear-gradient(#A06B42,#875431)}
+.cab button.on{background:#4A2816;box-shadow:inset 0 9px 14px rgba(0,0,0,.5),inset 0 0 0 2px var(--brass)}
+.cab button.on b{background:var(--seal);color:#FFF6E4}
+.slip{display:flex;flex-direction:column;gap:20px;min-height:526px;box-shadow:0 14px 26px rgba(58,33,20,.16)}
+.slip .ttl .t{font-size:21px}.slip .ttl .seal{width:auto;height:36px;padding:0 13px;font-size:17px;white-space:nowrap}
+.slip .seal.j{background:var(--jade);box-shadow:inset 0 0 0 2px var(--jade),inset 0 0 0 3.5px rgba(255,246,228,.75)}
+.slip h3{font-size:clamp(25px,2.6vw,33px);line-height:1.35}
+.slip .bd{font-size:17.5px;line-height:1.85}
+.slip .ft{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--sub)}
+.slip .ft button{min-height:46px;padding:0 18px;border:1.5px solid #A98656;border-radius:6px;background:none;color:var(--ink);font:400 17px/1 'Song Myung','Nanum Myeongjo',serif;cursor:pointer}
+.slip .ft button:hover{background:#EADBBB}
+@media(max-width:860px){.rvs{grid-template-columns:minmax(0,1fr);margin-top:32px}.cab button{min-height:104px;padding:12px 6px 36px}.slip{min-height:0}}
 .pack .seal.j{background:var(--jade);box-shadow:inset 0 0 0 2px var(--jade),inset 0 0 0 3.5px rgba(255,246,228,.75)}
 .yb summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:48px}
 .yb summary::-webkit-details-marker{display:none}
@@ -148,13 +158,6 @@ body{margin:0;background:var(--hanji)}
 .faq .ans{padding:0 4px 24px;color:var(--sub)}
 .faq .ans li{margin-bottom:5px}
 .list{margin-top:32px;border-top:3px double var(--ink)}
-.rev{padding:26px 24px 20px;gap:14px;border-top:8px solid #D9BE8A}
-.rev .m{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--sub)}
-.rev .st{color:#B07A1C;letter-spacing:2px;font-size:17px}
-.rev h3{font-size:23px;line-height:1.35}
-.rev .bd{display:flex;flex-direction:column;gap:9px;font-size:15.5px;line-height:1.75;color:var(--sub);flex:1}
-.rev .who{border-top:1px solid var(--line);padding-top:12px;font-size:14.5px;color:var(--sub)}
-.hint{text-align:center;font-size:15px;color:var(--sub)}
 .form{background:var(--paper);color:var(--ink);padding:clamp(24px,4.4vw,52px);border-radius:4px;margin-top:26px;box-shadow:0 24px 44px rgba(0,0,0,.3);position:relative}
 .form .ttl{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--ink);padding-bottom:16px;margin-bottom:28px}
 .form .ttl h3{font-size:29px}
@@ -203,6 +206,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 }
 @media(max-width:760px){.fab{left:16px;right:16px;bottom:16px}.logo b{font-size:20px}.logo small{font-size:9px}.logo img{width:46px;height:46px}}
 @media(max-width:480px){.cards svg{width:118px;height:181px}.cards{height:200px}.top .btn{padding:0 14px}.dw span i{font-size:16px;padding:3px 7px}}
+@media(max-width:860px){.slip{margin:0}}
 @media(max-width:350px){.logo small{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
@@ -317,22 +321,18 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 
 <!-- 후기 -->
 <section id="reviews" class="band"><div class="in">
-<div class="rowh"><h2>먼저 다녀간 분들의 이야기</h2><div class="arrows"><button type="button" aria-label="이전 후기" onClick="{{prevReview}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="다음 후기" onClick="{{nextReview}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
-<div class="track" ref="{{setTrack}}">
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>진로 고민이 조금씩 정리됐어요</h3><div class="bd"><p>졸업을 앞두고 취업을 해야 할지 대학원에 진학해야 할지 고민이 많았어요. 처음에는 타로만 보는 줄 알았는데 성향검사를 먼저 진행해서 신기했습니다.</p><p>검사 결과를 보면서 제가 어떤 성향이고 어떤 일을 할 때 장점을 발휘하는지 알게 됐어요. 이후 타로 상담을 받으니 제 성향과 진로 고민을 연결해서 설명해 주셔서 훨씬 와닿았습니다.</p><p>막연하게 불안했던 미래를 조금 더 구체적으로 생각해 볼 수 있어서 좋았어요.</p></div><p class="who">22세 · 대학생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>연애 고민뿐 아니라 제 마음을 알게 됐어요</h3><div class="bd"><p>연애 문제로 친구들에게 고민 상담을 많이 했는데 답답한 마음이 해결되지 않아 방문했어요.</p><p>가장 좋았던 건 타로를 보기 전에 성향검사를 한다는 점이었어요. 제가 연애할 때 어떤 성향인지, 상대방에게 어떤 부분을 기대하는지 먼저 알아보니까 평소 제 행동도 이해가 되더라고요.</p><p>타로 상담까지 이어지니 단순히 상대방의 마음을 궁금해하는 것에서 벗어나 제가 어떤 관계를 원하는지 생각하게 됐어요.</p><p>생각보다 얻어가는 게 많았던 시간이었습니다!</p></div><p class="who">21세 · 대학생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>저도 몰랐던 제 성향을 발견했어요</h3><div class="bd"><p>평소에 결정을 잘 못 하는 편이라 진로부터 인간관계까지 고민이 정말 많았어요.</p><p>성향검사를 먼저 해보니 제가 어떤 상황에서 고민이 많아지고 결정을 미루는지 돌아볼 수 있었어요. 그다음 타로 상담을 진행하면서 현재 고민을 구체적으로 이야기할 수 있어서 좋았습니다.</p><p>다른 타로 상담과 달리 제 성향을 먼저 알고 상담해 주니까 설명도 더 잘 이해됐어요.</p><p>앞으로 중요한 선택을 할 때 제 성향과 장점을 잘 활용해 봐야겠다는 생각이 들었습니다.</p></div><p class="who">24세 · 대학생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>제 타고난 기질을 이해하는 시간이었어요</h3><div class="bd"><p>친구 추천으로 사주를 보러 갔는데 성향검사부터 진행해서 처음에는 조금 의아했어요.</p><p>그런데 검사 결과를 통해 현재 제 성격과 행동 패턴을 먼저 알아보고 사주 풀이를 들으니까 타고난 기질과 현재 모습에 대해 비교하면서 생각해 볼 수 있더라고요.</p><p>특히 제가 가진 장점과 앞으로 보완하면 좋을 부분을 함께 이야기해 주셔서 좋았어요.</p><p>단순히 운세를 듣는 것보다 저 자신을 알아가는 느낌이라 만족스러웠습니다.</p></div><p class="who">23세 · 대학생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>취업 준비 전에 제 강점부터 알게 됐어요</h3><div class="bd"><p>취업 준비를 시작하면서 제가 어떤 일을 잘할 수 있을지 고민이 많았어요. 사주를 보러 왔는데 성향검사까지 함께 진행해서 더 특별하게 느껴졌습니다.</p><p>검사로 제 성향과 강점을 먼저 확인하고 사주를 통해 타고난 기질과 삶의 흐름을 살펴보니까 앞으로 진로를 선택할 때 어떤 점을 고려하면 좋을지 생각할 수 있었어요.</p><p>막연하게 남들과 비교하면서 불안해하기보다 제 장점을 살리는 방향으로 준비해야겠다는 생각이 들었습니다.</p><p>대학생이나 취업 준비생에게 추천하고 싶어요!</p></div><p class="who">25세 · 취업 준비생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>미래가 궁금해서 갔다가 나를 더 알게 됐어요</h3><div class="bd"><p>원래 사주에 관심이 많아서 방문했는데 운세처방소는 상담 방식이 조금 다르더라고요.</p><p>먼저 성향검사를 통해 제 성격과 생각하는 방식을 알아보고 사주 상담을 진행했어요.</p><p>사주에서 이야기하는 타고난 기질과 검사에서 나온 현재의 성향을 함께 살펴보니까 저를 여러 관점에서 이해할 수 있어서 좋았습니다.</p><p>미래에 대한 이야기도 좋았지만, 무엇보다 지금의 저를 이해하고 앞으로 어떤 방향으로 성장하면 좋을지 생각해 볼 수 있었던 점이 가장 기억에 남아요.</p></div><p class="who">22세 · 대학생</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>막연했던 고민이 정리됐어요</h3><div class="bd"><p>처음에는 타로만 보는 곳인 줄 알았는데, 성향검사를 먼저 한다는 점이 신기했어요. 검사 결과를 통해 제가 어떤 성향이고 어떤 상황에서 고민이 많아지는지 알게 됐어요.</p><p>그다음 타로 상담을 진행하니 단순히 카드의 의미만 설명해 주는 게 아니라 제 성향과 현재 상황을 연결해서 이야기해 주셔서 훨씬 이해가 잘됐어요.</p><p>특히 제가 왜 같은 고민을 반복하는지 생각해 보는 계기가 됐습니다. 다른 곳과는 상담 방식이 확실히 다른 것 같아요.</p></div><p class="who">30대 직장인 · 여성</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>제 성격을 알고 타로를 보니 달랐어요</h3><div class="bd"><p>평소 타로를 몇 번 봤지만 이번 상담은 조금 특별했어요. 먼저 성향검사를 통해 제 성격과 생각하는 방식을 알아보고 상담을 시작하니까 카드 해석을 받아들이는 느낌부터 달랐어요.</p><p>특히 인간관계 문제로 고민이 많았는데, 제가 상대방의 말과 행동에 어떻게 반응하는지 짚어보면서 타로 상담을 진행해 주셨어요.</p><p>미래가 어떻게 될지만 듣는 것보다 제가 어떤 선택을 해야 할지 생각할 수 있어서 더 도움이 됐습니다. 다음에도 고민이 생기면 다시 방문하고 싶어요.</p></div><p class="who">20대 직장인 · 여성</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>타로 처방</span></div><h3>단순한 점이 아니라 나를 알아가는 시간</h3><div class="bd"><p>요즘 진로 문제 때문에 생각이 많아서 방문했어요. 성향검사부터 진행하고 타로를 보는데, 제가 어떤 부분에 강점이 있고 어떤 상황에서 결정을 어려워하는지 먼저 알 수 있어서 좋았어요.</p><p>타로 결과도 제 성향과 연결해서 설명해 주시니 막연했던 고민이 조금씩 구체적으로 정리되더라고요.</p><p>무엇보다 무조건 잘될 거라는 이야기보다 현재 상황을 객관적으로 돌아보고 제가 할 수 있는 선택을 생각하게 해준 점이 좋았습니다. 상담을 받고 나니 마음이 한결 가벼워졌어요.</p></div><p class="who">30대 직장인 · 남성</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>사주를 이렇게 입체적으로 볼 수 있네요</h3><div class="bd"><p>평소 사주에 관심이 많아서 여러 곳에서 상담을 받아봤는데 운세처방소는 진행 방식이 달라서 기억에 남아요.</p><p>사주를 보기 전에 성향검사를 통해 제 기질과 성격을 먼저 살펴보는데, 이후 사주 풀이를 들으면서 두 가지 내용을 비교해 볼 수 있다는 점이 좋았어요.</p><p>단순히 사주에 이런 운이 있다고 설명하는 것이 아니라 제가 실제로 어떤 성향을 가지고 있고, 그것을 어떻게 활용하면 좋을지 생각해 볼 수 있었어요.</p><p>나 자신을 더 깊이 이해하는 시간이었습니다.</p></div><p class="who">40대 직장인 · 여성</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>제 강점과 부족한 부분을 알게 됐어요</h3><div class="bd"><p>요즘 이직과 앞으로의 진로 때문에 고민이 많았어요. 사주 상담을 받으러 갔는데 먼저 성향검사를 진행해서 조금 의외였어요.</p><p>그런데 검사 결과를 먼저 듣고 사주 풀이를 이어가니 제가 평소 어떤 방식으로 판단하고 행동하는지 이해하는 데 도움이 되더라고요.</p><p>특히 타고난 기질과 현재 제 성향을 함께 살펴보면서 앞으로 어떤 부분을 발전시키면 좋을지 생각할 수 있었어요.</p><p>운세만 듣고 끝나는 게 아니라 실제 제 삶에 적용할 수 있는 이야기를 들을 수 있어서 만족스러웠습니다.</p></div><p class="who">30대 직장인 · 남성</p></article>
-<article class="rv-card rev"><div class="m"><span class="st" role="img" aria-label="별점 5점">★★★★★</span><span>사주 처방</span></div><h3>과거와 현재, 앞으로의 방향을 생각하게 됐어요</h3><div class="bd"><p>사주 상담은 태어난 날짜와 시간으로만 풀이하는 줄 알았는데, 이곳은 성향검사부터 시작해서 조금 더 체계적으로 느껴졌어요.</p><p>먼저 제 성격과 심리적인 특성을 확인하고 사주를 통해 타고난 기질과 삶의 흐름을 살펴보니 저 자신을 여러 방향에서 이해할 수 있었어요.</p><p>특히 제가 가진 장점은 무엇인지, 앞으로 어떤 부분을 조심하고 보완하면 좋을지 정리할 수 있었던 게 가장 좋았습니다.</p><p>단순히 미래를 맞히는 상담이 아니라 앞으로의 삶을 주도적으로 준비하는 데 도움이 되는 시간이었어요.</p></div><p class="who">40대 자영업 · 여성</p></article>
+<div class="head"><h2>먼저 다녀간 분들의 이야기</h2><p>나와 닮은 고민의 서랍을 열어 보세요.</p></div>
+<div class="rvs">
+<div class="cab" role="group" aria-label="고민별 후기 고르기">
+<sc-for list="{{reviews}}" as="r"><button type="button" class="{{r.cls}}" aria-pressed="{{r.on}}" onClick="{{r.open}}"><b>{{r.label}}</b><span>{{r.kind}}</span></button></sc-for>
 </div>
-<p class="hint">옆으로 넘겨서 후기 12개 모두 보기</p>
+<article class="rx slip" aria-live="polite">
+<div class="ttl"><p class="t">{{rv.topic}}</p><span class="{{rv.sealCls}}">{{rv.service}}</span></div>
+<h3>{{rv.title}}</h3>
+<p class="bd">{{rv.body}}</p>
+<div class="ft"><p>{{rv.who}}</p><button type="button" onClick="{{nextReview}}">다음 이야기</button></div>
+</article>
+</div>
 </div></section>
 
 <!-- 자주 묻는 질문 -->
@@ -430,28 +430,31 @@ const PLANS = {
 const KINDS = [['tarot', '타로 처방'], ['saju', '사주 처방'], ['special', '프리미엄 (타로 + 사주)']];
 const FORM_URL = 'https://script.google.com/macros/s/AKfycbzplqGchgoUnX1hpDWPfUOmiXVucudft5iFVgkAafFxTWapcVZmkOFy-colttIxpMll/exec';
 const EMPTY = { kind: 'tarot', plan: 0, name: '', phone: '', date: '', time: '', memo: '', agree: false, policy: false };
+const REVIEWS = [
+  {"label": "연애", "kind": "타로", "service": "타로 처방", "topic": "연애 고민", "who": "23세 대학생", "title": "연애 때문에 복잡했던 마음이 정리됐어요!", "body": "요즘 썸 타는 사람이 있어서 상대방 마음도 궁금하고 앞으로 어떻게 해야 할지 고민이 많았어요. 먼저 성향검사를 하고 타로 상담을 진행했는데, 제 연애 스타일이나 평소 행동 패턴까지 같이 설명해 주셔서 신기했어요. 단순히 상대방 마음만 보는 게 아니라 제가 어떤 연애를 원하는지도 생각해 볼 수 있었어요. 친구한테도 추천하고 싶어요!"},
+  {"label": "취업·진로", "kind": "타로", "service": "타로 처방", "topic": "취업 및 진로 고민", "who": "25세 취업 준비생", "title": "취업 준비로 답답했던 마음에 도움이 됐어요.", "body": "취업 준비를 하면서 내가 잘하고 있는 건지 자신감도 많이 떨어졌었어요. 성향검사로 제 장점과 성격을 먼저 알아보고 타로 상담을 받으니까 훨씬 집중해서 들을 수 있었어요. 특히 제가 어떤 부분에 강점이 있는지 생각해 볼 수 있어서 좋았어요. 막연했던 미래에 대해 조금은 자신감을 얻고 갑니다!"},
+  {"label": "인간관계", "kind": "타로", "service": "타로 처방", "topic": "인간관계 고민", "who": "22세 대학생", "title": "평소 몰랐던 제 성향을 알게 됐어요.", "body": "친구 관계 때문에 스트레스를 받고 있어서 상담을 신청했어요. 처음에는 타로만 보는 줄 알았는데 성향검사를 먼저 한다고 해서 신기했어요. 검사 결과를 보면서 제가 사람들과 관계를 맺을 때 어떤 스타일인지 알게 됐고, 타로에서도 제 상황에 맞춰 이야기해 주셔서 공감되는 부분이 많았어요. 제 자신을 돌아보는 좋은 시간이었습니다."},
+  {"label": "연애·결혼", "kind": "사주", "service": "사주 처방", "topic": "연애와 결혼 고민", "who": "26세 직장인", "title": "사주와 성향검사를 함께 하니 더 재미있었어요!", "body": "평소 사주에 관심이 많아서 여러 번 봤었는데 이번 상담은 조금 색다르게 느껴졌어요. 먼저 성향검사를 하고 사주 풀이를 들으니까 제가 평소 어떤 성격인지, 타고난 기질과는 어떤 차이가 있는지 비교해 볼 수 있었어요. 연애나 앞으로의 인생 방향에 대해서도 생각해 볼 수 있어서 유익했어요. 다음에는 타로도 함께 받아보고 싶어요."},
+  {"label": "직장·금전", "kind": "사주", "service": "사주 처방", "topic": "직장 및 금전 고민", "who": "28세 사회초년생", "title": "앞으로의 방향을 고민해 보는 계기가 됐어요.", "body": "회사 생활을 시작한 지 얼마 안 됐는데 이직을 해야 할지 지금 회사에서 더 경험을 쌓아야 할지 고민이 많았어요. 사주 상담 전에 성향검사를 진행해서 제 성격과 강점을 먼저 알아볼 수 있었던 점이 좋았어요. 사주 풀이도 현재 고민과 연결해서 설명해 주셔서 이해하기 편했어요. 무조건 미래를 맞히는 느낌보다 앞으로 어떻게 준비하면 좋을지 생각하게 된 상담이었어요."},
+  {"label": "종합", "kind": "타로 + 사주", "service": "프리미엄 상담", "topic": "종합 고민", "who": "24세 대학생", "title": "타로와 사주를 한 번에 볼 수 있어서 좋았어요!", "body": "요즘 연애부터 진로까지 고민이 많아서 타로와 사주를 함께 신청했어요. 마음진맥 성향검사로 제 성격과 생각하는 방식을 먼저 알아보고 타로와 사주 상담을 이어서 진행했어요. 타로로는 현재 고민을 살펴보고 사주로는 전반적인 흐름을 알아볼 수 있어서 알찬 시간이었어요. 무엇보다 저 자신에 대해 더 깊이 생각해 볼 수 있었던 점이 가장 좋았습니다. 다음에도 고민이 생기면 다시 방문하고 싶어요!"},
+];
+
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { f: Object.assign({}, EMPTY), done: false, error: '', sending: false };
+    this.state = { rv: 0, f: Object.assign({}, EMPTY), done: false, error: '', sending: false };
   }
   renderVals() {
     const f = this.state.f;
     const set = (patch) => this.setState({ f: Object.assign({}, this.state.f, patch), error: '' });
     const val = (key) => (e) => set({ [key]: e.target.value });
-    const step = (dir, key) => () => {
-      const el = this[key || 'track'];
-      if (!el) return;
-      const card = el.querySelector('.rv-card');
-      const w = card ? card.getBoundingClientRect().width + 18 : el.clientWidth * 0.8;
-      el.scrollBy({ left: dir * w, behavior: 'smooth' });
-    };
+    const rv = REVIEWS[this.state.rv];
     const plans = PLANS[f.kind];
     const kindLabel = (KINDS.find((k) => k[0] === f.kind) || KINDS[0])[1];
     return {
-      setTrack: (el) => { this.track = el; },
-      prevReview: step(-1),
-      nextReview: step(1),
+      reviews: REVIEWS.map((r, i) => ({ label: r.label, kind: r.kind, on: i === this.state.rv ? 'true' : 'false', cls: i === this.state.rv ? 'on' : '', open: () => this.setState({ rv: i }) })),
+      rv: Object.assign({ sealCls: 'seal' + (rv.kind === '사주' ? ' j' : '') }, rv),
+      nextReview: () => this.setState({ rv: (this.state.rv + 1) % REVIEWS.length }),
       showForm: !this.state.done,
       showDone: this.state.done,
       f: f,
