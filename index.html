@@ -211,7 +211,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .pulse{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(28px,5vw,72px);align-items:end}
 #pulse{padding-bottom:0}.desk-top{align-self:center;padding-bottom:clamp(64px,8vw,112px)}
 .host{display:flex;flex-direction:column;align-items:center;gap:20px;align-self:end}
-.host img{width:min(100%,370px);height:auto;display:block}
+.host .rab{width:min(100%,370px);height:auto;display:block}
 .host .say{position:relative;background:var(--paper);color:var(--ink);padding:18px 24px;border-radius:14px;font:400 clamp(20px,2vw,25px)/1.45 'Song Myung','Nanum Myeongjo',serif;text-align:center;min-width:200px}
 .host .say::after{content:"";position:absolute;left:50%;bottom:-13px;margin-left:-12px;border:12px solid transparent;border-bottom:0;border-top:14px solid var(--paper)}
 .ask{display:flex;flex-direction:column;gap:20px;min-height:450px;justify-content:center;align-items:flex-start}
@@ -239,8 +239,50 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .res dl{margin:0}.res dl>div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed #C9B48C;font-size:16.5px}.res dd{margin:0;color:var(--seal);font-weight:700;white-space:nowrap}
 .res .use{background:#F1E5CB;border-radius:4px;padding:16px 20px}.res .use b{display:block;color:var(--seal)}
 .res .go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}.res .go p{flex-basis:100%;font-size:18px}.res .link-btn{align-self:auto}
-@media(max-width:860px){.pulse{grid-template-columns:minmax(0,1fr);gap:0}.host{flex-direction:row-reverse;align-items:center;justify-content:center;gap:22px}.host img{width:min(36%,170px)}.host .say{flex:1;min-width:0;max-width:340px;font-size:19px;padding:16px}.host .say::after{left:auto;right:-13px;bottom:50%;margin:0 0 -12px;border:12px solid transparent;border-right:0;border-left:14px solid var(--paper)}.host{flex-direction:row}.desk-top .rx{margin:0}.ask{min-height:430px}.res .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.pulse{grid-template-columns:minmax(0,1fr);gap:0}.host{flex-direction:row-reverse;align-items:center;justify-content:center;gap:22px}.host .rab{width:min(36%,170px)}.host .say{flex:1;min-width:0;max-width:340px;font-size:19px;padding:16px}.host .say::after{left:auto;right:-13px;bottom:50%;margin:0 0 -12px;border:12px solid transparent;border-right:0;border-left:14px solid var(--paper)}.host{flex-direction:row}.desk-top .rx{margin:0}.ask{min-height:430px}.res .cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.cta .btn{flex:1 1 auto;padding:0 18px}.res .go .btn{width:100%}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.typ i{font-style:normal}
+.rab{overflow:visible}.rab g,.rab path{transform-box:view-box}
+.r-mouth,.r-smile,.r-bits{opacity:0}
+.host.happy .r-open{opacity:0}.host.happy .r-smile{opacity:1}
+@media(prefers-reduced-motion:no-preference){
+.host .rab{transform:translateY(102%);transition:transform .9s cubic-bezier(.2,1.15,.4,1)}#pulse{overflow:hidden}
+.host.in .rab{transform:none}
+.host .say{opacity:0;transform:scale(.7);transform-origin:50% 100%;transition:opacity .25s .7s,transform .35s cubic-bezier(.2,1.5,.4,1) .7s}
+.host.in .say{opacity:1;transform:none}
+.host.in.t0 .typ i{animation:ch0 .12s both}.host.in.t1 .typ i{animation:ch1 .12s both}
+@keyframes ch0{from{opacity:0}to{opacity:1}}@keyframes ch1{from{opacity:0}to{opacity:1}}
+.r-mouth{transform-origin:180px 222px}
+.host.in.t0 .r-mouth{animation:tk0 .26s steps(1) 7}.host.in.t1 .r-mouth{animation:tk1 .26s steps(1) 7}
+.host.in.t0.first .r-mouth{animation-delay:1s}
+@keyframes tk0{0%{opacity:1;transform:scaleY(1)}50%{opacity:1;transform:scaleY(.45)}100%{opacity:0}}
+@keyframes tk1{0%{opacity:1;transform:scaleY(1)}50%{opacity:1;transform:scaleY(.45)}100%{opacity:0}}
+.r-head{transform-origin:180px 250px;animation:nod 4.6s ease-in-out infinite}
+@keyframes nod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2.5deg) translateY(3px)}}
+.r-earl{transform-origin:150px 130px;animation:ear 5.2s ease-in-out infinite}
+.r-earr{transform-origin:212px 128px;animation:ear 4.1s ease-in-out .8s infinite reverse}
+@keyframes ear{0%,72%,100%{transform:none}78%{transform:rotate(-9deg)}84%{transform:rotate(5deg)}90%{transform:rotate(-4deg)}}
+.r-open{transform-origin:180px 181px;animation:blink 3.7s infinite}
+@keyframes blink{0%,93%,100%{transform:none}96%{transform:scaleY(.08)}}
+.r-arm{animation:pound 1.7s ease-in-out infinite}
+@keyframes pound{0%,100%{transform:none}45%{transform:translateY(-15px) rotate(1.5deg)}62%{transform:translateY(5px)}}
+.r-arm{transform-origin:270px 330px}
+.host.busy .r-arm{animation-duration:.42s}.host.busy .r-brow{transform:translateY(5px)}
+.host.busy .r-bits{opacity:1}.host.busy .r-bits>*{animation:pop .7s ease-out infinite}
+.host.busy .r-bits>:nth-child(2){animation-delay:.22s}.host.busy .r-bits>:nth-child(3){animation-delay:.42s}
+@keyframes pop{0%{transform:none;opacity:0}20%{opacity:1}55%{transform:translateY(-52px) rotate(20deg)}100%{transform:translateY(8px);opacity:0}}
+.host.happy .rab{animation:hop .55s ease-in-out 2}
+@keyframes hop{0%,100%{transform:none}45%{transform:translateY(-16px)}}
+.desk-top.t0 .ask{animation:in0 .38s cubic-bezier(.2,.9,.3,1) both}.desk-top.t1 .ask{animation:in1 .38s cubic-bezier(.2,.9,.3,1) both}
+@keyframes in0{from{opacity:0;transform:translateX(34px)}to{opacity:1;transform:none}}@keyframes in1{from{opacity:0;transform:translateX(34px)}to{opacity:1;transform:none}}
+.res{animation:unroll .8s cubic-bezier(.3,.8,.3,1) both}
+@keyframes unroll{from{clip-path:inset(0 -20px 100% 0)}to{clip-path:inset(0 -20px -20px 0)}}
+.res .ttl .seal{animation:stamp .4s cubic-bezier(.3,.7,.4,1) .75s both}
+@keyframes stamp{from{opacity:0;transform:scale(2.6) rotate(-24deg)}70%{opacity:1;transform:scale(.92) rotate(-7deg)}to{opacity:1;transform:rotate(-7deg)}}
+.res .nm h3{animation:in0 .5s .45s both}
+.herbs>div{animation:in1 .4s 1s both}.herbs>div:nth-of-type(2){animation-delay:1.2s}.herbs>div:nth-of-type(3){animation-delay:1.4s}
+}
 @media(prefers-reduced-motion:reduce){.pull i{animation:none}}
 @media(max-width:350px){.logo small{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
@@ -269,8 +311,40 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 
 <!-- 1분 무료 진맥 -->
 <section id="pulse" class="band wood"><div class="in pulse">
-<div class="host"><p class="say" aria-live="polite">{{q.say}}</p><img src="./assets/rabbit.svg" alt="안경을 쓰고 약을 빻는 토끼 약방 주인" width="360" height="400"></div>
-<div class="desk-top">
+<div class="{{q.hostCls}}" ref="{{q.watch}}"><p class="say"><span class="sr" aria-live="polite">{{q.say}}</span><span class="typ" aria-hidden="true"><sc-for list="{{q.chars}}" as="c"><i style="{{c.st}}">{{c.ch}}</i></sc-for></span></p><svg class="rab" viewBox="0 0 360 400" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="안경을 쓰고 약을 빻는 토끼 약방 주인">
+<g stroke="#3A2114" stroke-width="5">
+<path d="M66 400c0-82 28-138 66-154h96c38 16 66 72 66 154z" fill="#4C705A"/>
+<path d="M134 244l46 62 46-62" fill="#FFF9EC"/>
+<path d="M130 246c12 34 34 58 66 84M230 246c-9 26-23 47-42 66" stroke="#FFF9EC" stroke-width="15"/>
+<path d="M126 252c12 34 35 62 65 87M140 246c12 28 33 52 63 77M236 252c-9 26-22 46-38 63M222 246c-9 23-21 42-37 57" stroke-width="4"/>
+</g>
+<g class="r-head">
+<g class="r-earl" stroke="#3A2114" stroke-width="5"><path d="M137 138C108 102 92 44 111 20c17-17 47 34 57 100" fill="#FFF9EC"/><path d="M139 119c-14-29-23-58-17-77 9 3 21 37 28 70z" fill="#EBB4A0" stroke="none"/></g>
+<g class="r-earr" stroke="#3A2114" stroke-width="5"><path d="M221 138c26-32 60-58 73-91 5-25-49-16-88 71" fill="#FFF9EC"/><path d="M222 113c13-27 32-46 51-56 1 17-20 38-37 61z" fill="#EBB4A0" stroke="none"/></g>
+<path d="M180 106c58 0 92 33 92 78s-38 74-92 74-92-29-92-74 34-78 92-78z" fill="#FFF9EC" stroke="#3A2114" stroke-width="5"/>
+<g fill="#E99E8B" opacity=".65"><ellipse cx="117" cy="209" rx="17" ry="11"/><ellipse cx="243" cy="209" rx="17" ry="11"/></g>
+<g class="r-brow" stroke="#3A2114" stroke-width="5"><path d="M125 146q14-9 28-4M207 142q14-5 28 4"/></g>
+<g class="r-open"><ellipse cx="143" cy="181" rx="9" ry="12" fill="#3A2114"/><ellipse cx="217" cy="181" rx="9" ry="12" fill="#3A2114"/><circle cx="146.5" cy="176.5" r="3.2" fill="#FFF9EC"/><circle cx="220.5" cy="176.5" r="3.2" fill="#FFF9EC"/></g>
+<path class="r-smile" d="M127 183q15-16 30 0M203 183q15-16 30 0" stroke="#3A2114" stroke-width="6"/>
+<g stroke="#D3A84F" stroke-width="4.5"><circle cx="142" cy="180" r="28"/><circle cx="218" cy="180" r="28"/><path d="M170 176q10-7 20 0"/></g>
+<path class="r-mouth" d="M165 222q15 5 30 0c0 14-6 22-15 22s-15-8-15-22z" fill="#8E2A22" stroke="#3A2114" stroke-width="4"/>
+<g stroke="#3A2114"><path d="M171 200h18l-9 10z" fill="#AE2F27" stroke-width="4"/><path d="M180 211v7M180 218q-10 14-24 7M180 218q10 14 24 7" stroke-width="4.5"/></g>
+<path d="M150 116c8-23 52-23 60 0-18-7-42-7-60 0z" fill="#AE2F27" stroke="#3A2114" stroke-width="5"/>
+<circle cx="180" cy="98" r="7" fill="#D3A84F" stroke="#3A2114" stroke-width="4"/>
+</g>
+<g stroke="#3A2114" stroke-width="5">
+<path d="M196 318c20 8 32 26 33 50" stroke-width="19"/><path d="M196 318c20 8 32 26 33 50" stroke="#AE2F27" stroke-width="10"/>
+<path d="M189 319c4 20 2 38-6 54" stroke-width="19"/><path d="M189 319c4 20 2 38-6 54" stroke="#AE2F27" stroke-width="10"/>
+<path d="M177 317c4-14 25-14 28 0 2 14-26 16-28 0z" fill="#AE2F27"/>
+<g class="r-arm"><path d="M286 246l-27 88" stroke-width="25"/><path d="M286 246l-27 88" stroke="#F2E3C4" stroke-width="15"/>
+<path d="M282 400c-26-2-46-24-54-48l24-24 48 26z" fill="#4C705A"/>
+<path d="M250 306c10-12 36-8 38 8s-17 27-31 21-17-18-7-29z" fill="#FFF9EC"/><path d="M268 310l14 5M264 321l15 6" stroke-width="4"/></g>
+<g class="r-bits" stroke-width="3"><circle cx="238" cy="332" r="7" fill="#AE2F27"/><circle cx="300" cy="330" r="6" fill="#D3A84F"/><path d="M314 334q12-18 20-4-8 12-20 4z" fill="#7C9A6B"/></g>
+<path d="M204 350h132c0 33-20 50-66 50s-66-17-66-50z" fill="#F2E3C4"/>
+<path d="M198 341h144q6 0 6 8t-6 8H198q-6 0-6-8t6-8z" fill="#FFF9EC"/>
+</g>
+</svg></div>
+<div class="{{q.deskCls}}">
 <sc-if value="{{q.isIntro}}"><div class="rx ask">
 <h2>1분 무료 진맥</h2>
 <p>질문 다섯 개에 답하면, 토끼 약방 주인이 지금 내 마음에 맞는 처방전을 써 드려요.</p>
@@ -287,7 +361,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <div class="ttl"><h2>처방전</h2><span class="seal">진맥</span></div>
 <div class="nm"><p>진맥 결과</p><h3>{{res.name}}</h3><p>{{res.desc}}</p></div>
 <div class="cols"><div><h4>이런 증상이 있소</h4><ul><sc-for list="{{res.signs}}" as="g"><li>{{g}}</li></sc-for></ul></div>
-<div><h4>이렇게 지어 드리오</h4><dl><sc-for list="{{res.herbs}}" as="h"><div><dt>{{h.n}}</dt><dd>{{h.d}}</dd></div></sc-for></dl></div></div>
+<div><h4>이렇게 지어 드리오</h4><dl class="herbs"><sc-for list="{{res.herbs}}" as="h"><div><dt>{{h.n}}</dt><dd>{{h.d}}</dd></div></sc-for></dl></div></div>
 <p class="use"><b>{{res.topic}}</b>{{res.tip}}</p>
 <div class="go"><p>{{res.why}}</p><a href="#apply" class="btn" onClick="{{res.apply}}">{{res.cta}}</a><button type="button" class="link-btn" onClick="{{q.start}}">다시 진맥하기</button></div>
 <p class="fine">재미로 보는 간단 진맥이에요. 의료 진단이 아니고, 정식 성향검사는 상담할 때 진행해요.</p>
@@ -531,7 +605,7 @@ function remedyOf(answers) {
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { ans: null, wait: false, rv: 0, f: Object.assign({}, EMPTY), done: false, error: '', sending: false };
+    this.state = { ans: null, wait: false, seen: false, rv: 0, f: Object.assign({}, EMPTY), done: false, error: '', sending: false };
   }
   renderVals() {
     const f = this.state.f;
@@ -546,6 +620,10 @@ class Component extends DCLogic {
     const remedy = REMEDIES[remedyOf(ans || [])];
     const topic = (ans && ans[0]) || 0;
     const advice = ADVICE[(isDone && ans[4]) || 0];
+    const seen = this.state.seen;
+    const say = !ans ? '어서 오시오. 마음 어디가 막혔는지 내 한번 봐 드리리다.' : wait ? '가만있자, 그 약재가 어디 있더라…' : isDone ? remedy.say : ask.say;
+    // 단계마다 t0과 t1을 번갈아 붙여 말하기와 넘기기 움직임을 다시 시작해요.
+    const turn = 't' + ((ans ? ans.length + 1 + (isDone ? 1 : 0) : 0) % 2);
     const showPulse = () => setTimeout(() => {
       const el = document.getElementById('pulse');
       if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView();
@@ -555,14 +633,26 @@ class Component extends DCLogic {
       const last = next.length === PULSE.length;
       this.setState({ ans: next, wait: last });
       showPulse();
-      if (last) setTimeout(() => { this.setState({ wait: false }); showPulse(); }, 1600);
+      if (last) setTimeout(() => { this.setState({ wait: false }); showPulse(); }, 2200);
     };
     const plans = PLANS[f.kind];
     const kindLabel = (KINDS.find((k) => k[0] === f.kind) || KINDS[0])[1];
     return {
       q: {
         isIntro: !ans, isAsk: isAsk, isWait: wait, isDone: isDone,
-        say: !ans ? '어서 오시오. 마음 어디가 막혔는지 내 한번 봐 드리리다.' : wait ? '가만있자, 그 약재가 어디 있더라…' : isDone ? remedy.say : ask.say,
+        say: say,
+        chars: Array.from(say).map((ch, i) => ({ ch: ch, st: { animationDelay: (ans ? 0 : 1) + i * 0.045 + 's' } })),
+        hostCls: ['host', turn, seen ? 'in' : '', !ans ? 'first' : '', wait ? 'busy' : '', isDone ? 'happy' : ''].join(' '),
+        deskCls: 'desk-top ' + turn,
+        watch: (el) => {
+          if (!el || this.watching) return;
+          this.watching = true;
+          if (!window.IntersectionObserver) { this.setState({ seen: true }); return; }
+          const io = new IntersectionObserver((entries) => {
+            if (entries.some((x) => x.isIntersecting)) { io.disconnect(); this.setState({ seen: true }); }
+          }, { threshold: 0.35 });
+          io.observe(el);
+        },
         count: '다섯 가지 중 ' + ['첫', '두', '세', '네', '다섯'][isAsk ? ans.length : 0] + ' 번째',
         title: ask.title,
         options: ask.opts.map((text, i) => ({ text: text, pick: answer(i) })),
