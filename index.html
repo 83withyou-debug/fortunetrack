@@ -101,7 +101,7 @@ main{padding:52px 20px 56px;gap:60px;max-width:680px;width:100%;margin:0 auto}
 <header class="hero">
 <a class="logo" href="https://fortune-prescription.vercel.app"><img src="./assets/logo.webp" alt="" width="54" height="54"><span><b>운세처방소</b><small>FORTUNE PRESCRIPTION STUDIO</small></span></a>
 <h1>2027년 새해 운<br>무료로 처방해 드려요</h1>
-<p>새해맞이 타로·사주 이벤트<br>1~2월, 2027년이라서 선착순 27명</p>
+<p>새해맞이 타로·사주 이벤트<br>1~2월, 2027년이라서 선착순 27명<br>서울·경기 거주 만 20~39세</p>
 <a href="#apply" class="btn">무료 상담 신청하기</a>
 </header>
 
@@ -110,6 +110,7 @@ main{padding:52px 20px 56px;gap:60px;max-width:680px;width:100%;margin:0 auto}
 <h2>이벤트 안내</h2>
 <dl class="facts">
 <div><dt>혜택</dt><dd>타로 상담 또는 사주 상담 무료<br>마음진맥 성향검사 포함</dd></div>
+<div><dt>대상</dt><dd>서울·경기에 사는 만 20~39세</dd></div>
 <div><dt>기간</dt><dd>2027년 1월 ~ 2월</dd></div>
 <div><dt>모집 인원</dt><dd>선착순 27명</dd></div>
 <div><dt>진행 방식</dt><dd>직접 만나는 오프라인 상담<br>서울역 · 사당역 · 강남역 중 선택</dd></div>
@@ -136,8 +137,14 @@ main{padding:52px 20px 56px;gap:60px;max-width:680px;width:100%;margin:0 auto}
 <div class="two">
 <label><span class="fl">이름<em>*</em></span><input class="fi" id="name" type="text" autocomplete="name"></label>
 <label><span class="fl">연락처<em>*</em></span><input class="fi" id="phone" type="tel" placeholder="010-0000-0000" autocomplete="tel"></label>
+<label><span class="fl">나이(만)<em>*</em></span><input class="fi" id="age" type="text" inputmode="numeric" maxlength="2" placeholder="만 20~39세"></label>
 <label><span class="fl">희망 날짜<em>*</em></span><input class="fi" id="date" type="date" min="2027-01-01" max="2027-02-28"></label>
 </div>
+<fieldset><legend class="fl">거주 지역<em>*</em></legend><div class="spots">
+<label><input type="radio" name="region" id="region-1" value="서울"><span>서울</span></label>
+<label><input type="radio" name="region" value="경기"><span>경기</span></label>
+<label><input type="radio" name="region" value="그 외"><span>그 외 지역</span></label>
+</div></fieldset>
 <fieldset><legend class="fl">희망 장소<em>*</em></legend><div class="spots">
 <label><input type="radio" name="place" id="place-1" value="서울역"><span>서울역</span></label>
 <label><input type="radio" name="place" value="사당역"><span>사당역</span></label>
@@ -146,7 +153,7 @@ main{padding:52px 20px 56px;gap:60px;max-width:680px;width:100%;margin:0 auto}
 <label><span class="fl">상담받고 싶은 고민<em>*</em></span><textarea class="fi" id="worry" placeholder="편하게 적어 주세요."></textarea></label>
 <div>
 <label class="chk"><input type="checkbox" id="agree"><span><b>[필수]</b> 개인정보 수집·이용에 동의합니다.</span></label>
-<p class="priv">수집 항목: 이름, 연락처, 희망 날짜, 희망 장소, 고민 내용<br>이용 목적: 이벤트 참여자 확인, 연락, 상담 준비<br>보유 기간: <span class="tbd">이벤트 종료 후 보관 기간</span></p>
+<p class="priv">수집 항목: 이름, 연락처, 나이, 거주 지역, 희망 날짜, 희망 장소, 고민 내용<br>이용 목적: 참여 대상 확인, 연락, 상담 준비<br>보유 기간: <span class="tbd">이벤트 종료 후 보관 기간</span></p>
 </div>
 <p id="msg" class="err" role="alert" hidden></p>
 <button type="submit" id="submit" class="btn">무료 상담 신청하기</button>
@@ -159,6 +166,7 @@ main{padding:52px 20px 56px;gap:60px;max-width:680px;width:100%;margin:0 auto}
 <ul class="notes">
 <li>상담은 오프라인으로만 진행돼요.</li>
 <li>마음진맥 성향검사는 상담 전에 꼭 거치는 단계예요.</li>
+<li>서울·경기에 사는 만 20~39세만 신청할 수 있어요.</li>
 <li>선착순 27명이 모두 차면 2월 전에도 마감돼요.</li>
 <li>날짜와 상세 위치는 연락드릴 때 함께 확정해요.</li>
 </ul>
