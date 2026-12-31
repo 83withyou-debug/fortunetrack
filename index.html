@@ -211,11 +211,14 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .pulse{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(28px,5vw,72px);align-items:end}
 #pulse{padding:clamp(44px,5vw,72px) max(5vw,20px) 0}.desk-top{align-self:center;padding-bottom:clamp(64px,8vw,112px)}
 .host{position:relative;width:100%}
-.vid{position:relative;overflow:hidden;border-radius:8px;aspect-ratio:9/15;background:var(--deep) url(./assets/rabbit.webp) 50% 0/cover;box-shadow:0 0 0 7px #4A2A18,0 0 0 9px var(--brass),0 22px 34px rgba(0,0,0,.35)}
-.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;opacity:0;transition:opacity .3s}.vid video.on{opacity:1}
-.snd{position:absolute;right:12px;top:12px;min-height:44px;padding:0 15px;border:0;border-radius:22px;background:rgba(35,19,11,.82);color:#FFF6E4;font:400 15px/1 'Gowun Dodum',sans-serif;cursor:pointer}
+.vid{position:relative;aspect-ratio:9/16;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent,#000 5%,#000 88%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+.vid video{position:absolute;top:0;left:50%;height:100%;width:auto;aspect-ratio:9/16;transform:translateX(-50%);object-fit:cover;z-index:0}.vid video.on{z-index:1}
+.wake{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:10px;white-space:nowrap;min-height:64px;padding:0 26px 0 20px;border:0;border-radius:32px;background:var(--seal);color:#FFF6E4;font:400 21px/1 'Song Myung','Nanum Myeongjo',serif;cursor:pointer;box-shadow:0 0 0 3px #FFF6E4,0 12px 26px rgba(0,0,0,.5)}
+.snd{position:absolute;z-index:2;right:12px;top:12px;min-height:44px;padding:0 15px;border:0;border-radius:22px;background:rgba(35,19,11,.82);color:#FFF6E4;font:400 15px/1 'Gowun Dodum',sans-serif;cursor:pointer}
+.snd.gone{display:none}
+.fab.off{opacity:0;visibility:hidden}
 .snd.big{background:var(--seal);font-size:16.5px;padding:0 18px;box-shadow:0 0 0 2px #FFF6E4,0 6px 14px rgba(0,0,0,.4)}
-.host .say{position:relative;z-index:1;background:var(--paper);color:var(--ink);padding:18px 22px;border-radius:6px;border-top:5px solid var(--seal);font:400 clamp(20px,1.9vw,24px)/1.45 'Song Myung','Nanum Myeongjo',serif;text-align:center;text-wrap:balance;margin:-74px 18px 0;box-shadow:0 10px 20px rgba(35,19,11,.35)}
+.host .say{position:relative;z-index:1;background:var(--paper);color:var(--ink);padding:18px 22px;border-radius:6px;border-top:5px solid var(--seal);font:400 clamp(20px,1.9vw,24px)/1.45 'Song Myung','Nanum Myeongjo',serif;text-align:center;text-wrap:balance;margin:-52px 0 0;box-shadow:0 10px 20px rgba(35,19,11,.35)}
 .ask{display:flex;flex-direction:column;gap:20px;min-height:450px;justify-content:center;align-items:flex-start}
 .ask .ttl{width:100%}.ask .ttl .t{font-size:20px}.ask .ttl{margin-bottom:auto}.ask .opts{margin-bottom:auto}
 .ask h3{font-size:clamp(25px,2.7vw,34px);line-height:1.35}
@@ -256,8 +259,12 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .res .nag{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px}.res .nag dt{font:400 20px/1.5 'Song Myung','Nanum Myeongjo',serif;color:var(--seal)}.res .nag dd{color:var(--ink);font-weight:400;white-space:normal;font-size:17px;line-height:1.7}
 .res .go{border-top:3px double var(--ink);padding-top:24px}.res .go h4,.res .go ul{flex-basis:100%}
 .res .go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}.res .go p{flex-basis:100%;font-size:18px}.res .link-btn{align-self:auto}
-@media(min-width:861px){#pulse .pulse{align-items:start}.host{position:sticky;top:104px;width:min(100%,calc((100vh - 290px)*.6));justify-self:center;padding-bottom:clamp(64px,8vw,112px)}}
-@media(max-width:860px){.pulse{grid-template-columns:minmax(0,1fr);gap:0}.vid{aspect-ratio:1/1;max-width:560px;margin:0 9px;transition:aspect-ratio .4s}.vid video{object-position:50% 16%;transition:opacity .3s,object-position .4s}.host.small .vid{aspect-ratio:3/2}.host.small .vid video{object-position:50% 35%}.host .say{margin:-34px 14px 0;padding:14px 16px;font-size:20px}.host{padding-bottom:16px}.snd{right:18px}@media(min-width:580px){.vid{margin:0 auto}.host{max-width:578px;margin:0 auto}}.desk-top .rx{margin:0}.ask{min-height:430px}}
+@media(min-width:861px){#pulse .pulse{align-items:start}.host{position:sticky;top:104px;width:min(100%,calc((100vh - 220px)*.5625));justify-self:center;padding-bottom:clamp(64px,8vw,112px)}}
+@media(max-width:860px){.pulse{grid-template-columns:minmax(0,1fr);gap:0}#pulse{padding-top:0}.host{padding-bottom:18px}
+.vid{aspect-ratio:auto;height:min(177.8vw,82vh);height:min(177.8vw,82svh);margin:0 calc(-1*max(5vw,20px));overflow:hidden;background:url(./assets/rabbit-back.webp) 50%/cover;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent);transition:height .45s}
+.vid video{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.host.mid .vid{height:66vh;height:66svh}.host.small .vid{height:46vh;height:46svh}
+.host .say{margin:-46px 0 0;padding:14px 16px;font-size:20px}.host.small .say{margin-top:-30px}.snd{right:0;top:16px}.desk-top .rx{margin:0}.ask{min-height:430px}}
 @media(max-width:480px){.cta .btn{flex:1 1 auto;padding:0 18px}.res .go .btn{width:100%}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .typ i{font-style:normal}
@@ -304,10 +311,11 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 
 <!-- 1분 무료 진맥 -->
 <section id="pulse" class="band wood"><div class="in pulse">
-<div class="{{q.hostCls}}" ref="{{q.watch}}"><div class="vid" role="img" aria-label="안경을 쓰고 약을 빻는 토끼 약방 주인">
-<video data-scene="hello" src="./assets/rabbit-hello.mp4" preload="metadata" muted playsInline></video>
+<div class="{{q.hostCls}}" ref="{{q.watch}}"><div class="vid" >
+<video class="on" poster="./assets/rabbit.webp" data-scene="hello" src="./assets/rabbit-hello.mp4" preload="metadata" muted playsInline></video>
 <video data-scene="grind" src="./assets/rabbit-grind.mp4" preload="none" muted playsInline loop></video>
 <video data-scene="laugh" src="./assets/rabbit-laugh.mp4" preload="none" muted playsInline></video>
+<sc-if value="{{q.blocked}}"><button type="button" class="wake" onClick="{{q.wake}}"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>눌러서 토끼 깨우기</button></sc-if>
 </div><button type="button" class="{{q.soundCls}}" onClick="{{q.sound}}">{{q.soundLabel}}</button>
 <p class="say"><span class="sr" aria-live="polite">{{q.say}}</span><span class="typ" aria-hidden="true"><sc-for list="{{q.chars}}" as="c"><i style="{{c.st}}">{{c.ch}}</i></sc-for></span></p></div>
 <div class="{{q.deskCls}}">
@@ -535,7 +543,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <div><h3>상담 운영시간</h3><dl><dt>평일</dt><dd>오전 10:00 ~ 오후 10:00</dd><dt>토요일</dt><dd>오전 10:00 ~ 오후 10:00</dd><dt>일요일·공휴일</dt><dd style="color:var(--seal)">휴무</dd></dl></div>
 </div></div></section>
 
-<a href="#apply" class="btn fab">타로·사주 상담 문의</a>
+<a href="#apply" class="{{fabCls}}">타로·사주 상담 문의</a>
 
 <footer class="foot wood"><img src="./assets/logo.webp" alt="" width="76" height="76"><b>운세처방소</b>FORTUNE PRESCRIPTION STUDIO<br>나를 알면, 운이 보입니다.<br><small>‘진맥’과 ‘처방’은 상담을 비유한 이름이며, 의료 행위가 아니에요.</small></footer>
 
@@ -656,26 +664,51 @@ function remedyOf(answers) {
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { birthing: false, birth: '', hour: '', birthError: '', ans: null, wait: false, seen: false, loud: false, rv: 0, f: Object.assign({}, EMPTY), done: false, error: '', sending: false };
+    this.state = { birthing: false, birth: '', hour: '', birthError: '', ans: null, wait: false, seen: false, loud: false, blocked: false, atPulse: false, rv: 0, f: Object.assign({}, EMPTY), done: false, error: '', sending: false };
   }
-  // 토끼 영상을 바꿔요. 새 영상이 실제로 재생될 때 보여 줘서 화면이 깜빡이지 않아요.
+  // 토끼 영상을 바꿔요. 새 영상이 실제로 재생될 때 위로 올려서 화면이 깜빡이지 않아요.
   playScene(name) {
     const all = Array.from(this.host.querySelectorAll('video'));
     const next = all.find((v) => v.dataset.scene === name);
-    const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!next || (still && !this.loud)) return;
+    if (!next) return;
     this.playing = name;
-    const show = () => {
-      if (this.playing !== name) return;
+    // 동작 줄이기를 켠 휴대폰에서는 저절로 틀지 않고, 누르는 버튼을 보여 줘요.
+    const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (still && !this.allowed) { this.setState({ blocked: true }); return; }
+    all.forEach((v) => { v.setAttribute('muted', ''); v.setAttribute('webkit-playsinline', ''); });
+    const current = () => this.playing === name;
+    next.onplaying = () => {
+      if (!current()) return;
+      clearTimeout(this.slow);
       all.forEach((v) => { v.classList.toggle('on', v === next); if (v !== next) v.pause(); });
+      if (this.state.blocked) this.setState({ blocked: false });
     };
-    next.onplaying = show;
-    next.onended = () => { if (this.playing === name) this.playScene('grind'); };
+    next.onended = () => { if (current()) this.playScene('grind'); };
+    next.onerror = () => this.reloadScene(name, next);
     next.muted = !this.loud;
-    next.currentTime = 0;
-    const started = next.play();
-    if (started) started.catch((err) => { if (err && err.name === 'NotAllowedError' && this.playing === name && !next.muted) { next.muted = true; next.play().catch(() => {}); } });
+    if (next.currentTime > 0) next.currentTime = 0;
+    this.startVideo(name, next);
+    clearTimeout(this.slow);
+    this.slow = setTimeout(() => { if (current() && next.readyState < 3) this.reloadScene(name, next); }, 6000);
     all.forEach((v) => { if (v.preload !== 'auto') v.preload = 'auto'; });
+  }
+  startVideo(name, video) {
+    const started = video.play();
+    if (!started) return;
+    started.catch((err) => {
+      if (this.playing !== name || !err || err.name !== 'NotAllowedError') return;
+      if (!video.muted) { video.muted = true; this.startVideo(name, video); return; }
+      this.setState({ blocked: true });
+    });
+  }
+  // 바로 재생되지 않으면 파일을 통째로 받아서 한 번 더 시도해요.
+  reloadScene(name, video) {
+    if (video.dataset.whole || !window.fetch) { if (this.playing === name) this.setState({ blocked: true }); return; }
+    video.dataset.whole = '1';
+    fetch('./assets/rabbit-' + name + '.mp4').then((r) => r.blob()).then((b) => {
+      video.src = URL.createObjectURL(b);
+      if (this.playing === name) this.startVideo(name, video);
+    }).catch(() => this.setState({ blocked: true }));
   }
   renderVals() {
     const f = this.state.f;
@@ -731,16 +764,24 @@ class Component extends DCLogic {
         isIntro: !ans && !birthing, isBirth: birthing, isAsk: isAsk, isWait: wait, isDone: isDone,
         say: say,
         chars: Array.from(say).map((ch, i) => ({ ch: ch, st: { animationDelay: (ans || birthing ? 0 : 1.7) + i * 0.06 + 's' } })),
-        hostCls: ['host', turn, seen ? 'in' : '', scene === 'grind' ? 'small' : ''].join(' '),
+        hostCls: ['host', turn, seen ? 'in' : '', scene === 'grind' ? 'small' : scene === 'laugh' ? 'mid' : ''].join(' '),
         deskCls: 'desk-top ' + turn,
         sound: () => {
           const loud = !this.state.loud;
           this.setState({ loud: loud });
           this.loud = loud;
+          if (loud) this.allowed = true;
           if (loud) this.playScene(scene === 'grind' ? 'hello' : scene);
           else if (this.host) this.host.querySelectorAll('video').forEach((v) => { v.muted = true; });
         },
-        soundCls: 'snd' + (!this.state.loud && scene === 'hello' ? ' big' : ''),
+        blocked: this.state.blocked,
+        wake: () => {
+          this.allowed = true;
+          this.loud = true;
+          this.setState({ loud: true });
+          this.playScene(scene);
+        },
+        soundCls: (this.state.blocked ? 'snd gone' : 'snd') + (!this.state.loud && scene === 'hello' ? ' big' : ''),
         soundLabel: this.state.loud ? '소리 끄기' : scene === 'hello' ? '눌러서 토끼 목소리 듣기' : '소리 켜기',
         watch: (el) => {
           if (!el) return;
@@ -753,6 +794,10 @@ class Component extends DCLogic {
             if (entries.some((x) => x.isIntersecting)) { io.disconnect(); this.setState({ seen: true }); }
           }, { threshold: 0.35 });
           io.observe(el);
+          // 진맥하는 동안에는 답을 가리지 않게 아래 상담 문의 버튼을 숨겨요.
+          new IntersectionObserver((entries) => {
+            this.setState({ atPulse: entries[entries.length - 1].isIntersecting });
+          }, { rootMargin: '-45% 0px -45% 0px' }).observe(document.getElementById('pulse'));
         },
         count: '다섯 가지 중 ' + ['첫', '두', '세', '네', '다섯'][isAsk ? ans.length : 0] + ' 번째',
         title: ask.title,
@@ -786,6 +831,7 @@ class Component extends DCLogic {
       reviews: REVIEWS.map((r, i) => ({ label: r.label, kind: r.kind, on: i === this.state.rv ? 'true' : 'false', cls: i === this.state.rv ? 'on' : '', open: () => this.setState({ rv: i }) })),
       rv: Object.assign({ sealCls: 'seal' + (rv.kind === '사주' ? ' j' : '') }, rv),
       nextReview: () => this.setState({ rv: (this.state.rv + 1) % REVIEWS.length }),
+      fabCls: 'btn fab' + (this.state.atPulse ? ' off' : ''),
       showForm: !this.state.done,
       showDone: this.state.done,
       f: f,
