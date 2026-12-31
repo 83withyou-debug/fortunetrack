@@ -36,6 +36,8 @@ var SCRIPT_URL = '';
     fetch(SCRIPT_URL, { method: 'POST', body: JSON.stringify(d) })
       .then(function (r) { return r.json(); })
       .then(function (res) {
+        var stop = res && { duplicate: '이미 신청하신 연락처예요. 확인 후 연락드릴게요.', full: '선착순 27명이 모두 찼어요. 관심 가져 주셔서 고마워요.' }[res.result];
+        if (stop) { show(stop); btn.textContent = res.result === 'full' ? '마감됐어요' : '신청 완료'; return; }
         if (!res || res.result !== 'success') throw new Error('fail');
         form.hidden = true;
         var done = document.getElementById('done');
