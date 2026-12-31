@@ -214,6 +214,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 .vid{position:relative;overflow:hidden;border-radius:8px;aspect-ratio:9/15;background:var(--deep) url(./assets/rabbit.webp) 50% 0/cover;box-shadow:0 0 0 7px #4A2A18,0 0 0 9px var(--brass),0 22px 34px rgba(0,0,0,.35)}
 .vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;opacity:0;transition:opacity .3s}.vid video.on{opacity:1}
 .snd{position:absolute;right:12px;top:12px;min-height:44px;padding:0 15px;border:0;border-radius:22px;background:rgba(35,19,11,.82);color:#FFF6E4;font:400 15px/1 'Gowun Dodum',sans-serif;cursor:pointer}
+.snd.big{background:var(--seal);font-size:16.5px;padding:0 18px;box-shadow:0 0 0 2px #FFF6E4,0 6px 14px rgba(0,0,0,.4)}
 .host .say{position:relative;z-index:1;background:var(--paper);color:var(--ink);padding:18px 22px;border-radius:6px;border-top:5px solid var(--seal);font:400 clamp(20px,1.9vw,24px)/1.45 'Song Myung','Nanum Myeongjo',serif;text-align:center;text-wrap:balance;margin:-74px 18px 0;box-shadow:0 10px 20px rgba(35,19,11,.35)}
 .ask{display:flex;flex-direction:column;gap:20px;min-height:450px;justify-content:center;align-items:flex-start}
 .ask .ttl{width:100%}.ask .ttl .t{font-size:20px}.ask .ttl{margin-bottom:auto}.ask .opts{margin-bottom:auto}
@@ -307,7 +308,7 @@ textarea.fi{min-height:120px;resize:vertical;display:block}
 <video data-scene="hello" src="./assets/rabbit-hello.mp4" preload="metadata" muted playsInline></video>
 <video data-scene="grind" src="./assets/rabbit-grind.mp4" preload="none" muted playsInline loop></video>
 <video data-scene="laugh" src="./assets/rabbit-laugh.mp4" preload="none" muted playsInline></video>
-</div><button type="button" class="snd" onClick="{{q.sound}}">{{q.soundLabel}}</button>
+</div><button type="button" class="{{q.soundCls}}" onClick="{{q.sound}}">{{q.soundLabel}}</button>
 <p class="say"><span class="sr" aria-live="polite">{{q.say}}</span><span class="typ" aria-hidden="true"><sc-for list="{{q.chars}}" as="c"><i style="{{c.st}}">{{c.ch}}</i></sc-for></span></p></div>
 <div class="{{q.deskCls}}">
 <sc-if value="{{q.isIntro}}"><div class="rx ask">
@@ -673,7 +674,7 @@ class Component extends DCLogic {
     next.muted = !this.loud;
     next.currentTime = 0;
     const started = next.play();
-    if (started) started.catch(() => { if (this.playing === name && !next.muted) { next.muted = true; next.play().catch(() => {}); } });
+    if (started) started.catch((err) => { if (err && err.name === 'NotAllowedError' && this.playing === name && !next.muted) { next.muted = true; next.play().catch(() => {}); } });
     all.forEach((v) => { if (v.preload !== 'auto') v.preload = 'auto'; });
   }
   renderVals() {
@@ -714,6 +715,13 @@ class Component extends DCLogic {
       const last = next.length === PULSE.length;
       this.setState({ ans: next, wait: last });
       showPulse();
+      if (last && this.loud && this.host) {
+        // 아이폰은 누른 순간에 재생해 본 영상만 나중에 소리를 낼 수 있어서, 웃는 영상을 잠깐 깨워 둬요.
+        const laugh = this.host.querySelector('[data-scene=laugh]');
+        laugh.muted = false;
+        const ready = laugh.play();
+        if (ready) ready.then(() => { if (this.playing !== 'laugh') laugh.pause(); }, () => {});
+      }
       if (last) setTimeout(() => { this.setState({ wait: false }); showPulse(); }, 2200);
     };
     const plans = PLANS[f.kind];
@@ -730,16 +738,10 @@ class Component extends DCLogic {
           this.setState({ loud: loud });
           this.loud = loud;
           if (loud) this.playScene(scene === 'grind' ? 'hello' : scene);
-          if (loud && scene !== 'laugh') {
-            // 아이폰은 누른 순간에 재생해 본 영상만 나중에 소리를 낼 수 있어요.
-            const laugh = this.host.querySelector('[data-scene=laugh]');
-            laugh.muted = false;
-            const ready = laugh.play();
-            if (ready) ready.then(() => { if (this.playing !== 'laugh') laugh.pause(); }, () => {});
-          }
           else if (this.host) this.host.querySelectorAll('video').forEach((v) => { v.muted = true; });
         },
-        soundLabel: this.state.loud ? '소리 끄기' : '소리 켜기',
+        soundCls: 'snd' + (!this.state.loud && scene === 'hello' ? ' big' : ''),
+        soundLabel: this.state.loud ? '소리 끄기' : scene === 'hello' ? '눌러서 토끼 목소리 듣기' : '소리 켜기',
         watch: (el) => {
           if (!el) return;
           this.host = el;
